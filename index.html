@@ -104,7 +104,9 @@ html.nomotion *,html.nomotion *::before,html.nomotion *::after{transition:none!i
 .h-sec{font-size:.76rem;font-weight:780;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;margin:28px 0 12px}
 .ph{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .ph .h-sec{margin-bottom:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--surface);padding:10px 16px;border-radius:var(--rs);font-weight:650;font-size:.95rem;transition:transform .06s,background .15s,border-color .15s,filter .15s;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--surface);padding:10px 16px;border-radius:var(--rs);font-weight:650;font-size:.95rem;transition:transform .06s,background .15s,border-color .15s,filter .15s;white-space:nowrap;text-decoration:none;color:var(--ink);max-width:100%;min-width:0}
+.btn .ic{flex:none}
+.btn.wrap,.row .btn,.actions .btn,.ph .btn{white-space:normal;text-align:center;line-height:1.25}
 .btn:hover{background:var(--surface2);border-color:var(--line2)}
 .btn:active{transform:translateY(1px)}
 .btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 28%,transparent)}
@@ -516,6 +518,8 @@ details.more summary{cursor:pointer;color:var(--accent);font-weight:700;font-siz
   .gain{grid-template-columns:minmax(0,1fr) auto;row-gap:8px}
   .gain .btn{grid-column:1/-1}
   .secln{grid-template-columns:minmax(0,118px) 1fr 34px}
+  .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .opt span{display:block;overflow-wrap:anywhere}
   .opts.three{grid-template-columns:1fr}
   .steps span{font-size:.68rem;padding:5px 2px}
   .hsm{display:none}
@@ -761,8 +765,8 @@ details.how summary h3{margin:0}
 .hchart .pl{fill:none;stroke:var(--accent);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
 .hchart .fd{fill:var(--eng);stroke:var(--surface);stroke-width:2;vector-effect:non-scaling-stroke}
 .hchart .tline{stroke:var(--good);stroke-width:1.5;stroke-dasharray:4 3;vector-effect:non-scaling-stroke}
-.lg{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 3px 0 8px;vertical-align:-1px}
-.lg.pl{background:var(--accent)} .lg.fd{background:var(--eng);border-radius:50%} .lg.tl{background:var(--good)}
+.lgd{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 3px 0 8px;vertical-align:-1px}
+.lgd.pl{background:var(--accent)} .lgd.fd{background:var(--eng);border-radius:50%} .lgd.tl{background:var(--good)}
 @media (max-width:860px){
   .ttiles{grid-template-columns:1fr 1fr}
   .wigrid{grid-template-columns:1fr}
@@ -772,6 +776,7 @@ details.how summary h3{margin:0}
   .stcard .stprompt{font-size:1.4rem}
   .sti{grid-template-columns:1fr}
 }
+@media (max-width:440px){ .row>.btn.lg{flex:1 1 100%} }
 </style>
 </head>
 <body>
@@ -5525,7 +5530,7 @@ function histChart(tS){
     ${tS&&tS>=y0&&tS<=y1?`<line x1="0" x2="${W}" y1="${Y(tS)}" y2="${Y(tS)}" class="tline"/>`:""}
     ${pts.length>1?`<polyline points="${pts.map(a=>X(a[0])+","+Y(a[1])).join(" ")}" class="pl"/>`:""}
     ${fulls.map(a=>`<circle cx="${X(a[0])}" cy="${Y(a[1])}" r="4" class="fd"/>`).join("")}</svg>
-    <div class="row between mini muted"><span>${y0}–${y1}</span><span><i class="lg pl"></i> predicted <i class="lg fd"></i> full tests${tS?` <i class="lg tl"></i> target`:""}</span></div></div>`;
+    <div class="row between mini muted"><span>${y0}–${y1}</span><span><i class="lgd pl"></i> predicted <i class="lgd fd"></i> full tests${tS?` <i class="lgd tl"></i> target`:""}</span></div></div>`;
 }
 
 /* =====================================================================
