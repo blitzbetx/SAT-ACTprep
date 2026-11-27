@@ -632,6 +632,146 @@ details.how summary h3{margin:0}
   .bands i{width:8px;height:12px}
   .insgrid{grid-template-columns:1fr}
 }
+
+/* ---------- arcade ---------- */
+.lvcard{display:flex;gap:18px;align-items:center}
+.lvbadge{width:78px;height:78px;border-radius:22px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,var(--accent),var(--eng));box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 35%,transparent)}
+.lvbadge b{font-family:var(--hfont);font-size:2rem;line-height:1}
+.lvbadge small{font-size:.7rem;font-weight:700;opacity:.85;text-transform:uppercase;letter-spacing:.06em}
+.lvinfo{flex:1;min-width:0;display:grid;gap:7px}
+.lvinfo>.row b{font-family:var(--hfont);font-size:1.25rem}
+.daily{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,var(--warn-soft),var(--surface) 65%);border-color:color-mix(in srgb,var(--warn) 30%,transparent)}
+.daily .dl{display:flex;gap:14px;align-items:center;min-width:0;flex:1 1 100%}
+.daily .dres{margin-right:auto}
+.daily h3{margin:0 0 3px}
+.daily p{margin:0}
+.dres{display:flex;align-items:center;gap:10px}
+.dres b{font-family:var(--hfont);font-size:1.4rem}
+.dots{display:inline-flex;gap:4px}
+.dots i{width:12px;height:12px;border-radius:4px;background:var(--surface3)}
+.dots i.g{background:var(--good)} .dots i.r{background:var(--bad)} .dots i.cur{outline:2px solid var(--accent);outline-offset:1px}
+.dots.big{margin:6px 0 10px} .dots.big i{width:22px;height:22px;border-radius:6px}
+.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-bottom:var(--gap)}
+.game{display:flex;flex-direction:column;gap:10px;margin:0;position:relative;overflow:hidden}
+.game h3{margin:0}
+.game p{margin:0;flex:1;font-size:.9rem;line-height:1.5}
+.gi{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.g1 .gi{background:linear-gradient(135deg,#f59f00,#f76707)} .g2 .gi{background:linear-gradient(135deg,#fa5252,#c2255c)} .g3 .gi{background:linear-gradient(135deg,var(--math),#1c7ed6)}
+.gi.big{width:64px;height:64px;border-radius:18px;margin:0 auto 8px;background:linear-gradient(135deg,var(--accent),var(--eng))}
+.inp.sm{padding:8px 10px;font-size:.88rem}
+.seg.sm button{padding:5px 10px;font-size:.8rem}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.bdg{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:14px 10px;border-radius:var(--rs);border:1px dashed var(--line2);color:var(--muted);background:var(--surface)}
+.bdg .bi{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--surface3);margin-bottom:2px}
+.bdg b{font-size:.88rem} .bdg small{font-size:.74rem;line-height:1.35}
+.bdg.on{border-style:solid;border-color:color-mix(in srgb,var(--warn) 45%,transparent);color:var(--ink);background:linear-gradient(180deg,var(--warn-soft),var(--surface))}
+.bdg.on .bi{background:linear-gradient(135deg,#fcc419,#f08c00);color:#fff;box-shadow:0 4px 12px rgba(240,140,0,.35)}
+.bdg.on small{color:var(--muted)}
+.gbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;margin-bottom:12px;box-shadow:var(--shadow);position:sticky;top:12px;z-index:5}
+.gm{display:flex;justify-content:center} .gr{display:flex;justify-content:flex-end;gap:6px;align-items:center;flex-wrap:wrap}
+.gpts{display:flex;align-items:center;gap:8px} .gpts b{font-family:var(--hfont);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.combo{font-weight:850;font-size:.85rem;padding:3px 9px;border-radius:20px;background:var(--warn-soft);color:var(--warn);animation:pop .25s ease}
+.combo.x3{background:var(--bad-soft);color:var(--bad)} .combo.x4{background:linear-gradient(135deg,#fcc419,#f76707);color:#fff}
+.qcard.fl-ok{box-shadow:0 0 0 3px var(--good)} .qcard.fl-no{box-shadow:0 0 0 3px var(--bad);animation:shake .35s ease}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.popup{position:fixed;left:50%;top:30%;transform:translateX(-50%);z-index:50;font-family:var(--hfont);font-size:2.4rem;font-weight:850;color:var(--good);pointer-events:none;animation:floatup .7s ease forwards}
+@keyframes floatup{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-40px)}}
+.hearts{display:flex;gap:4px} .hrt{color:var(--surface3)} .hrt.on{color:#fa5252} .hrt.on .ic{fill:currentColor}
+.lvl{min-width:120px;text-align:center;font-size:.9rem} .lvl b{font-family:var(--hfont);font-size:1.3rem} .lvl .bar{margin-top:4px}
+.gend{text-align:center;padding:32px 22px}
+.gend h2{font-size:1.5rem;margin:4px 0}
+.gscore{font-family:var(--hfont);font-size:3.2rem;font-weight:850;line-height:1.1;margin:4px 0 16px;background:linear-gradient(135deg,var(--accent),var(--eng));-webkit-background-clip:text;background-clip:text;color:transparent}
+.qwrap.wide{max-width:980px}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.mt{min-height:86px;padding:10px;border-radius:var(--rs);border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:.86rem;line-height:1.35;transition:transform .12s,border-color .12s,background .12s;word-break:break-word}
+.mt.w{font-family:var(--hfont);font-size:1.05rem;font-weight:750;background:var(--surface2)}
+.mt:hover{border-color:var(--line2)}
+.mt.sel{border-color:var(--accent);background:var(--accent-soft);transform:scale(1.03)}
+.mt.bad{border-color:var(--bad);background:var(--bad-soft);animation:shake .35s ease}
+.mt.m{opacity:0;pointer-events:none;transform:scale(.9);transition:opacity .35s,transform .35s}
+@media (max-width:1060px){ .games{grid-template-columns:1fr 1fr} }
+@media (max-width:860px){
+  .tabbar{display:flex;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .tabbar::-webkit-scrollbar{display:none}
+  .tabbar button{flex:0 0 auto;min-width:58px;font-size:10px;scroll-snap-align:start}
+  .games{grid-template-columns:1fr}
+  .mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mt{min-height:72px;font-size:.8rem}
+  .gbar{grid-template-columns:auto 1fr auto;padding:8px 10px}
+  .gbar .btn.sm{padding:6px 8px}
+  .gpts b{font-size:1.25rem}
+  .lvbadge{width:62px;height:62px;border-radius:18px} .lvbadge b{font-size:1.6rem}
+}
+
+/* ---------- flashcard study modes ---------- */
+.modes{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 14px;padding:5px;background:var(--surface2);border:1px solid var(--line);border-radius:var(--rs)}
+.modes button{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:6px;border:0;background:none;color:var(--muted);font-weight:700;font-size:.86rem;padding:9px 10px;border-radius:10px;position:relative}
+.modes button:hover{color:var(--ink)}
+.modes button.on{background:var(--surface);color:var(--accent);box-shadow:var(--shadow)}
+.modes .due{font-style:normal;font-size:.68rem;font-weight:800;background:var(--warn);color:#fff;border-radius:10px;padding:1px 6px}
+.stprog{margin-bottom:12px} .stprog .bar{margin-top:6px}
+.stcard .stprompt{font-family:var(--hfont);font-size:1.7rem;font-weight:780;text-align:center;padding:18px 6px 22px;line-height:1.25}
+.stprompt.def{font-family:var(--pfont);font-size:1.15rem;font-weight:500;line-height:1.55}
+.stprompt.sm{font-size:1.15rem;padding:4px 0 10px;text-align:left}
+.stprompt.sm.def{font-size:1rem}
+.typeform{display:flex;gap:8px;margin-bottom:8px} .typeform .inp{flex:1;font-size:1.05rem}
+.typed{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px;border-radius:var(--rs);margin-bottom:6px}
+.typed b{font-size:1.2rem} .typed.ok{background:var(--good-soft)} .typed.no{background:var(--bad-soft)}
+.stcenter{text-align:center;padding:28px 20px}
+.stcenter h2{margin:6px 0}
+.stlist{display:grid;gap:6px;text-align:left;margin-top:14px;max-height:320px;overflow:auto}
+.sti{display:grid;grid-template-columns:minmax(90px,.4fr) 1fr auto;gap:12px;align-items:baseline;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface2);font-size:.9rem}
+.sti em{font-style:normal;font-size:.75rem;color:var(--warn);font-weight:700}
+.tq{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.tq:first-child{border-top:0;padding-top:4px}
+.tqn{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--surface3);font-weight:800;font-size:.82rem}
+.tq.answered .tqn{background:var(--accent-soft);color:var(--accent)}
+.tq.right .tqn{background:var(--good);color:#fff} .tq.wrong .tqn{background:var(--bad);color:#fff}
+.tfp{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin-bottom:10px;font-size:1.02rem}
+.seg button.ok{outline:2px solid var(--good)}
+/* ---------- study time ---------- */
+.tstud{display:inline-flex;align-items:center;gap:5px;margin-left:4px;padding:2px 10px;border-radius:20px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.85rem;white-space:nowrap}
+.ttiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ttiles>div{background:var(--surface2);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;display:flex;flex-direction:column}
+.ttiles b{font-family:var(--hfont);font-size:1.3rem}
+.chart.sm{height:110px}
+.heat{display:flex;gap:4px;overflow-x:auto;padding-bottom:4px}
+.hw{display:grid;grid-template-rows:repeat(7,14px);gap:4px}
+.heat i,.hleg i{display:block;width:14px;height:14px;border-radius:4px;background:var(--surface3)}
+.heat i.h-1{visibility:hidden}
+.heat i.h1,.hleg i.h1{background:color-mix(in srgb,var(--good) 30%,var(--surface3))}
+.heat i.h2,.hleg i.h2{background:color-mix(in srgb,var(--good) 55%,var(--surface3))}
+.heat i.h3,.hleg i.h3{background:color-mix(in srgb,var(--good) 80%,var(--surface3))}
+.heat i.h4,.hleg i.h4{background:var(--good)}
+.hleg{display:flex;align-items:center;gap:4px;justify-content:flex-end;margin-top:8px}
+.hleg i{width:12px;height:12px}
+/* ---------- predictor extras ---------- */
+.wigrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
+.wi{display:grid;grid-template-columns:minmax(0,1fr) 120px 62px;gap:10px;align-items:center;padding:7px 0;font-size:.88rem}
+.wi input[type=range]{width:100%;accent-color:var(--accent)}
+.wi em{font-style:normal;font-size:.78rem;font-weight:750;color:var(--muted);text-align:right}
+.wi em.up{color:var(--good)}
+.wi.chk{grid-template-columns:auto 1fr;font-weight:650}
+.wiout{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:14px;padding:12px 16px;background:var(--surface2);border:1px solid var(--line);border-radius:var(--rs)}
+.wiout>div{display:flex;flex-direction:column}
+.wiout b{font-family:var(--hfont);font-size:1.6rem}
+.wiout b.up{color:var(--good)}
+.wiout .btn{margin-left:auto}
+.hchart svg{width:100%;height:110px;display:block;margin:6px 0}
+.hchart .pl{fill:none;stroke:var(--accent);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.hchart .fd{fill:var(--eng);stroke:var(--surface);stroke-width:2;vector-effect:non-scaling-stroke}
+.hchart .tline{stroke:var(--good);stroke-width:1.5;stroke-dasharray:4 3;vector-effect:non-scaling-stroke}
+.lg{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 3px 0 8px;vertical-align:-1px}
+.lg.pl{background:var(--accent)} .lg.fd{background:var(--eng);border-radius:50%} .lg.tl{background:var(--good)}
+@media (max-width:860px){
+  .ttiles{grid-template-columns:1fr 1fr}
+  .wigrid{grid-template-columns:1fr}
+  .wi{grid-template-columns:minmax(0,1fr) 96px 56px}
+  .modes button span{font-size:.78rem}
+  .modes button{padding:8px 6px}
+  .stcard .stprompt{font-size:1.4rem}
+  .sti{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -1260,6 +1400,85 @@ const DECKS = {
   formulas: FORMULA_CARDS.map(f=>({id:"f:"+f[0], front:`<div class="word" style="font-size:1.7rem">${f[0]}</div>`, back:`<div class="fml">${f[1]}</div>${f[2]?`<div class="ex">${f[2]}</div>`:""}`}))
 };
 const DECK_NAMES = {vocab:"Vocabulary", grammar:"Grammar Rules", formulas:"Math Formulas"};
+
+/* ---- v9: more SAT-style reading & writing (purpose, structure, cross-text, data, inference) ---- */
+add("read","Which choice best states the main purpose of the text?",
+ ["To explain why a project with an unlikely outcome was still considered valuable","To argue that other civilizations will probably find the Voyager record","To describe the technical challenges of launching Voyager 1","To criticize Carl Sagan for supporting an impractical project"],
+ "The text admits the odds of the record being found are “vanishingly small,” then gives Sagan’s reason the project was “still” worthwhile. Its purpose is to explain that value despite the unlikely outcome. Nothing suggests the record will probably be found, and the text supports Sagan rather than criticizing him.",
+ "In 1977, Voyager 1 left Earth carrying a golden record of sounds and images meant to represent life on Earth. Its designers knew the odds that any other civilization would ever find the record were vanishingly small. Still, astronomer Carl Sagan argued that the project was worthwhile: preparing the record forced humans to decide what about themselves was worth sharing.");
+add("read","Which choice best describes the overall structure of the text?",
+ ["It presents a common assumption, offers evidence that challenges it, and then describes a proposed explanation.","It describes an experiment, reports its results, and then explains why the results were rejected.","It compares two species of octopus and then argues that one is more intelligent.","It traces the history of octopus research from its beginnings to the present."],
+ "Sentence 1 gives an assumption (“many people assume”), sentence 2 challenges it with evidence (solving puzzles, opening jars), and sentence 3 gives researchers’ proposed explanation. No experiment, species comparison, or history is described.",
+ "Many people assume that octopuses, being solitary animals, have little need for intelligence. Yet octopuses solve puzzles, open jars, and can recognize individual human faces. Some researchers now suggest that the octopus’s short life and lack of parental care may actually explain its intelligence: with no parent to learn from, each octopus must figure out the world on its own.");
+add("read","Based on the texts, how would the researchers in Text 2 most likely respond to the economists in Text 1?",
+ ["By arguing that the economists overlook ways higher wages can lower other business costs","By agreeing that higher wages always lead businesses to hire fewer workers","By claiming that minimum wage increases affect only large corporations","By suggesting that restaurants should be exempt from minimum wage laws"],
+ "Text 2’s researchers found employment did not fall and explain that higher wages reduced costly turnover, “offsetting the expense.” So they’d say Text 1 ignores how higher wages can lower other costs. They clearly don’t agree with Text 1, and they say nothing about corporations or exemptions.",
+ "<b>Text 1</b><br>Some economists argue that raising the minimum wage reduces employment. When labor becomes more expensive, they reason, businesses respond by hiring fewer workers.<br><br><b>Text 2</b><br>A study compared restaurants in neighboring counties on opposite sides of a state border. When one state raised its minimum wage, restaurant employment there did not fall relative to the neighboring state. The researchers suggest that higher wages reduced costly employee turnover, offsetting much of the added expense.");
+add("read","Which choice most logically completes the text?",
+ ["This suggests that slower, car-free traffic may expose businesses to more potential customers than fast-moving car traffic does.","This suggests that most residents of Bogotá do not own cars.","This suggests that shop owners in Bogotá prefer to close their stores on Sundays.","This suggests that cycling is more popular in Bogotá than in any other city."],
+ "Shops got busier as cyclists and walkers moved “slowly past their storefronts.” The logical conclusion connects slow, car-free traffic to more customers. Car ownership, store closings, and comparisons with other cities are not supported.",
+ "When the city of Bogotá closed more than 120 kilometers of streets to cars every Sunday, officials worried that businesses along those routes would lose customers. Instead, many shop owners reported busier Sundays than before, as thousands of cyclists and walkers moved slowly past their storefronts. "+BL);
+add("evid","Which choice most effectively uses data from the table to support the student’s claim?",
+ ["The percentage of students getting at least 8 hours of sleep fell from 31% in 9th grade to 15% in 12th grade.","Some 10th graders reported getting at least 8 hours of sleep on school nights.","The survey included 400 students from all four grades.","11th graders were more likely than 12th graders to get at least 8 hours of sleep."],
+ "The claim is about a decline across all of high school, so the best evidence compares the start (31% in 9th grade) with the end (15% in 12th grade). The 11th-vs-12th comparison is true but covers only two grades.",
+ "A student surveyed 400 high school students about sleep on school nights. The student claims that the share of students getting enough sleep declines as students move through high school.<br><br><table class=\"dztab\"><tr><th>Grade</th><td>9th</td><td>10th</td><td>11th</td><td>12th</td></tr><tr><th>At least 8 hours</th><td>31%</td><td>24%</td><td>18%</td><td>15%</td></tr></table>");
+add("evid","Which quotation from the story most effectively illustrates the claim?",
+ ["“Everyone admired the sunset, but I was watching the gull with the bent feather, the one that always landed last.”","“My father kept the lamp burning every night for thirty years.”","“The storm arrived two days earlier than the radio had promised.”","“I left the island when I was nineteen and did not return for a decade.”"],
+ "The claim is that Ines notices small details others miss. Only the first quotation shows this: while others watch the sunset, she notices one gull’s bent feather. The others describe her father, the weather, and her life story.",
+ "In the short story “The Keeper’s Daughter,” the narrator, Ines, is portrayed as someone who notices small details that others overlook.");
+add("wic",WIC,["alleviate","exacerbate","commemorate","replicate"],
+ "The policy was “intended” to do one thing but “instead” gave each side new complaints, so it was meant to reduce tensions: “alleviate” (ease). “Exacerbate” means worsen, which is what actually happened, not the intent.",
+ "The new policy was intended to "+BL+" tensions between the two departments, but instead it gave each side a fresh reason to complain.");
+add("wic",WIC,["incisive","verbose","ambivalent","superficial"],
+ "In just three sentences the critic identified the central flaw and a fix, so the review was sharp and penetrating: “incisive.” “Verbose” (wordy) contradicts “brief,” and “superficial” contradicts finding the central flaw.",
+ "Although the critic’s review was brief, it was remarkably "+BL+": in just three sentences, she identified the film’s central flaw and suggested how it might have been fixed.");
+add("wic",WIC,["unreliable","ornate","comprehensive","contemporary"],
+ "The maps showed islands that didn’t exist and missed ones that did, because reports were hard to verify, so they were “unreliable.” “Comprehensive” (complete) is the opposite of what’s described.",
+ "Early maps of the Pacific were often "+BL+", showing islands that did not exist and omitting ones that did, because sailors’ reports were difficult to verify.");
+add("trans",TRN,["Nevertheless,","Therefore,","For example,","Similarly,"],
+ "Reefs cover a tiny area, yet they support a huge share of species. That’s a contrast between expectation and reality, so “Nevertheless” fits.",
+ "Coral reefs cover less than 1% of the ocean floor. "+BL+" they support roughly a quarter of all known marine species.");
+add("trans",TRN,["However,","For instance,","As a result,","Similarly,"],
+ "The text contrasts the early sections (7th century BCE) with the famous stretches built much later. “However” signals that contrast. The later stretches aren’t an example of the early ones, or a result of them.",
+ "The Great Wall of China was not built all at once. Its earliest sections date to the 7th century BCE. "+BL+" the most famous stretches, made of brick and stone, were built during the Ming dynasty, roughly two thousand years later.");
+add("trans",TRN,["In reality,","Similarly,","For example,","Therefore,"],
+ "The first sentence gives an appearance (single organisms) and the second gives the truth (a partnership). “In reality” signals that correction.",
+ "Lichens look like single organisms. "+BL+" each lichen is a partnership between a fungus and an alga or cyanobacterium.");
+add("synth",SYN,["Founded by Wangari Maathai in 1977, the Green Belt Movement has planted more than 51 million trees in Kenya.","In 2004, Wangari Maathai became the first African woman to win the Nobel Peace Prize.","Wangari Maathai, a Kenyan environmental activist, founded the Green Belt Movement.","The Green Belt Movement was founded in Kenya in 1977."],
+ "The goal is to emphasize the SCALE of the movement’s work. Only the first choice includes the number of trees planted (more than 51 million).",
+ "While researching a topic, a student has taken the following notes:<ul><li>Wangari Maathai was a Kenyan environmental activist.</li><li>In 1977, she founded the Green Belt Movement.</li><li>The movement has planted more than 51 million trees in Kenya.</li><li>In 2004, Maathai became the first African woman to win the Nobel Peace Prize.</li></ul>The student wants to emphasize the scale of the Green Belt Movement’s work.");
+gq("punc","The museum’s newest exhibit features artifacts from three ancient ___ Egypt, Mesopotamia, and the Indus Valley.",
+ ["civilizations:","civilizations;","civilizations, such as:","civilizations"],
+ "A colon can introduce a list after a complete sentence. A semicolon must be followed by an independent clause, and a colon shouldn’t follow “such as.”");
+gq("sva","The collection of letters written by the poet during her travels ___ now housed in a university library.",
+ ["is","are","were","have been"],
+ "The subject is “collection” (singular). “Of letters written by the poet during her travels” is a modifier, so the verb must be singular and present: “is.”");
+gq("mod","Having trained for months, ___",
+ ["Dana found the marathon easier than she had expected.","the marathon felt easier than Dana had expected.","the marathon was easier for Dana than expected.","it was easier than Dana expected to run the marathon."],
+ "The opening phrase describes whoever trained, which is Dana, so “Dana” must come right after the comma. The other choices make it sound like the marathon (or “it”) did the training.");
+gq("conc","The town’s festival, ___ attracts visitors from across the region.",
+ ["held each July,","held each July every year,","which is held annually each July,","held each and every July annually,"],
+ "“Each July” already means every year, so “every year” and “annually” are redundant. The shortest choice says it all.");
+add("read","Which choice best states the main idea of the text?",
+ ["The narrator comes to realize that her grandmother’s cooking relied on experience and feel rather than exact measurements.","The narrator regrets never asking her grandmother to write down her recipes.","The narrator’s grandmother refused to share her recipes with anyone.","The narrator believes bread tastes better when made without measuring cups."],
+ "The narrator was frustrated by “Enough,” then, with her own hands in the dough, understood her grandmother measured “with something other than cups,” meaning feel and experience. The grandmother did answer her, so she didn’t refuse to share.",
+ "Grandmother never wrote down her recipes. When I asked her how much flour went into the bread, she shrugged and said, “Enough.” For years this frustrated me. Only after she was gone, standing in her kitchen with my hands in the dough, did I understand: she had been measuring with something other than cups.");
+add("read","Which choice most logically completes the text?",
+ ["the plants may respond to the sound of pollinators by making their nectar more attractive.","the recording caused the plants to grow taller than plants in the other greenhouse.","bees prefer to visit greenhouses that receive more light.","temperature has a greater effect on nectar than sound does."],
+ "The only difference between greenhouses was the buzzing sound, and nectar got sweeter, so the plants may respond to pollinator sounds. Height, light, and temperature weren’t compared (light and temperature were kept the same).",
+ "Researchers grew identical seeds in two greenhouses kept at the same temperature and given the same water and light. In one greenhouse, a recording of buzzing bees played for several hours each day. Plants in that greenhouse produced nectar that was, on average, 20% sweeter. The researchers concluded that "+BL);
+add("evid","Which choice most effectively uses data from the table to support the researcher’s claim?",
+ ["After falling from 4.0 hectares to 2.5 hectares over three winters, the area occupied jumped to 6.1 hectares before dropping to 2.8 hectares.","The area occupied in the winter of 2015–16 was 4.0 hectares.","The area occupied in the winter of 2019–20 was smaller than in the winter of 2015–16.","The area occupied decreased from the winter of 2016–17 to the winter of 2017–18."],
+ "The claim is that the population “rises and falls” rather than steadily declining. Only the first choice shows both falls AND a rise (to 6.1). The others show a single value or only a decrease.",
+ "Monarch butterflies spend the winter in forests in central Mexico, and scientists estimate their population by the forest area the colonies occupy. A researcher claims that the population does not decline steadily but instead rises and falls from year to year.<br><br><table class=\"dztab\"><tr><th>Winter</th><td>2015–16</td><td>2016–17</td><td>2017–18</td><td>2018–19</td><td>2019–20</td></tr><tr><th>Hectares</th><td>4.0</td><td>2.9</td><td>2.5</td><td>6.1</td><td>2.8</td></tr></table>");
+add("read","Which choice best describes the function of the underlined sentence in the text as a whole?",
+ ["It describes a technique that the text then credits with a particular effect.","It introduces a criticism of the series that the text goes on to dismiss.","It explains why the series focuses on the movement to Northern cities.","It offers a fact about the painter’s life that is unrelated to the series."],
+ "The underlined sentence describes HOW Lawrence painted (one color across all panels at once), and the next sentence says “This method” gave the series its unity: a technique, then its effect. No criticism is mentioned.",
+ "The painter Jacob Lawrence completed his <i>Migration Series</i>, 60 panels about the movement of Black Americans from the rural South to Northern cities, in 1941. <u>He worked on all 60 panels at the same time, applying one color across every panel before moving on to the next.</u> This method gave the series a striking visual unity.");
+add("read","Based on the texts, how would the historians in Text 2 most likely view the description in Text 1?",
+ ["As overstating how abruptly Roman society changed","As correct in describing the period as a sudden collapse","As focusing too much on the Eastern Roman Empire","As underestimating how quickly Roman institutions disappeared"],
+ "Text 1 describes a “sudden collapse.” Text 2 says it was a “gradual transformation” in which Roman law, language, and institutions continued for centuries. So Text 2 would see Text 1 as exaggerating how abrupt the change was.",
+ "<b>Text 1</b><br>For generations, many historians described the fall of the Western Roman Empire in 476 CE as a sudden collapse, in which invading groups swept away Roman civilization almost overnight.<br><br><b>Text 2</b><br>Many recent historians prefer to describe the period as a gradual transformation. They point out that Roman law, the Latin language, and Roman institutions such as the Church continued for centuries, adapted by the new kingdoms rather than destroyed by them.");
 
 /* =====================================================================
    HELPERS
@@ -3090,7 +3309,7 @@ function loadProfiles(){
 }
 function savePro(){ lsSet(PKEY,JSON.stringify(P)); }
 function DEFSET(){ return {theme:"system",accent:"indigo",size:"m",radius:"round",density:"comfy",pfont:"serif",motion:true,hints:true,autoNext:0,sound:false,showGen:true,confetti:true,ufont:"jakarta",hfont:"fraunces",mixE:60,timeMult:1,showTimer:true,confirmLeave:true}; }
-function DEF(){ return {profile:{name:"",email:"",remind:true,secret:"",grade:"9",test:"SAT",target:"",date:"",goal:20,color:0},settings:DEFSET(),stats:{},days:{},streak:{cur:0,best:0},missed:[],cards:{},tests:[],custom:[],seenQ:[],recentSig:[],hist:[],full:[],fit:{},plog:{},dz:{n:0,c:0,h:0}}; }
+function DEF(){ return {profile:{name:"",email:"",remind:true,secret:"",grade:"9",test:"SAT",target:"",date:"",goal:20,color:0},settings:DEFSET(),stats:{},days:{},streak:{cur:0,best:0},missed:[],cards:{},tests:[],custom:[],seenQ:[],recentSig:[],hist:[],full:[],fit:{},plog:{},dz:{n:0,c:0,h:0},arcade:{best:{},daily:{},badges:[],plays:0,xp:0},srs:{},time:{days:{},by:{},total:0}}; }
 function normalize(o){
   const d=DEF(); if(!o||typeof o!=="object") return d;
   for(const k of ["stats","days","cards"]) if(o[k]&&typeof o[k]==="object"&&!Array.isArray(o[k])) d[k]=o[k];
@@ -3107,6 +3326,13 @@ function normalize(o){
   if(Array.isArray(o.recentSig)) d.recentSig=o.recentSig.filter(x=>typeof x==="string").slice(-800);
   if(Array.isArray(o.hist)) d.hist=o.hist.filter(r=>Array.isArray(r)&&r.length>=6&&r.every(x=>typeof x==="number")).slice(-4000);
   if(Array.isArray(o.full)) d.full=o.full.filter(x=>x&&typeof x==="object"&&typeof x.total==="number"&&Array.isArray(x.mods)).slice(-30);
+  if(o.srs&&typeof o.srs==="object") for(const k in o.srs){ const r=o.srs[k]; if(r&&typeof r==="object"){ d.srs[k]={}; for(const id in r){ const x=r[id]; if(x&&typeof x.b==="number"&&typeof x.d==="number") d.srs[k][id]={b:clamp(x.b,0,6),d:x.d}; } } }
+  if(o.time&&typeof o.time==="object"){ const t=o.time; if(t.days&&typeof t.days==="object") for(const k in t.days) if(/^\d{4}-\d\d-\d\d$/.test(k)&&typeof t.days[k]==="number") d.time.days[k]=Math.max(0,t.days[k]); if(t.by&&typeof t.by==="object") for(const k in t.by) if(typeof t.by[k]==="number") d.time.by[String(k).slice(0,30)]=Math.max(0,t.by[k]); d.time.total=Math.max(0,+t.total||0); }
+  if(o.arcade&&typeof o.arcade==="object"){ const a=o.arcade, D=d.arcade;
+    if(a.best&&typeof a.best==="object") for(const k in a.best) if(typeof a.best[k]==="number") D.best[k]=a.best[k];
+    if(a.daily&&typeof a.daily==="object") for(const k in a.daily){ const x=a.daily[k]; if(/^\d{4}-\d\d-\d\d$/.test(k)&&x&&typeof x.c==="number"&&typeof x.r==="string") D.daily[k]={c:x.c,secs:+x.secs||0,score:+x.score||0,r:x.r.replace(/[^01]/g,"").slice(0,10)}; }
+    if(Array.isArray(a.badges)) D.badges=a.badges.filter(x=>typeof x==="string").slice(0,60);
+    D.plays=+a.plays||0; D.xp=Math.max(0,+a.xp||0); }
   if(o.dz&&typeof o.dz==="object") for(const k of ["n","c","h"]) d.dz[k]=Math.max(0,+o.dz[k]||0);
   if(o.fit&&typeof o.fit==="object"&&!Array.isArray(o.fit)) for(const k in o.fit) if(typeof o.fit[k]==="string") d.fit[k]=o.fit[k];
   if(o.plog&&typeof o.plog==="object"&&!Array.isArray(o.plog)) for(const k in o.plog) if(Array.isArray(o.plog[k])) d.plog[k]=o.plog[k];
@@ -3200,10 +3426,13 @@ function drawQuestion(mode,seen){
 const $=id=>document.getElementById(id);
 const app=$("app");
 let view="home", timerId=null, autoTimer=null, sess=null, T=null;
-const NAV=[["home","Home","Dashboard"],["practice","Practice","Practice"],["test","Test","Timed Test"],["full","Full test","Full Practice Test"],["desmos","Desmos","Desmos"],["review","Review","Review"],["cards","Cards","Flashcards"],["progress","Stats","Progress"],["predict","Score","Score Predictor"],["settings","Settings","Settings"]];
-const TITLES={desmos:"Desmos Practice",full:"Full Practice Test",predict:"Score Predictor",practice:"Practice",test:"Timed Test",review:"Review",cards:"Flashcards",progress:"Progress",settings:"Settings"};
-const SUBS={desmos:"Practice the graphing calculator built into the digital SAT.",full:"Four timed modules like the digital SAT. Module 2 of each section is harder.",predict:"Your predicted SAT and ACT scores, and which test suits you best.",practice:"Untimed questions with instant feedback and explanations.",test:"Practice under real-test pacing with a countdown.",review:"The questions you missed, ready for another try.",cards:"Vocabulary, grammar rules, and math formulas.",progress:"How you’re doing, topic by topic.",settings:"Make Prep Lab look and work the way you like."};
+const NAV=[["home","Home","Dashboard"],["practice","Practice","Practice"],["test","Test","Timed Test"],["full","Full test","Full Practice Test"],["desmos","Desmos","Desmos"],["arcade","Arcade","Arcade"],["review","Review","Review"],["cards","Cards","Flashcards"],["progress","Stats","Progress"],["predict","Score","Score Predictor"],["settings","Settings","Settings"]];
+const TITLES={arcade:"Arcade",desmos:"Desmos Practice",full:"Full Practice Test",predict:"Score Predictor",practice:"Practice",test:"Timed Test",review:"Review",cards:"Flashcards",progress:"Progress",settings:"Settings"};
+const SUBS={arcade:"Games that make practice fun. Every answer still counts.",desmos:"Practice the graphing calculator built into the digital SAT.",full:"Four timed modules like the digital SAT. Module 2 of each section is harder.",predict:"Your predicted SAT and ACT scores, and which test suits you best.",practice:"Untimed questions with instant feedback and explanations.",test:"Practice under real-test pacing with a countdown.",review:"The questions you missed, ready for another try.",cards:"Vocabulary, grammar rules, and math formulas.",progress:"How you’re doing, topic by topic.",settings:"Make Prep Lab look and work the way you like."};
 const IC={
+ arcade:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="15.5" cy="11.5" r="1"/><circle cx="18" cy="14" r="1"/>',
+ heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+ lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
  desmos:'<path d="M3 3v18h18"/><path d="M6 17c2.5-11 5.5-11 8 0 1.2 4 3.5 3 5-2"/>',
  copy:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
  ext:'<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
@@ -3334,6 +3563,7 @@ function renderNav(){
       <div class="goalmini"><div class="row"><span>Today’s goal</span><span class="muted">${Math.min(td,g)}/${g}</span></div><div class="bar thin"><i class="${td>=g?"g":""}" style="width:${Math.min(100,Math.round(100*td/g))}%"></i></div></div>
       <button class="me" onclick="go('settings')" title="Profile and settings">${avatar(S.profile,34)}<span><b>${esc(S.profile.name)}</b><small>${gradeLabel(S.profile.grade)} · ${esc(testName())}</small></span></button>
     </div>`;
+  try{ setTimeout(()=>{ const t=$("tabbar"), on=t&&t.querySelector(".on"); if(on&&t.scrollWidth>t.clientWidth){ const r=on.offsetLeft-t.clientWidth/2+on.offsetWidth/2; t.scrollLeft=Math.max(0,r); } },0); }catch(e){}
   $("tabbar").innerHTML=NAV.filter(n=>n[0]!=="settings").map(([k,s])=>`<button class="${view===k?"on":""}" onclick="go('${k}')" aria-label="${s}" ${view===k?'aria-current="page"':""}>${ic(k,22)}<span>${s}</span>${badge(k)}</button>`).join("");
   $("topbar").innerHTML=`<div class="tt">${view==="home"?`<div class="mbrand"><span class="logo sm">${ic("star",15)}</span>Prep Lab</div>`:`<h1>${TITLES[view]}</h1><p>${SUBS[view]}</p>`}</div>
     <div class="tr"><button class="iconbtn" onclick="quickTheme()" title="Switch to ${isDark()?"light":"dark"} mode" aria-label="Switch to ${isDark()?"light":"dark"} mode">${ic(isDark()?"sun":"moon")}</button><button class="iconbtn avbtn" onclick="go('settings')" aria-label="Profile and settings">${avatar(S.profile,36)}</button></div>`;
@@ -3342,9 +3572,10 @@ function clearAuto(){ if(autoTimer){ clearTimeout(autoTimer); autoTimer=null; } 
 function go(v){
   if(T && !T.done && v!=="test"){ if(S.settings.confirmLeave && !confirm("Leave the timed test? Your answers on this test will be lost.")) return; stopTimer(); T=null; }
   if(FT && FT.phase!=="done" && v!=="full"){ if(!confirm("Leave the full practice test? Modules you already submitted stay in your stats, but this test won’t get a score.")) return; ftStop(); FT=null; }
+  if(view==="arcade"&&v!=="arcade"){ arcStop(); G=null; }
   clearAuto(); view=v; renderNav(); render(); window.scrollTo(0,0);
 }
-function render(){ ({home:rHome,practice:rPractice,test:rTest,review:rReview,cards:rCards,progress:rProgress,settings:rSettings,full:rFull,predict:rPredict,desmos:rDesmos})[view](); calcSync(); }
+function render(){ ({home:rHome,practice:rPractice,test:rTest,review:rReview,cards:rCards,progress:rProgress,settings:rSettings,full:rFull,predict:rPredict,desmos:rDesmos,arcade:rArcade})[view](); calcSync(); }
 function secTag(q){ return `<span class="tag ${q.s==="M"?"m":""}">${q.s==="M"?"Math":"English"} · ${TOPICS[q.t].n}</span>`; }
 function choicesHTML(q,picked,reveal,fn){
   return `<div class="choices">${q.c.map((c,i)=>{ let cls="choice";
@@ -3468,14 +3699,14 @@ function signIn(id){
 function enterApp(){
   const a=$("auth"); a.hidden=true; a.innerHTML="";
   $("shell").hidden=false; $("tabbar").hidden=false;
-  sess=null; T=null; FT=null; ftStop(); DZ.q=null; FC.order=[]; FC.i=0; FC.filter="all";
+  sess=null; T=null; FT=null; ftStop(); DZ.q=null; arcStop(); G=null; FC.order=[]; FC.i=0; FC.filter="all";
   applySettings();
   if(!validEmail(S.profile.email)){ showAuth("email"); return; }
   view="home"; renderNav(); render(); window.scrollTo(0,0); syncReminder(true);
 }
 function signOut(){
   if(T&&!T.done&&!confirm("Leave the timed test? Your answers on this test will be lost.")) return;
-  stopTimer(); clearAuto(); T=null; sess=null; FT=null; ftStop(); DZ.q=null; calcClose(false);
+  stopTimer(); clearAuto(); T=null; sess=null; FT=null; ftStop(); DZ.q=null; arcStop(); G=null; calcClose(false);
   P.current=null; ssDel(SKEY); savePro(); UID=null; S=DEF(); applySettings();
   showAuth(P.list.length?"pick":"signup"); window.scrollTo(0,0);
 }
@@ -3519,7 +3750,7 @@ function rHome(){
     <div>
       <p class="eyebrow">${greet()}</p>
       <h1>${esc(firstName())}, ready to practice?</h1>
-      <p class="sub">${cdTxt}${S.profile.target?` Target score: <b>${esc(S.profile.target)}</b>.`:""}</p>
+      <p class="sub">${cdTxt}${S.profile.target?` Target score: <b>${esc(S.profile.target)}</b>.`:""}${timeIn(7)>=60?` <span class="tstud">${ic("test",14)} ${fmtDur(timeIn(7))} studied this week</span>`:""}</p>
       <div class="row" style="margin-top:20px"><button class="btn pri lg" onclick="startPractice('smart')">${ic("bolt",18)} Start Smart Mix</button><button class="btn lg" onclick="go('test')">${ic("test",18)} Timed test</button></div>
     </div>
     <div class="hero-r">${ring(td/g,136,12,`${td}<span>/${g}</span>`,"today",td>=g?"var(--good)":"")}
@@ -3569,7 +3800,7 @@ function nextQ(){
 function modeLabel(m){ return m.kind==="topic"?TOPICS[m.topic].n : {E:"All English",M:"All Math",X:"Mixed",smart:"Smart Mix",review:"Review"}[m.kind]; }
 function pAnswer(i){
   if(!sess||sess.answered) return; sess.picked=i; sess.answered=true; const ok=i===sess.q.a;
-  sess.praise=pick(PRAISE); sess.n++; if(ok) sess.c++; RCTX={secs:sess.shown?(Date.now()-sess.shown)/1000:0,src:0}; rec(sess.q,ok,sess.mode.kind==="review"); RCTX={secs:0,src:0}; beep(ok); renderNav(); render();
+  sess.praise=pick(PRAISE); sess.n++; if(ok) sess.c++; RCTX={secs:sess.shown?(Date.now()-sess.shown)/1000:0,src:sess.mode.kind==="review"?4:0}; rec(sess.q,ok,sess.mode.kind==="review"); RCTX={secs:0,src:0}; beep(ok); renderNav(); render();
   const fb=document.querySelector(".fb"); if(fb&&fb.getBoundingClientRect().bottom>innerHeight) fb.scrollIntoView({behavior:S.settings.motion?"smooth":"auto",block:"nearest"});
   const last=sess.mode.kind==="review"&&!sess.queue.length;
   if(ok && S.settings.autoNext && !last){ clearAuto(); const s=sess; autoTimer=setTimeout(()=>{ autoTimer=null; if(sess===s&&sess.answered) pNext(); },S.settings.autoNext); }
@@ -3713,7 +3944,7 @@ function rReview(){
 /* =====================================================================
    FLASHCARDS
    ===================================================================== */
-const FC={deck:"vocab",filter:"all",order:[],i:0,edit:false,editCard:null};
+const FC={deck:"vocab",filter:"all",order:[],i:0,edit:false,editCard:null,mode:"cards"};
 function customSet(key){ return typeof key==="string"&&key.startsWith("c:")? (S.custom.find(s=>"c:"+s.id===key)||null) : null; }
 function deckList(){ return Object.keys(DECKS).map(k=>({key:k,name:DECK_NAMES[k],custom:false})).concat(S.custom.map(s=>({key:"c:"+s.id,name:s.name,custom:true}))); }
 function deckName(key){ return DECK_NAMES[key]||(customSet(key)||{}).name||"Flashcards"; }
@@ -3726,11 +3957,11 @@ function fcValid(){ if(!DECKS[FC.deck]&&!customSet(FC.deck)){ FC.deck="vocab"; F
 function fcBuild(shuf){ const d=deckCards(FC.deck), m=S.cards[FC.deck]||{};
   const list=d.filter(c=> FC.filter==="all" || (FC.filter==="learn"&&m[c.id]==="learn") || (FC.filter==="notknown"&&m[c.id]!=="know"));
   FC.order=(shuf?shuffle(list):list).map(c=>c.id); FC.i=0; }
-function fcSet(deck){ FC.deck=deck; FC.filter="all"; FC.edit=false; FC.editCard=null; fcValid(); fcBuild(false); rCards(); }
+function fcSet(deck){ ST=null; FC.deck=deck; FC.filter="all"; FC.edit=false; FC.editCard=null; fcValid(); fcBuild(false); rCards(); }
 function fcFilter(f){ FC.filter=f; fcBuild(false); rCards(); }
 function fcFlip(){ const el=$("card3d"); if(el) el.classList.toggle("flipped"); }
 function fcMove(d){ if(!FC.order.length) return; FC.i=(FC.i+d+FC.order.length)%FC.order.length; rCards(); }
-function fcMark(v){ if(!FC.order.length) return; const id=FC.order[FC.i]; (S.cards[FC.deck]=S.cards[FC.deck]||{})[id]=v; save(); fcMove(1); }
+function fcMark(v){ if(!FC.order.length) return; const id=FC.order[FC.i]; (S.cards[FC.deck]=S.cards[FC.deck]||{})[id]=v; srsMark(FC.deck,id,v==="know",true); save(); fcMove(1); }
 function fcReset(){ if(confirm(`Reset “know it / still learning” marks for ${deckName(FC.deck)}?`)){ S.cards[FC.deck]={}; save(); fcBuild(false); rCards(); } }
 
 /* ---- your own sets ---- */
@@ -3801,19 +4032,21 @@ function fcEditor(){
   </section>
   <div class="row between"><span class="muted mini">Your sets are saved with your profile and included in backups.</span><button class="btn bad sm" onclick="fcDeleteSet()">${ic("trash",15)} Delete this set</button></div></div>`;
 }
+function decksBar(){ return `<div class="decks">${deckList().map(dk=>{ const k=dk.key, cards=deckCards(k), mm=S.cards[k]||{}, kn=cards.filter(c=>mm[c.id]==="know").length;
+      return `<button class="deck ${FC.deck===k?"on":""}" onclick="fcSet('${k}')"><b>${esc(dk.name)}</b><small>${dk.custom?`Your set · `:""}${kn}/${cards.length} known</small><div class="bar thin"><i class="g" style="width:${cards.length?Math.round(100*kn/cards.length):0}%"></i></div></button>`; }).join("")}
+      <button class="deck new" onclick="fcNewSet()">${ic("plus",18)}<b>New set</b><small>Make your own cards</small></button></div>`; }
 function rCards(){
   fcValid();
   const cs=customSet(FC.deck);
   if(FC.edit&&cs){ app.innerHTML=fcEditor(); return; }
   FC.edit=false;
+  if(FC.mode&&FC.mode!=="cards"){ app.innerHTML=`<div class="fcwrap">${decksBar()}${modeBar()}${studyView()}</div>`; focusStudy(); return; }
   if(!FC.order.length && FC.filter==="all") fcBuild(false);
   const d=deckCards(FC.deck), m=S.cards[FC.deck]||{};
   const card=FC.order.length? d.find(c=>c.id===FC.order[FC.i]) : null; const st=card?m[card.id]:null;
   const stp=st?`<span class="pillst ${st}">${st==="know"?"Know it":"Still learning"}</span>`:"";
   app.innerHTML=`<div class="fcwrap">
-    <div class="decks">${deckList().map(dk=>{ const k=dk.key, cards=deckCards(k), mm=S.cards[k]||{}, kn=cards.filter(c=>mm[c.id]==="know").length;
-      return `<button class="deck ${FC.deck===k?"on":""}" onclick="fcSet('${k}')"><b>${esc(dk.name)}</b><small>${dk.custom?`Your set · `:""}${kn}/${cards.length} known</small><div class="bar thin"><i class="g" style="width:${cards.length?Math.round(100*kn/cards.length):0}%"></i></div></button>`; }).join("")}
-      <button class="deck new" onclick="fcNewSet()">${ic("plus",18)}<b>New set</b><small>Make your own cards</small></button></div>
+    ${decksBar()}${modeBar()}
     <div class="row between"><div class="seg">${[["all","All"],["notknown","Not known yet"],["learn","Still learning"]].map(([k,l])=>`<button class="${FC.filter===k?"on":""}" onclick="fcFilter('${k}')">${l}</button>`).join("")}</div>
       <span class="row" style="gap:6px">${cs?`<button class="btn sm" onclick="fcEditOpen()">${ic("practice",15)} Edit set</button>`:""}<button class="btn sm ghost" onclick="fcBuild(true);rCards()">${ic("shuffle",15)} Shuffle</button><button class="btn sm ghost" onclick="fcReset()">Reset</button></span></div>
     ${card?`<div class="card3d" id="card3d" tabindex="0" onclick="fcFlip()" role="button" aria-label="Flip card">
@@ -3833,13 +4066,13 @@ function rProgress(){
   const mx=Math.max(goal(),5,...days.map(x=>x[1]));
   const row=k=>{ const s=S.stats[k], a=acc(k); return `<tr><td>${TOPICS[k].n}</td><td style="width:34%"><div class="bar thin"><i class="${barCls(a)}" style="width:${a||0}%"></i></div></td><td class="n"><b>${s&&s.n?a+"%":"—"}</b></td><td class="n muted">${s?s.c+"/"+s.n:"0/0"}</td><td class="n"><button class="btn sm ghost" onclick="startPractice('topic','${k}')" aria-label="Practice ${TOPICS[k].n}">${ic("arrow",15)}</button></td></tr>`; };
   const lastT=S.tests[S.tests.length-1];
-  app.innerHTML=`<div class="tiles">
+  app.innerHTML=timePanel()+`<div class="tiles">
     ${tile("check","Total answered",t.n,`${t.p}% accuracy`)}
     ${tile("flame","Day streak",dayStreak(),"consecutive days","hot")}
     ${tile("trophy","Answer streak",S.streak.cur,`Best ever: ${S.streak.best}`,"good")}
     ${tile("test","Tests taken",S.tests.length,lastT?`Last: ${Math.round(100*lastT.c/lastT.n)}%`:"None yet","eng")}
   </div>
-  <section class="panel"><div class="ph"><h3>Last 14 days</h3><span class="muted mini">Daily goal: ${goal()}</span></div>
+  ${heatmap()}<section class="panel"><div class="ph"><h3>Last 14 days</h3><span class="muted mini">Daily goal: ${goal()}</span></div>
     <div class="chart">${days.map(([d,n,isT])=>`<div class="c ${isT?"today":""}" title="${dkey(d)}: ${n} question${n===1?"":"s"}"><i style="height:${Math.round(100*n/mx)}%;${n>=goal()?"background:var(--good)":""}"></i><span>${d.getDate()}</span></div>`).join("")}</div></section>
   <div class="grid2">
     <section class="panel"><div class="ph"><h3>English</h3><b>${te.n?te.p+"%":"—"}</b></div><table class="prog">${ETOP.map(row).join("")}</table></section>
@@ -4020,7 +4253,7 @@ function smoothAcc(ts){ let n=0,c=0; for(const t of ts){ const s=S.stats[t]; if(
 function gatherItems(){
   const now=dayNum(), H=S.hist||[], sec={E:[],M:[]}, top={}, hn={}, hc={};
   for(const r of H){ const t=TKEYS[r[1]]; if(!t) continue;
-    const w=Math.pow(.5,Math.max(0,now-r[0])/30)*(r[5]===2?1.5:r[5]===1?1.2:1), it=[bOf(r[4]/100),r[2],w];
+    const w=Math.pow(.5,Math.max(0,now-r[0])/30)*(r[5]===2?1.5:r[5]===1?1.2:r[5]===4?.5:(r[5]===0&&r[3]>0&&r[3]<3)?.6:1), it=[bOf(r[4]/100),r[2],w];
     sec[TOPICS[t].s].push(it); (top[t]=top[t]||[]).push(it); hn[t]=(hn[t]||0)+1; hc[t]=(hc[t]||0)+r[2]; }
   // answers from before history was kept: count them at the topic's typical difficulty
   for(const t in S.stats){ const st=S.stats[t], nl=Math.max(0,st.n-(hn[t]||0)); if(!nl) continue;
@@ -4254,7 +4487,7 @@ function analyze(pr,M){
       if(mw<mr*.75) out.push({tone:"warn",ic:"bolt",t:`You may be rushing in ${nm}`,b:`Your wrong answers take about <b>${Math.round(mw)} seconds</b>, but your right answers take <b>${Math.round(mr)}</b>. Fast misses usually mean jumping to an answer before finishing the problem.`,tip:`You have time: the SAT gives ${s==="E"?71:95} seconds per ${nm} question. Use an extra 10 seconds to double-check.`});
       else if(mw>mr*1.4) out.push({tone:"info",ic:"test",t:`You get stuck on hard ${nm} questions`,b:`Wrong answers take you about <b>${Math.round(mw)} seconds</b> vs <b>${Math.round(mr)}</b> for right ones. Long struggles on one question steal time from easier ones later.`,tip:"If you’re still stuck after a minute, guess, flag it, and come back at the end. Every question is worth the same."}); } }
   // timed vs untimed
-  const tm=I.filter(x=>x.src>=1), ut=I.filter(x=>x.src===0);
+  const tm=I.filter(x=>x.src===1||x.src===2), ut=I.filter(x=>x.src===0);
   if(tm.length>=20&&ut.length>=20){ const g=resid(tm)-resid(ut);
     if(g<-.06){ const pts=r10(Math.min(150,-g*98*PPQ)); out.push({tone:"warn",ic:"test",t:"The clock costs you points",pts,b:`Under time pressure your accuracy drops about <b>${Math.round(-g*100)} percentage points</b> compared with untimed practice (adjusted for difficulty). On a full SAT that’s roughly <b>${pts} points</b>.`,tip:"Take more timed tests. The goal is to make the timed pace feel normal."}); }
     else if(g>.03) out.push({tone:"good",ic:"check",t:"You do well under the clock",b:`Your accuracy on timed tests is ${Math.round(g*100)} points <b>higher</b> than in practice (adjusted for difficulty). Test-day pressure doesn’t seem to hurt you.`}); }
@@ -4265,8 +4498,9 @@ function analyze(pr,M){
     else if(r<-.05) out.push({tone:"warn",ic:"target",t:"Hard questions are your ceiling right now",b:`On questions above your level you get <b>${pc(acc)}</b> right, less than expected. The highest scores come from the harder Module 2, so stretch yourself with tougher topics and full practice tests.`}); }
   // trend
   for(const s of ["E","M"]){ const rec=I.filter(x=>x.s===s&&x.day>=now-14), old=I.filter(x=>x.s===s&&x.day<now-14&&x.day>=now-60);
-    if(rec.length>=25&&old.length>=25){ const d=r10(125*(estTheta(rec.map(x=>[x.b,x.ok,1])).th-estTheta(old.map(x=>[x.b,x.ok,1])).th)), nm=s==="E"?"Reading &amp; Writing":"Math";
-      if(d>=20) out.push({tone:"good",ic:"progress",t:`${nm} is climbing`,b:`Your ${nm} skill over the last two weeks is about <b>+${d} points</b> higher than before. Whatever you’re doing is working.`});
+    if(rec.length>=25&&old.length>=25){ const ta=estTheta(rec.map(x=>[x.b,x.ok,1]),9), tb=estTheta(old.map(x=>[x.b,x.ok,1]),9), d=r10(125*(ta.th-tb.th)), sig=Math.abs(ta.th-tb.th)>2*Math.sqrt(ta.se*ta.se+tb.se*tb.se), nm=s==="E"?"Reading &amp; Writing":"Math";
+      if(!sig){}
+      else if(d>=20) out.push({tone:"good",ic:"progress",t:`${nm} is climbing`,b:`Your ${nm} skill over the last two weeks is about <b>+${d} points</b> higher than before. Whatever you’re doing is working.`});
       else if(d<=-20) out.push({tone:"bad",ic:"progress",t:`${nm} has slipped lately`,b:`Your ${nm} skill over the last two weeks is about <b>${d} points</b> lower than before. That can be tiredness or harder questions, but it’s worth a review session.`,tip:"Redo your Review list for this section before new questions."}); } }
   // consistency
   const byDay={}; I.filter(x=>x.day>=now-30).forEach(x=>{ (byDay[x.day]=byDay[x.day]||[]).push(x); });
@@ -4312,6 +4546,7 @@ function predictorBody(pr,M){
       <li><b>Topic by topic.</b> Your skill is adjusted up or down in each of the 8 official SAT content areas, depending on how you do in those topics compared with your overall level.</li>
       <li><b>1,000 simulated test days.</b> We ran ${sat.N.toLocaleString()} virtual digital SATs: ${54} Reading &amp; Writing and ${44} Math questions with the real mix of content, real difficulty spread, and the adaptive Module 2. You reached the harder Module 2 in <b>${pc(sat.hard.E/sat.N)}</b> of runs in R&amp;W and <b>${pc(sat.hard.M/sat.N)}</b> in Math. Each run also allows for your pacing and normal test-day ups and downs.</li>
       <li><b>Scored like the real SAT.</b> Harder questions count for more, and an easier Module 2 caps a section at about 640. Your predicted score is the <b>middle</b> result (${sat.T.med}). Eight of every ten runs landed between <b>${sat.T.lo}</b> and <b>${sat.T.hi}</b>.</li>
+      ${M.cal?`<li><b>Checked against your real results.</b> On your ${M.cal.n} full practice test${M.cal.n>1?"s":""}, you scored an average of ${Math.abs(M.cal.avg)} points ${M.cal.avg>=0?"above":"below"} what we predicted beforehand, so we adjusted your prediction by <b>${M.cal.b>0?"+":""}${M.cal.b}</b>.</li>`:`<li><b>Checked against your real results.</b> After each full practice test, we compare your actual score with what we predicted and adjust. Take a full test to calibrate your prediction.</li>`}
     </ol></details>`;
   // points lost per domain
   const lostRows=s=>SAT_DOM[s].map(d=>{ const x=domSkill(pr,s,d), bd=band(x), dc=sat.dom[d.k], q=d.q*2, ex=dc.c/dc.n*q, L=r5(M.lost[d.k]);
@@ -4365,6 +4600,7 @@ function predictorBody(pr,M){
     <section class="panel"><h3>Your target</h3><p>${tline}</p>${tS?`<div class="tgauge"><div class="row between mini muted"><span>Now ${sat.T.med}</span><span>Target ${tS}</span></div><div class="bar"><i class="${sat.T.med>=tS?"g":""}" style="width:${clamp(Math.round((sat.T.med-400)/(tS-400)*100),2,100)}%"></i></div></div>`:""}
       <p class="muted mini" style="margin-top:12px">Every right answer is worth roughly 10 points, a bit more on the harder Module 2.</p></section>
   </div>
+  ${wiPanel(pr,M,tS)}
   <section class="panel"><div class="ph"><h3>What we noticed</h3><span class="muted mini">From your last ${I.length.toLocaleString()} answers</span></div><div class="insgrid">${insH}</div></section>
   <section class="panel"><div class="ph"><h3>Your plan${tS?` to reach ${tS}`:""}</h3>${after?`<span class="muted mini">Do all of this: about <b>${after.med}</b>${after.p!=null?` (${pcp(after.p)} chance of ${tS}+)`:""}</span>`:""}</div>
     ${top.length?`<div class="plan">${top.map((x,i)=>`<div class="pstep"><span class="pn">${i+1}</span><div><b>${x.t}</b><p class="muted mini">${x.b}</p></div><span class="plus">+${x.g}<small>SAT pts</small></span><button class="btn sm" onclick="${x.btn}">${x.bl}</button></div>`).join("")}</div>`
@@ -4379,12 +4615,12 @@ function predictorBody(pr,M){
       ${pj?`<div class="proj"><div><span class="muted mini">SAT</span><b>${Math.min(1600,sat.T.med+pj.gain)}</b><small class="${pj.gain?"up":""}">${pj.gain?`+${pj.gain}`:"same"}</small></div><div><span class="muted mini">ACT</span><b>${clamp(act.med+(pj.act-pr.act.comp),1,36)}</b><small class="${pj.act>pr.act.comp?"up":""}">${pj.act>pr.act.comp?`+${pj.act-pr.act.comp}`:"same"}</small></div></div>
         <p class="muted mini">${pj.wk?`If you keep practicing about <b>${pj.wk} questions a week</b>, like the last two weeks.`:`Practice regularly over the next ${pj.cd} days to see your projected gain here.`}</p>`
         :`<p class="muted mini"><a href="#" onclick="go('settings');return false">Add your test date</a> to see a test-day projection.</p>`}
-      ${spark()||`<p class="muted mini">Come back on different days to see your predicted SAT score over time.</p>`}</section>
+      ${histChart(tS)||`<p class="muted mini">Come back on different days to see your predicted SAT score over time. Full practice test scores show up as dots.</p>`}</section>
   </div>`;
 }
 function rPredict(){
   const pr=predict(), locked=pr.n<20, nm=esc(firstName());
-  let MOD=null; if(!locked){ MOD=scoreModel(pr); pr.sat.total=MOD.sat.T.med; pr.sat.raw=MOD.sat.T.mean; pr.sat.rw=MOD.sat.SE.med; pr.sat.m=MOD.sat.SM.med; pr.act.comp=MOD.act.med; pr.act.raw=MOD.act.mean; }
+  let MOD=null; if(!locked){ MOD=scoreModel(pr); const CAL=calibration(); if(CAL.b) MOD=Object.assign({},MOD,{sat:shiftSat(MOD.sat,CAL.b),cal:CAL}); pr.sat.total=MOD.sat.T.med; pr.sat.raw=MOD.sat.T.mean; pr.sat.rw=MOD.sat.SE.med; pr.sat.m=MOD.sat.SM.med; pr.act.comp=MOD.act.med; pr.act.raw=MOD.act.mean; }
   const rc=recommend(pr);
   let top="";
   if(locked){
@@ -4471,6 +4707,7 @@ function ftNew(){
   const L=FT_LEN[ftCfg.len];
   FT={len:ftCfg.len,adapt:ftCfg.adapt,cur:0,phase:"intro",seen:new Set(),stems:new Set(),
     mods:[["E",1],["E",2],["M",1],["M",2]].map(([s,no])=>({s,no,n:L[s],level:no===1?"std":ftCfg.adapt?null:"hard",secs:ftSecs(s,L[s])}))};
+  try{ const pr=predict(); if(pr.n>=20) FT.pred=scoreModel(pr).sat.T.med; }catch(e){}
   ftStop(); render(); window.scrollTo(0,0);
 }
 function ftStartModule(){
@@ -4515,7 +4752,7 @@ function ftSecScore(s){
 function ftFinish(){
   FT.phase="done"; FT.rw=ftSecScore("E"); FT.m=ftSecScore("M"); FT.total=FT.rw+FT.m;
   const f=S.full||(S.full=[]);
-  f.push({d:today(),len:FT.len,adapt:FT.adapt,rw:FT.rw,m:FT.m,total:FT.total,mods:FT.mods.map(m=>({s:m.s,no:m.no,lv:m.level,n:m.qs.length,c:m.c,ans:m.ans.filter(a=>a!==null).length,used:m.used,secs:m.secs}))});
+  f.push({d:today(),len:FT.len,adapt:FT.adapt,rw:FT.rw,m:FT.m,total:FT.total,pred:typeof FT.pred==="number"?FT.pred:undefined,mods:FT.mods.map(m=>({s:m.s,no:m.no,lv:m.level,n:m.qs.length,c:m.c,ans:m.ans.filter(a=>a!==null).length,used:m.used,secs:m.secs}))});
   if(f.length>30) f.shift();
 }
 function ftModCard(s,no,level,n,cur,done){
@@ -4773,6 +5010,7 @@ function calcWanted(){
   if(view==="review"&&sess&&sess.q) return sess.q.s==="M";
   if(view==="test"&&T&&!T.done) return T.qs[T.idx].s==="M";
   if(view==="full"&&FT&&FT.phase==="q") return FT.mods[FT.cur].s==="M";
+  if(view==="arcade"&&G&&!G.done&&G.g!=="match"){ const q=G.g==="daily"?G.qs[G.i]:G.q; return !!q&&q.s==="M"; }
   return false;
 }
 function calcSync(){
@@ -4853,6 +5091,444 @@ function rDesmos(){
 }
 
 /* =====================================================================
+   ARCADE  (Lightning Round, Survival, Word Match, Daily Challenge, XP + badges)
+   ===================================================================== */
+let G=null, gTimer=null, arcMix="X", arcDeck="vocab";
+function A(){ return S.arcade||(S.arcade={best:{},daily:{},badges:[],plays:0,xp:0}); }
+function arcStop(){ if(gTimer){ clearInterval(gTimer); gTimer=null; } if(G&&G.auto){ clearTimeout(G.auto); G.auto=null; } }
+function lvXP(l){ return 100*(l-1)*(l-1); }
+const LV_TITLES=["Rookie","Learner","Scholar","Strategist","Expert","Master","Legend"];
+function xpInfo(){
+  let n=0,c=0; for(const k in S.stats){ n+=S.stats[k].n; c+=S.stats[k].c; }
+  const xp=n*2+c*8+(A().xp||0)+(S.full||[]).length*150; let lv=1; while(xp>=lvXP(lv+1)) lv++;
+  return {xp,lv,cur:xp-lvXP(lv),need:lvXP(lv+1)-lvXP(lv),title:LV_TITLES[Math.min(LV_TITLES.length-1,Math.floor((lv-1)/4))]};
+}
+function recG(q,ok){
+  if(G&&G.noRec) return; const before=S.days[today()]||0;
+  RCTX={secs:0,src:3}; rec(q,ok,false,true); RCTX={secs:0,src:0}; renderNav();
+  if(before<goal()&&(S.days[today()]||0)>=goal()) goalReached();
+}
+function arcDraw(kind,target){
+  const t=topicFor({kind}), gens=GEN[t]||[], bank=BANK.filter(q=>q.t===t&&!G.seen.has(q.id)), cands=[];
+  for(let i=0;i<6;i++){ let c=null; if(gens.length&&(!bank.length||Math.random()<.65)){ try{ c=pick(gens)(); }catch(e){ c=null; } } else if(bank.length) c=pick(bank); if(c&&!G.seen.has(c.gen?qsig(c):c.id)) cands.push(c); }
+  if(!cands.length) return drawQuestion({kind},G.seen);
+  const q=target==null?cands[0]:cands.sort((a,b)=>Math.abs(qDiff(a)-target)-Math.abs(qDiff(b)-target))[0];
+  rememberQ(q); G.seen.add(q.gen?qsig(q):q.id); return prep(q);
+}
+function newBest(key,val,lower){ const b=A().best, old=b[key]; if(old==null||(lower?val<old:val>old)){ b[key]=val; return old!=null||val>0; } return false; }
+function arcFinish(xp){ const a=A(); a.plays=(a.plays||0)+1; a.xp=(a.xp||0)+Math.max(0,Math.round(xp)); save(); checkBadges(true); }
+function celebrate(){ if(S.settings.confetti) confetti(); }
+
+/* ---------- Lightning Round ---------- */
+const MULT=c=>c>=10?4:c>=6?3:c>=3?2:1;
+function blitzStart(){ arcStop(); G={g:"blitz",mix:arcMix,score:0,combo:0,bestC:0,n:0,c:0,end:Date.now()+90000,seen:new Set(),miss:[]}; G.q=arcDraw(G.mix); gTimer=setInterval(gTick,250); rArcade(); window.scrollTo(0,0); }
+function blitzAns(i){
+  if(!G||G.g!=="blitz"||G.done||G.lock) return; const q=G.q, ok=i===q.a; G.pick=i; recG(q,ok); G.n++;
+  if(ok){ G.c++; G.combo++; G.bestC=Math.max(G.bestC,G.combo); G.gain=100*MULT(G.combo); G.score+=G.gain; } else { G.combo=0; G.gain=0; G.end-=3000; G.miss.push({q,i}); }
+  G.flash=ok?"ok":"no"; G.lock=true; beep(ok); rArcade();
+  G.auto=setTimeout(()=>{ if(!G||G.g!=="blitz"||G.done) return; G.lock=false; G.flash=null; G.pick=null; G.q=arcDraw(G.mix); rArcade(); }, ok?300:1100);
+}
+function blitzEnd(){ arcStop(); G.done=true; G.lock=false; G.rec=newBest("blitz"+G.mix,G.score); arcFinish(G.score/20); if(G.rec) celebrate(); rArcade(); }
+
+/* ---------- Survival ---------- */
+function survStart(){ arcStop(); G={g:"surv",mix:arcMix,lives:3,lvl:1,n:0,c:0,seen:new Set()}; survNext(); rArcade(); window.scrollTo(0,0); }
+function survTarget(){ return clamp(.3+G.lvl*.028,.3,.98); }
+function survNext(){ G.q=arcDraw(G.mix,survTarget()); G.pick=null; G.answered=false; }
+function survAns(i){
+  if(!G||G.g!=="surv"||G.answered||G.done) return; const q=G.q, ok=i===q.a; G.pick=i; G.answered=true; G.n++; recG(q,ok); beep(ok);
+  if(ok){ G.c++; rArcade(); G.auto=setTimeout(()=>{ if(!G||G.g!=="surv"||G.done) return; G.lvl++; survNext(); rArcade(); },650); }
+  else { G.lives--; if(G.lives<=0){ G.done=true; G.rec=newBest("surv",G.lvl); arcFinish(G.lvl*25); if(G.rec) celebrate(); } rArcade(); }
+}
+function survCont(){ if(!G||G.g!=="surv"||G.done) return; G.lvl++; survNext(); rArcade(); window.scrollTo(0,0); }
+
+/* ---------- Word Match ---------- */
+function matchDecks(){
+  const out=[["vocab","Vocabulary"],["formulas","Math Formulas"],["grammar","Grammar Rules"]];
+  (S.custom||[]).forEach(s=>{ if(s.cards.length>=6) out.push(["c:"+s.id,s.name]); }); return out;
+}
+function matchPairs(key){
+  if(key==="vocab") return VOCAB.map(v=>[v[0],v[2]]);
+  if(key==="formulas") return FORMULA_CARDS.map(f=>[f[0],f[1]]);
+  if(key==="grammar") return GRAMMAR_CARDS.map(g=>[g[0],g[1].length>90?g[1].slice(0,88).replace(/\s+\S*$/,"")+"…":g[1]]);
+  const s=customSet(key); return s?s.cards.map(c=>[esc(c.f),esc(c.b)]):[];
+}
+function matchStart(){
+  arcStop(); const all=shuffle(matchPairs(arcDeck)); if(all.length<6){ toast("That set needs at least 6 cards"); return; }
+  G={g:"match",deck:arcDeck,pool:all,round:0,rounds:Math.min(3,Math.floor(all.length/6)),mist:0,start:Date.now(),sel:null,bad:null}; matchRound(); gTimer=setInterval(gTick,250); rArcade(); window.scrollTo(0,0);
+}
+function matchRound(){ const ps=G.pool.slice(G.round*6,G.round*6+6); G.tiles=shuffle(ps.flatMap((p,i)=>[{id:i,s:"w",x:p[0]},{id:i,s:"d",x:p[1]}])).map(t=>Object.assign(t,{m:false})); G.left=6; G.sel=null; }
+function matchTap(k){
+  if(!G||G.g!=="match"||G.done||G.bad) return; const t=G.tiles[k]; if(t.m) return;
+  if(G.sel===null){ G.sel=k; rArcade(); return; }
+  if(G.sel===k){ G.sel=null; rArcade(); return; }
+  const a=G.tiles[G.sel];
+  if(a.id===t.id&&a.s!==t.s){ a.m=t.m=true; G.sel=null; G.left--; beep(true);
+    if(!G.left){ G.round++; if(G.round>=G.rounds){ arcStop(); G.done=true; G.secs=Math.round((Date.now()-G.start)/1000); G.score=Math.max(100,Math.round(6000-G.secs*30-G.mist*150)); G.rec=newBest("match",G.score); newBest("matchT",G.secs,true); arcFinish(G.score/30); if(G.rec) celebrate(); } else matchRound(); }
+    rArcade(); }
+  else { G.mist++; G.bad=[G.sel,k]; G.sel=null; beep(false); rArcade(); G.auto=setTimeout(()=>{ if(G&&G.g==="match"){ G.bad=null; rArcade(); } },450); }
+}
+
+/* ---------- Daily Challenge (same 10 questions for everyone today) ---------- */
+function dailyQs(){
+  let seed=17; for(const ch of "prep-lab-daily-"+today()) seed=(seed*31+ch.charCodeAt(0))|0;
+  const orig=Math.random; Math.random=rng(seed);
+  try{ const qs=[]; for(let i=0;i<10;i++){ const t=i%2?pick(MTOP):pick(ETOP), gens=GEN[t]||[], bank=BANK.filter(x=>x.t===t); let q=null;
+      if(gens.length&&(Math.random()<.7||!bank.length)){ try{ q=pick(gens)(); }catch(e){ q=null; } } if(!q) q=pick(bank); qs.push(prep(q)); }
+    return qs; }
+  finally{ Math.random=orig; }
+}
+function dailyStart(){ arcStop(); const done=!!A().daily[today()]; G={g:"daily",qs:dailyQs(),i:0,res:[],start:Date.now(),pick:null,answered:false,noRec:done,replay:done}; gTimer=setInterval(gTick,500); rArcade(); window.scrollTo(0,0); }
+function dailyAns(i){ if(!G||G.g!=="daily"||G.answered||G.done) return; const q=G.qs[G.i], ok=i===q.a; G.pick=i; G.answered=true; G.res.push(ok?1:0); recG(q,ok); beep(ok); rArcade(); }
+function dailyNext(){
+  if(!G||G.g!=="daily"||!G.answered) return;
+  if(G.i<9){ G.i++; G.pick=null; G.answered=false; rArcade(); window.scrollTo(0,0); return; }
+  arcStop(); G.done=true; G.secs=Math.round((Date.now()-G.start)/1000); G.c=G.res.reduce((a,b)=>a+b,0); G.score=G.c*100+Math.max(0,300-G.secs);
+  if(!G.replay){ A().daily[today()]={c:G.c,secs:G.secs,score:G.score,r:G.res.join("")}; const ks=Object.keys(A().daily).sort(); while(ks.length>120) delete A().daily[ks.shift()]; arcFinish(G.c*20+50); if(G.c>=8) celebrate(); }
+  rArcade(); window.scrollTo(0,0);
+}
+function dailyStreak(){ let n=0; const d=new Date(); if(!A().daily[dkey(d)]) d.setDate(d.getDate()-1); while(A().daily[dkey(d)]){ n++; d.setDate(d.getDate()-1); } return n; }
+function dailyShare(){
+  const r=A().daily[today()]; if(!r) return;
+  const txt=`Prep Lab Daily Challenge ${today()}\n${r.c}/10 in ${fmtTime(r.secs)}\n${r.r.split("").map(x=>x==="1"?"🟩":"🟥").join("")}`;
+  try{ navigator.clipboard.writeText(txt).then(()=>toast("Result copied. Paste it to your class!","good"),()=>toast("Couldn’t copy on this device")); }catch(e){ toast("Couldn’t copy on this device"); }
+}
+
+/* ---------- timer + badges ---------- */
+function gTick(){
+  if(!G||G.done){ arcStop(); return; } const el=$("gtime");
+  if(G.g==="blitz"){ const left=Math.max(0,(G.end-Date.now())/1000); if(el){ el.textContent=fmtTime(left); el.parentNode.classList.toggle("low",left<15); } if(left<=0) blitzEnd(); }
+  else if(el) el.textContent=fmtTime((Date.now()-G.start)/1000);
+}
+const BADGES=[
+  ["first","check","First Steps","Answer 10 questions",()=>totals().n>=10],
+  ["q100","book","Century","Answer 100 questions",()=>totals().n>=100],
+  ["q1000","trophy","Thousand Club","Answer 1,000 questions",()=>totals().n>=1000],
+  ["combo10","bolt","Hot Hand","Get 10 right in a row",()=>S.streak.best>=10],
+  ["combo25","bolt","Untouchable","Get 25 right in a row",()=>S.streak.best>=25],
+  ["streak7","flame","On Fire","Practice 7 days in a row",()=>dayStreak()>=7],
+  ["streak30","flame","Unstoppable","Practice 30 days in a row",()=>dayStreak()>=30],
+  ["explore","target","Explorer","Try every topic",()=>TKEYS.every(t=>S.stats[t]&&S.stats[t].n>0)],
+  ["full1","full","Marathoner","Finish a full practice test",()=>(S.full||[]).length>=1],
+  ["full1300","full","1300 Club","Score 1300+ on a full test",()=>(S.full||[]).some(f=>f.total>=1300)],
+  ["desmos","desmos","Desmos Pro","Get 25 Desmos questions right",()=>(S.dz||{}).c>=25],
+  ["cards50","cards","Card Shark","Mark 50 flashcards “know”",()=>Object.values(S.cards).reduce((n,d)=>n+Object.values(d).filter(v=>v==="know").length,0)>=50],
+  ["blitz","bolt","Lightning","Score 3,000+ in a Lightning Round",()=>Math.max(A().best.blitzX||0,A().best.blitzE||0,A().best.blitzM||0)>=3000],
+  ["surv","heart","Survivor","Reach level 15 in Survival",()=>(A().best.surv||0)>=15],
+  ["match","cards","Speed Matcher","Finish Word Match in under 90 seconds",()=>A().best.matchT!=null&&A().best.matchT<90],
+  ["daily1","calendar","Daily Player","Finish a Daily Challenge",()=>Object.keys(A().daily).length>=1],
+  ["daily10","star","Perfect Day","Get 10/10 on a Daily Challenge",()=>Object.values(A().daily).some(d=>d.c===10)],
+  ["daily5","calendar","Regular","Daily Challenge 5 days in a row",()=>dailyStreak()>=5]
+];
+function checkBadges(loud){
+  const a=A(), got=new Set(a.badges); let fresh=[];
+  for(const b of BADGES){ let ok=false; try{ ok=b[4](); }catch(e){} if(ok&&!got.has(b[0])){ a.badges.push(b[0]); fresh.push(b); } }
+  if(fresh.length){ save(); if(loud) fresh.slice(0,2).forEach((b,i)=>setTimeout(()=>toast(`Badge unlocked: ${b[2]}!`,"good"),i*900)); }
+  return fresh;
+}
+
+/* ---------- screens ---------- */
+function arcBar(left,mid,right){ return `<div class="gbar"><div class="gl">${left}</div><div class="gm">${mid}</div><div class="gr">${right}</div></div>`; }
+function gQuestion(q,pick,reveal,fn){ return `<article class="qcard ${G.flash?"fl-"+G.flash:""}"><div class="tags">${secTag(q)}</div>${qBody(q)}${choicesHTML(q,pick,reveal,fn)}`; }
+function arcHome(){
+  checkBadges(false);
+  const x=xpInfo(), a=A(), d=a.daily[today()], ds=dailyStreak(), seg=`<div class="seg sm">${[["X","Mixed"],["E","English"],["M","Math"]].map(([k,l])=>`<button class="${arcMix===k?"on":""}" onclick="arcMix='${k}';rArcade()">${l}</button>`).join("")}</div>`;
+  const best=k=>a.best[k]!=null?a.best[k].toLocaleString():"—";
+  return `<section class="panel lvcard"><div class="lvbadge"><b>${x.lv}</b><small>Level</small></div>
+    <div class="lvinfo"><div class="row between"><b>${x.title}</b><span class="muted mini">${x.xp.toLocaleString()} XP</span></div>
+      <div class="bar"><i style="width:${Math.round(100*x.cur/x.need)}%"></i></div>
+      <span class="muted mini">${(x.need-x.cur).toLocaleString()} XP to Level ${x.lv+1}. Earn XP for every answer (more for right ones), games, and full tests.</span></div></section>
+  <section class="panel daily"><div class="dl"><span class="ti hot">${ic("calendar",20)}</span><div><h3>Daily Challenge</h3><p class="muted mini">The same 10 questions for everyone today. Compare with your classmates!${ds?` · <b>${ds}-day streak</b>`:""}</p></div></div>
+    ${d?`<div class="dres"><span class="dots">${d.r.split("").map(x=>`<i class="${x==="1"?"g":"r"}"></i>`).join("")}</span><b>${d.c}/10</b><span class="muted mini">in ${fmtTime(d.secs)}</span></div>
+      <div class="row"><button class="btn pri" onclick="dailyShare()">${ic("copy",16)} Share result</button><button class="btn" onclick="dailyStart()">Play again</button></div>`
+     :`<button class="btn pri lg" onclick="dailyStart()">Play today’s challenge ${ic("arrow",18)}</button>`}</section>
+  <div class="ph"><h3 class="h-sec">Games</h3>${seg}</div>
+  <div class="games">
+    <section class="panel game g1"><span class="gi">${ic("bolt",24)}</span><h3>Lightning Round</h3><p class="muted">90 seconds. Answer as many as you can. Streaks multiply your points up to ×4. Wrong answers cost 3 seconds.</p>
+      <div class="row between"><span class="mini">Best: <b>${best("blitz"+arcMix)}</b></span><button class="btn pri" onclick="blitzStart()">Play</button></div></section>
+    <section class="panel game g2"><span class="gi">${ic("heart",24)}</span><h3>Survival</h3><p class="muted">Three lives. Every level is a little harder. How high can you climb?</p>
+      <div class="row between"><span class="mini">Best level: <b>${best("surv")}</b></span><button class="btn pri" onclick="survStart()">Play</button></div></section>
+    <section class="panel game g3"><span class="gi">${ic("cards",24)}</span><h3>Word Match</h3><p class="muted">Match each word to its meaning as fast as you can. Three rounds.</p>
+      <select class="inp sm" onchange="arcDeck=this.value" aria-label="Deck">${matchDecks().map(([k,l])=>`<option value="${esc(k)}" ${arcDeck===k?"selected":""}>${esc(l)}</option>`).join("")}</select>
+      <div class="row between"><span class="mini">Best: <b>${best("match")}</b>${a.best.matchT!=null?` · ${fmtTime(a.best.matchT)}`:""}</span><button class="btn pri" onclick="matchStart()">Play</button></div></section>
+  </div>
+  <div class="ph"><h3 class="h-sec">Badges</h3><span class="muted mini">${a.badges.length}/${BADGES.length} unlocked</span></div>
+  <div class="badges">${BADGES.map(b=>{ const on=a.badges.includes(b[0]); return `<div class="bdg ${on?"on":""}" title="${esc(b[3])}"><span class="bi">${ic(on?b[1]:"lock",20)}</span><b>${b[2]}</b><small>${b[3]}</small></div>`; }).join("")}</div>
+  <p class="muted mini" style="text-align:center;margin-top:12px">Game answers count toward your daily goal, stats, and score predictor. Missed questions go to your Review list.</p>`;
+}
+function rArcade(){ rArcade0(); try{ calcSync(); }catch(e){} }
+function rArcade0(){
+  if(!G){ app.innerHTML=arcHome(); return; }
+  const quit=`<button class="btn ghost sm" onclick="arcQuit()">${ic("back",16)} Arcade</button>`;
+  if(G.g==="blitz"){
+    if(G.done){ app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("bolt",30)}</span><h2>${G.rec?"New record!":"Time’s up!"}</h2><div class="gscore">${G.score.toLocaleString()}</div>
+      <div class="row" style="justify-content:center;gap:28px"><div class="stat"><b>${G.c}/${G.n}</b><span>correct</span></div><div class="stat"><b>${G.bestC}</b><span>best streak</span></div><div class="stat"><b>${(A().best["blitz"+G.mix]||0).toLocaleString()}</b><span>your best</span></div></div>
+      <div class="row" style="justify-content:center;margin-top:18px"><button class="btn pri" onclick="blitzStart()">Play again</button><button class="btn" onclick="arcQuit()">Arcade</button></div></section>
+      ${G.miss.length?`<section class="panel"><h3>Questions you missed</h3>${G.miss.map(({q,i},k)=>`<details class="rv"><summary><span class="dot no"></span>${k+1}. ${TOPICS[q.t].n}</summary><div class="body">${qBody(q)}${choicesHTML(q,i,true,"void")}<div class="fb">${q.e}</div></div></details>`).join("")}</section>`:""}</div>`; return; }
+    const left=Math.max(0,(G.end-Date.now())/1000), m=MULT(G.combo);
+    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<div class="timer ${left<15?"low":""}">${ic("test",20)}<span id="gtime">${fmtTime(left)}</span></div>`,`<div class="gpts"><b>${G.score.toLocaleString()}</b>${G.combo>=3?`<span class="combo x${m}">×${m}</span>`:""}</div>`)}
+      ${G.flash==="ok"?`<div class="popup">+${G.gain}</div>`:""}${gQuestion(G.q,G.pick,G.lock,"blitzAns")}<div class="actions"><span class="hint">${G.combo?`${G.combo} in a row`:"Build a streak for bonus points"}</span><span class="hint">${S.settings.hints?"<kbd>1</kbd>–<kbd>4</kbd> to answer":""}</span></div></article></div>`; return;
+  }
+  if(G.g==="surv"){
+    const hearts=[0,1,2].map(i=>`<span class="hrt ${i<G.lives?"on":""}">${ic("heart",20)}</span>`).join("");
+    if(G.done){ app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("heart",30)}</span><h2>${G.rec?"New record!":"Game over"}</h2><div class="gscore">Level ${G.lvl}</div>
+      <div class="row" style="justify-content:center;gap:28px"><div class="stat"><b>${G.c}/${G.n}</b><span>correct</span></div><div class="stat"><b>${A().best.surv||0}</b><span>best level</span></div></div>
+      <div class="fb no" style="text-align:left;margin-top:16px"><div class="res">The last one: the answer was ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div>
+      <div class="row" style="justify-content:center;margin-top:18px"><button class="btn pri" onclick="survStart()">Play again</button><button class="btn" onclick="arcQuit()">Arcade</button></div></section></div>`; return; }
+    const ok=G.answered&&G.pick===G.q.a;
+    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<div class="lvl">Level <b>${G.lvl}</b><div class="bar thin"><i style="width:${Math.round(survTarget()*100)}%"></i></div></div>`,`<div class="hearts">${hearts}</div>`)}
+      ${gQuestion(G.q,G.pick,G.answered,"survAns")}
+      ${G.answered?(ok?`<div class="fb ok"><div class="res">${ic("check",18)} Correct! Climbing to level ${G.lvl+1}…</div></div>`
+        :`<div class="fb no"><div class="res">${ic("x",18)} You lost a life. The answer is ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div><div class="actions"><span></span><button class="btn pri" onclick="survCont()">Keep climbing ${ic("arrow",16)}</button></div>`)
+        :`<div class="actions"><span class="hint">Difficulty: ${Math.round(survTarget()*100)}</span><span class="hint">${S.settings.hints?"<kbd>1</kbd>–<kbd>4</kbd> to answer":""}</span></div>`}</article></div>`; return;
+  }
+  if(G.g==="match"){
+    if(G.done){ app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("cards",30)}</span><h2>${G.rec?"New record!":"All matched!"}</h2><div class="gscore">${G.score.toLocaleString()}</div>
+      <div class="row" style="justify-content:center;gap:28px"><div class="stat"><b>${fmtTime(G.secs)}</b><span>time</span></div><div class="stat"><b>${G.mist}</b><span>mistakes</span></div><div class="stat"><b>${(A().best.match||0).toLocaleString()}</b><span>your best</span></div></div>
+      <div class="row" style="justify-content:center;margin-top:18px"><button class="btn pri" onclick="const f=G.from;matchStart();if(G)G.from=f">Play again</button><button class="btn" onclick="arcQuit()">${G.from==="cards"?"Back to flashcards":"Arcade"}</button></div></section></div>`; return; }
+    app.innerHTML=`<div class="qwrap wide">${arcBar(quit,`<div class="timer">${ic("test",20)}<span id="gtime">${fmtTime((Date.now()-G.start)/1000)}</span></div>`,`<span class="pill">Round ${G.round+1}/${G.rounds}</span><span class="pill">${G.mist} miss${G.mist===1?"":"es"}</span>`)}
+      <div class="mgrid">${G.tiles.map((t,k)=>`<button class="mt ${t.s} ${t.m?"m":""} ${G.sel===k?"sel":""} ${G.bad&&G.bad.includes(k)?"bad":""}" onclick="matchTap(${k})" ${t.m?"disabled":""}>${t.x}</button>`).join("")}</div>
+      <p class="muted mini" style="text-align:center">Tap a word, then tap its meaning.</p></div>`; return;
+  }
+  if(G.g==="daily"){
+    if(G.done){ const r=A().daily[today()];
+      app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("calendar",30)}</span><h2>${G.replay?"Practice run done":G.c===10?"Perfect day!":"Challenge complete!"}</h2><div class="gscore">${G.c}/10</div>
+        <div class="dots big">${G.res.map(x=>`<i class="${x?"g":"r"}"></i>`).join("")}</div>
+        <p class="muted">${fmtTime(G.secs)}${G.replay&&r?` · Your official score today: ${r.c}/10`:""} · Come back tomorrow for a new challenge.</p>
+        <div class="row" style="justify-content:center;margin-top:14px">${r?`<button class="btn pri" onclick="dailyShare()">${ic("copy",16)} Share result</button>`:""}<button class="btn" onclick="arcQuit()">Arcade</button></div></section>
+        <section class="panel"><h3>Today’s questions</h3>${G.qs.map((q,k)=>`<details class="rv"><summary><span class="dot ${G.res[k]?"":"no"}"></span>${k+1}. ${TOPICS[q.t].n}</summary><div class="body">${qBody(q)}${choicesHTML(q,-1,true,"void")}<div class="fb">${q.e}</div></div></details>`).join("")}</section></div>`; return; }
+    const q=G.qs[G.i], ok=G.pick===q.a;
+    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<div class="timer">${ic("test",20)}<span id="gtime">${fmtTime((Date.now()-G.start)/1000)}</span></div>`,`<div class="dots">${Array.from({length:10},(_,k)=>`<i class="${k<G.res.length?(G.res[k]?"g":"r"):k===G.i?"cur":""}"></i>`).join("")}</div>`)}
+      ${G.replay?`<p class="muted mini" style="text-align:center;margin:-4px 0 10px">Practice run: your first score today is already saved.</p>`:""}
+      ${gQuestion(q,G.pick,G.answered,"dailyAns")}
+      ${G.answered?`<div class="fb ${ok?"ok":"no"}"><div class="res">${ic(ok?"check":"x",18)} ${ok?"Correct!":"Not quite. The answer is "+"ABCD"[q.a]+"."}</div><div>${q.e}</div></div><div class="actions"><span class="hint">Question ${G.i+1} of 10</span><button class="btn pri" onclick="dailyNext()">${G.i<9?"Next":"See results"} ${ic("arrow",16)}</button></div>`
+        :`<div class="actions"><span class="hint">Question ${G.i+1} of 10</span></div>`}</article></div>`; return;
+  }
+}
+function arcQuit(){ const back=G&&G.from==="cards"; arcStop(); G=null; if(back){ go("cards"); return; } rArcade(); window.scrollTo(0,0); }
+
+/* =====================================================================
+   FLASHCARD STUDY MODES  (Learn, Type It, Practice Test, Match + spaced repetition)
+   ===================================================================== */
+const SRS_INT=[0,1,2,4,8,16,32];
+let ST=null;
+function studyPairs(key){
+  if(key==="vocab") return VOCAB.map(v=>({id:"v:"+v[0],f:v[0],b:v[2],x:v[3]?`“${v[3]}”`:"",type:true}));
+  if(key==="grammar") return GRAMMAR_CARDS.map(g=>({id:"g:"+g[0],f:g[0],b:g[1],x:g[2]||"",type:false}));
+  if(key==="formulas") return FORMULA_CARDS.map(f=>({id:"f:"+f[0],f:f[0],b:f[1],x:f[2]||"",type:false}));
+  const s=customSet(key); return s? s.cards.map(c=>({id:c.id,f:esc(c.f),b:esc(c.b),x:esc(c.x||""),type:c.f.length<=40})) : [];
+}
+function srsOf(key){ const s=S.srs||(S.srs={}); return s[key]||(s[key]={}); }
+function srsMark(key,id,ok,firstTry){
+  const r=srsOf(key), o=r[id]||{b:0,d:0};
+  if(ok){ o.b=Math.min(6,firstTry?o.b+1:Math.max(1,o.b)); o.d=dayNum()+SRS_INT[o.b]; }
+  else { o.b=0; o.d=dayNum(); }
+  r[id]=o; (S.cards[key]=S.cards[key]||{})[id]= ok&&o.b>=2?"know":ok?(S.cards[key]||{})[id]||"learn":"learn";
+}
+function deckDue(key){ const r=(S.srs||{})[key]||{}, now=dayNum(), P=studyPairs(key); let due=0,fresh=0; for(const p of P){ const o=r[p.id]; if(!o) fresh++; else if(o.d<=now) due++; } return {due,fresh,n:P.length}; }
+function normAns(s){ return plain(s).toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\b(a|an|the|to)\b/g," ").replace(/\s+/g," ").trim(); }
+function lev(a,b){ const m=a.length,n=b.length; if(Math.abs(m-n)>2) return 9; let p=Array.from({length:n+1},(_,j)=>j); for(let i=1;i<=m;i++){ const c=[i]; for(let j=1;j<=n;j++) c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1)); p=c; } return p[n]; }
+function checkTyped(inp,ans){ const a=normAns(inp), b=normAns(ans); if(!a) return 0; if(a===b) return 2; if(b.length>4&&lev(a,b)<=(b.length>9?2:1)) return 1; return 0; }
+function distractors(P,p,field,n){ const pool=shuffle(P.filter(x=>x.id!==p.id&&normAns(x[field])!==normAns(p[field]))); const out=[], seen=new Set([normAns(p[field])]); for(const x of pool){ const k=normAns(x[field]); if(!seen.has(k)){ seen.add(k); out.push(x[field]); } if(out.length>=n) break; } return out; }
+function mcQ(P,p,dir){ const ask=dir==="fb"?"f":"b", give=dir==="fb"?"b":"f", opts=shuffle([p[give],...distractors(P,p,give,3)]); return {kind:"mc",p,dir,prompt:p[ask],opts,a:opts.indexOf(p[give])}; }
+function studyModes(){ return [["cards","cards","Flashcards"],["learn","bolt","Learn"],["type","practice","Type It"],["test","test","Practice Test"],["match","shuffle","Match"]]; }
+function fcMode(m){
+  if(m==="match"){ const P=studyPairs(FC.deck); if(P.length<6){ toast("Match needs at least 6 cards in the set"); return; } arcDeck=FC.deck; go("arcade"); matchStart(); if(G) G.from="cards"; return; }
+  FC.mode=m; ST=null; rCards(); window.scrollTo(0,0);
+}
+function modeBar(){
+  const dd=deckDue(FC.deck);
+  return `<div class="modes">${studyModes().map(([k,i,l])=>`<button class="${(FC.mode||"cards")===k?"on":""}" onclick="fcMode('${k}')">${ic(i,16)}<span>${l}</span>${k==="learn"&&dd.due?`<i class="due">${dd.due}</i>`:""}</button>`).join("")}</div>`;
+}
+/* ---- Learn: multiple choice, then recall; cards come back on a spaced schedule ---- */
+function learnStart(){
+  const P=studyPairs(FC.deck); if(P.length<4){ ST={m:"learn",err:true}; return; }
+  const r=srsOf(FC.deck), now=dayNum(), due=P.filter(p=>r[p.id]&&r[p.id].d<=now), fresh=P.filter(p=>!r[p.id]), later=P.filter(p=>r[p.id]&&r[p.id].d>now);
+  const pool=[...shuffle(due).sort((a,b)=>r[a.id].b-r[b.id].b),...shuffle(fresh)], list=(pool.length?pool:shuffle(later).sort((a,b)=>r[a.id].d-r[b.id].d)).slice(0,8);
+  ST={m:"learn",P,items:list.map(p=>({p,stage:0,miss:0,done:false})),queue:[],mastered:0,ans:null,ahead:!pool.length};
+  ST.queue=ST.items.slice(); learnNext();
+}
+function learnNext(){
+  ST.ans=null; ST.typed=""; const it=ST.queue.shift(); if(!it){ ST.cur=null; ST.end=true; save(); return; }
+  ST.cur=it; const p=it.p;
+  ST.q= it.stage===0? mcQ(ST.P,p,"fb") : p.type? {kind:"type",p,prompt:p.b} : mcQ(ST.P,p,"bf");
+}
+function learnAnswer(v){
+  if(!ST||ST.m!=="learn"||ST.ans||!ST.cur) return; const q=ST.q, it=ST.cur; let ok, close=false;
+  if(q.kind==="mc") ok=v===q.a; else { const r=checkTyped(v,q.p.f); ok=r>0; close=r===1; ST.typed=v; }
+  ST.ans={ok,close,pick:v}; beep(ok); learnResolve(ok); rCards();
+  if(ok) ST.timer=setTimeout(()=>{ if(ST&&ST.m==="learn"&&ST.ans) learnCont(); },close?1600:700);
+}
+function learnResolve(ok){
+  const it=ST.cur;
+  if(ok){ it.stage++; if(it.stage>=2){ it.done=true; ST.mastered++; srsMark(FC.deck,it.p.id,true,it.miss===0); } else ST.queue.splice(Math.min(2,ST.queue.length),0,it); }
+  else { it.miss++; it.stage=0; ST.queue.splice(Math.min(3,ST.queue.length),0,it); if(it.miss===1) srsMark(FC.deck,it.p.id,false); }
+  save();
+}
+function learnOverride(){ if(!ST||!ST.ans||ST.ans.ok) return; const it=ST.cur; it.miss=Math.max(0,it.miss-1); const i=ST.queue.lastIndexOf(it); if(i>=0) ST.queue.splice(i,1); ST.ans.ok=true; learnResolve(true); learnCont(); }
+function learnCont(){ if(!ST) return; clearTimeout(ST.timer); learnNext(); rCards(); }
+function learnView(){
+  if(!ST) learnStart();
+  if(ST.err) return `<section class="panel stcenter"><p class="muted">Learn needs at least 4 cards in the set.</p></section>`;
+  const n=ST.items.length, prog=`<div class="stprog"><div class="row between mini"><span><b>${ST.mastered}</b> of ${n} learned</span><span class="muted">${ST.ahead?"Studying ahead":"Round of "+n}</span></div><div class="bar"><i class="g" style="width:${Math.round(100*ST.mastered/n)}%"></i></div></div>`;
+  if(ST.end){ const dd=deckDue(FC.deck);
+    return prog+`<section class="panel stcenter"><span class="gi big">${ic("check",28)}</span><h2>Round complete!</h2><p class="muted">You learned ${n} card${n===1?"":"s"}. They’ll come back for review just before you’d forget them: tomorrow, then in 2, 4, 8, and 16 days.</p>
+      <div class="stlist">${ST.items.map(it=>`<div class="sti"><b>${it.p.f}</b><span>${it.p.b}</span>${it.miss?`<em>${it.miss} miss${it.miss>1?"es":""}</em>`:""}</div>`).join("")}</div>
+      <div class="row" style="justify-content:center;margin-top:16px"><button class="btn pri" onclick="ST=null;rCards()">${dd.due+dd.fresh?"Next round":"Study ahead"} ${ic("arrow",16)}</button><button class="btn" onclick="fcMode('test')">Take a practice test</button></div></section>`; }
+  const q=ST.q, a=ST.ans, stageLbl=ST.cur.stage===0?"Choose the meaning":"Now recall the term";
+  let body;
+  if(q.kind==="mc") body=`<div class="choices">${q.opts.map((o,i)=>{ let c="choice"; if(a){ if(i===q.a) c+=" correct"; else if(i===a.pick) c+=" wrong"; else c+=" dim"; } return `<button class="${c}" ${a?"disabled":""} onclick="learnAnswer(${i})"><span class="letter">${i+1}</span><span>${o}</span></button>`; }).join("")}</div>`;
+  else body= a? `<div class="typed ${a.ok?"ok":"no"}"><span class="muted mini">You typed</span><b>${esc(ST.typed)||"(nothing)"}</b></div>`
+    : `<form class="typeform" onsubmit="event.preventDefault();learnAnswer(this.t.value)"><input class="inp" name="t" id="stinput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type the term"><button class="btn pri">Check</button></form><button class="btn ghost sm" onclick="learnAnswer('')">I don’t know</button>`;
+  const fb=a? `<div class="fb ${a.ok?"ok":"no"}"><div class="res">${ic(a.ok?"check":"x",18)} ${a.ok?(a.close?"Close enough! Check the spelling: ":"Correct!"):"Not quite. The answer is: "}${a.ok&&!a.close?"":`<b>${q.kind==="mc"?q.opts[q.a]:q.p.f}</b>`}</div>${q.p.x?`<div class="muted mini">${q.p.x}</div>`:""}</div>
+    <div class="actions">${!a.ok&&q.kind==="type"?`<button class="btn ghost sm" onclick="learnOverride()">I was right</button>`:"<span></span>"}<button class="btn pri" onclick="learnCont()">Continue ${ic("arrow",16)}</button></div>`:"";
+  return prog+`<article class="qcard stcard"><div class="tags"><span class="tag">${stageLbl}</span>${ST.cur.miss?`<span class="tag soft">Try again</span>`:""}</div>
+    <div class="stprompt ${q.kind==="type"?"def":""}">${q.prompt}</div>${body}${fb}</article>`;
+}
+/* ---- Type It: see the meaning, type the term ---- */
+function typeStart(){
+  const P=studyPairs(FC.deck).filter(p=>p.type); if(P.length<1){ ST={m:"type",err:true}; return; }
+  const m=S.cards[FC.deck]||{}, pref=shuffle(P.filter(p=>m[p.id]!=="know")), rest=shuffle(P.filter(p=>m[p.id]==="know"));
+  ST={m:"type",list:[...pref,...rest].slice(0,15),i:0,res:[],ans:null};
+}
+function typeAnswer(v){ if(!ST||ST.ans) return; const p=ST.list[ST.i], r=checkTyped(v,p.f); ST.ans={r,v}; ST.res.push(r>0?1:0); srsMark(FC.deck,p.id,r>0,true); save(); beep(r>0); rCards(); }
+function typeOverride(){ if(!ST||!ST.ans||ST.ans.r) return; ST.ans.r=1; ST.res[ST.res.length-1]=1; srsMark(FC.deck,ST.list[ST.i].id,true,true); save(); typeNext(); }
+function typeNext(){ if(!ST) return; ST.i++; ST.ans=null; rCards(); }
+function typeView(){
+  if(!ST) typeStart();
+  if(ST.err) return `<section class="panel stcenter"><p class="muted">Type It works with sets whose terms are short words or phrases, like Vocabulary or your own sets.</p></section>`;
+  const n=ST.list.length;
+  if(ST.i>=n){ const c=ST.res.reduce((a,b)=>a+b,0), miss=ST.list.filter((p,i)=>!ST.res[i]);
+    return `<section class="panel stcenter"><span class="gi big">${ic("practice",28)}</span><h2>${c}/${n} correct</h2><p class="muted">${c===n?"Perfect spelling and recall!":"Here are the ones to practice."}</p>
+      ${miss.length?`<div class="stlist">${miss.map(p=>`<div class="sti"><b>${p.f}</b><span>${p.b}</span></div>`).join("")}</div>`:""}
+      <div class="row" style="justify-content:center;margin-top:16px"><button class="btn pri" onclick="ST=null;rCards()">Go again</button><button class="btn" onclick="fcMode('learn')">Learn mode</button></div></section>`; }
+  const p=ST.list[ST.i], a=ST.ans;
+  return `<div class="stprog"><div class="row between mini"><span>Card <b>${ST.i+1}</b> of ${n}</span><span class="muted">${ST.res.reduce((x,y)=>x+y,0)} correct</span></div><div class="bar"><i style="width:${Math.round(100*ST.i/n)}%"></i></div></div>
+  <article class="qcard stcard"><div class="tags"><span class="tag">Type the term</span></div><div class="stprompt def">${p.b}</div>
+    ${a?`<div class="typed ${a.r?"ok":"no"}"><span class="muted mini">You typed</span><b>${esc(a.v)||"(nothing)"}</b></div>
+      <div class="fb ${a.r?"ok":"no"}"><div class="res">${ic(a.r?"check":"x",18)} ${a.r===2?"Correct!":a.r===1?"Close enough! Spelling: ":"The answer is: "}${a.r===2?"":`<b>${p.f}</b>`}</div>${p.x?`<div class="muted mini">${p.x}</div>`:""}</div>
+      <div class="actions">${!a.r?`<button class="btn ghost sm" onclick="typeOverride()">I was right</button>`:"<span></span>"}<button class="btn pri" id="stnext" onclick="typeNext()">Next ${ic("arrow",16)}</button></div>`
+    :`<form class="typeform" onsubmit="event.preventDefault();typeAnswer(this.t.value)"><input class="inp" name="t" id="stinput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type the term"><button class="btn pri">Check</button></form><button class="btn ghost sm" onclick="typeAnswer('')">I don’t know</button>`}</article>`;
+}
+/* ---- Practice Test: a mix of question styles, graded at the end ---- */
+let testLen=10;
+function stTestStart(){
+  const P=studyPairs(FC.deck); if(P.length<4){ ST={m:"test",err:true}; return; }
+  const pick=shuffle(P).slice(0,Math.min(testLen,P.length)), qs=pick.map((p,i)=>{
+    const kinds=["mc","mc2","tf"].concat(p.type?["wr"]:[]), k=kinds[i%kinds.length];
+    if(k==="mc") return mcQ(P,p,"fb"); if(k==="mc2") return mcQ(P,p,"bf");
+    if(k==="wr") return {kind:"type",p,prompt:p.b};
+    const tru=Math.random()<.5, shown=tru?p.b:distractors(P,p,"b",1)[0]; return {kind:"tf",p,prompt:p.f,shown,a:tru};
+  });
+  ST={m:"test",qs:shuffle(qs),ans:{},graded:false};
+}
+function stSet(i,v){ if(!ST||ST.graded) return; document.querySelectorAll(".tq input[data-i]").forEach(inp=>{ ST.ans[+inp.dataset.i]=inp.value; }); ST.ans[i]=v; const el=document.querySelectorAll(".tq")[i]; if(el) el.classList.add("answered"); if(typeof v==="number"||typeof v==="boolean"){ rCards(); } }
+function stGrade(){
+  if(!ST||ST.graded) return; document.querySelectorAll(".tq input[data-i]").forEach(inp=>{ ST.ans[+inp.dataset.i]=inp.value; });
+  const un=ST.qs.filter((q,i)=>ST.ans[i]===undefined||ST.ans[i]==="").length; if(un&&!confirm(`${un} question${un>1?"s are":" is"} unanswered. Grade anyway?`)) return;
+  ST.res=ST.qs.map((q,i)=>{ const v=ST.ans[i]; const ok= q.kind==="type"? checkTyped(v||"",q.p.f)>0 : q.kind==="tf"? v===q.a : v===q.a; srsMark(FC.deck,q.p.id,ok,true); return ok; });
+  ST.graded=true; save(); const c=ST.res.filter(Boolean).length; if(c===ST.qs.length&&S.settings.confetti) confetti(); rCards(); window.scrollTo(0,0);
+}
+function stTestView(){
+  if(!ST) stTestStart();
+  if(ST.err) return `<section class="panel stcenter"><p class="muted">Practice tests need at least 4 cards in the set.</p></section>`;
+  const g=ST.graded, c=g?ST.res.filter(Boolean).length:0, n=ST.qs.length;
+  const head= g? `<section class="panel stcenter"><div class="resgrid" style="justify-content:center">${ring(c/n,120,11,Math.round(100*c/n)+"%",`${c} of ${n}`,c/n>=.8?"var(--good)":c/n>=.6?"var(--accent)":"var(--warn)")}</div><h2 style="margin-top:10px">${c===n?"Perfect score!":c/n>=.8?"Great work!":"Keep going: the misses are marked below."}</h2>
+      <div class="row" style="justify-content:center;margin-top:12px"><button class="btn pri" onclick="ST=null;rCards()">New test</button><button class="btn" onclick="fcMode('learn')">Learn the misses</button></div></section>`
+    : `<div class="row between" style="margin-bottom:10px"><span class="muted mini">${n} questions · multiple choice, true/false${ST.qs.some(q=>q.kind==="type")?", and written":""}</span><div class="seg sm">${[10,20,30].map(k=>`<button class="${testLen===k?"on":""}" onclick="testLen=${k};ST=null;rCards()">${k}</button>`).join("")}</div></div>`;
+  const qh=ST.qs.map((q,i)=>{ const v=ST.ans[i], ok=g?ST.res[i]:null, st=g?(ok?"right":"wrong"):"";
+    let inner;
+    if(q.kind==="mc") inner=`<div class="stprompt sm">${q.prompt}</div><div class="choices">${q.opts.map((o,j)=>{ let cl="choice"; if(g){ if(j===q.a) cl+=" correct"; else if(j===v) cl+=" wrong"; else cl+=" dim"; } else if(j===v) cl+=" sel"; return `<button class="${cl}" ${g?"disabled":""} onclick="stSet(${i},${j})"><span class="letter">${"ABCD"[j]}</span><span>${o}</span></button>`; }).join("")}</div>`;
+    else if(q.kind==="tf") inner=`<div class="tfp"><b>${q.prompt}</b><span class="muted">means</span><span>${q.shown}</span></div><div class="seg">${[[true,"True"],[false,"False"]].map(([x,l])=>`<button class="${v===x?"on":""} ${g&&q.a===x?"ok":""}" ${g?"disabled":""} onclick="stSet(${i},${x})">${l}</button>`).join("")}</div>${g&&!ok?`<p class="mini" style="margin:8px 0 0">${q.p.f} actually means: <b>${q.p.b}</b></p>`:""}`;
+    else inner=`<div class="stprompt sm def">${q.prompt}</div><input class="inp" data-i="${i}" value="${esc(v||"")}" ${g?"disabled":""} autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type the term">${g&&!ok?`<p class="mini" style="margin:8px 0 0">Answer: <b>${q.p.f}</b></p>`:""}`;
+    return `<div class="tq ${st} ${v!==undefined&&v!==""?"answered":""}"><span class="tqn">${i+1}</span><div>${inner}</div></div>`; }).join("");
+  return head+`<section class="panel">${qh}${g?"":`<div class="actions"><span class="muted mini">You can change answers until you grade.</span><button class="btn pri" onclick="stGrade()">Grade my test</button></div>`}</section>`;
+}
+function studyView(){ return FC.mode==="learn"?learnView():FC.mode==="type"?typeView():stTestView(); }
+function focusStudy(){ setTimeout(()=>{ const el=$("stinput"); if(el) el.focus({preventScroll:true}); else { const nx=$("stnext"); if(nx) nx.focus({preventScroll:true}); } },30); }
+
+/* =====================================================================
+   STUDY TIME  (counts active time only: tab visible and you’re interacting)
+   ===================================================================== */
+let lastAct=Date.now();
+["pointerdown","keydown","wheel","touchstart","scroll","input"].forEach(ev=>addEventListener(ev,()=>{ lastAct=Date.now(); },{passive:true,capture:true}));
+function actOf(){ return {practice:"Practice",review:"Practice",test:"Tests",full:"Tests",desmos:"Desmos",arcade:"Games",cards:"Flashcards"}[view]||"Planning & stats"; }
+setInterval(()=>{
+  try{ if(!UID||document.visibilityState!=="visible") return;
+    const busy=(T&&!T.done)||(FT&&FT.phase==="q")||CALC.open; if(Date.now()-lastAct>(busy?300000:90000)) return;
+    const t=S.time||(S.time={days:{},by:{},total:0}), d=today(); t.days[d]=(t.days[d]||0)+15; const a=actOf(); t.by[a]=(t.by[a]||0)+15; t.total=(t.total||0)+15;
+    const ks=Object.keys(t.days); if(ks.length>420){ ks.sort(); delete t.days[ks[0]]; } save();
+  }catch(e){}
+},15000);
+function fmtDur(s){ s=Math.round(s||0); if(s<60) return s?"<1 min":"0 min"; const h=Math.floor(s/3600), m=Math.round(s%3600/60); return h?`${h} h ${m} min`:`${m} min`; }
+function timeIn(days){ const t=(S.time||{}).days||{}; let s=0; for(let i=0;i<days;i++){ const d=new Date(); d.setDate(d.getDate()-i); s+=t[dkey(d)]||0; } return s; }
+function timePanel(){
+  const t=S.time||{days:{},by:{},total:0}, tot=t.total||0, wk=timeIn(7), td=timeIn(1), sd=Object.values(t.days).filter(x=>x>=60).length, avg=sd?tot/sd:0;
+  const days=[]; for(let i=13;i>=0;i--){ const d=new Date(); d.setDate(d.getDate()-i); days.push([d,(t.days[dkey(d)]||0)/60,i===0]); }
+  const mx=Math.max(20,...days.map(x=>x[1])), by=Object.entries(t.by||{}).sort((a,b)=>b[1]-a[1]), byMax=Math.max(1,...by.map(x=>x[1]));
+  const qn=totals().n, perHr=tot>=600?Math.round(qn/(tot/3600)):null;
+  return `<section class="panel"><div class="ph"><h3>Study time</h3><span class="muted mini">Active time only</span></div>
+    <div class="ttiles"><div><span class="muted mini">All time</span><b>${fmtDur(tot)}</b></div><div><span class="muted mini">This week</span><b>${fmtDur(wk)}</b></div><div><span class="muted mini">Today</span><b>${fmtDur(td)}</b></div><div><span class="muted mini">Per study day</span><b>${fmtDur(avg)}</b></div></div>
+    <div class="grid2" style="margin-top:14px"><div><div class="muted mini" style="margin-bottom:6px">Minutes per day, last 14 days</div><div class="chart sm">${days.map(([d,m,isT])=>`<div class="c ${isT?"today":""}" title="${dkey(d)}: ${Math.round(m)} min"><i style="height:${Math.round(100*m/mx)}%"></i><span>${d.getDate()}</span></div>`).join("")}</div></div>
+      <div><div class="muted mini" style="margin-bottom:6px">Where your time goes</div>${by.length?by.map(([k,v])=>`<div class="sline" style="grid-template-columns:120px 1fr 74px"><span>${k}</span><div class="bar thin"><i style="width:${Math.round(100*v/byMax)}%"></i></div><span class="n">${fmtDur(v)}</span></div>`).join(""):`<p class="muted mini">Your time will show up here as you study.</p>`}
+      ${perHr?`<p class="muted mini" style="margin-top:8px">You average about <b>${perHr} questions per hour</b> of study.</p>`:""}</div></div></section>`;
+}
+function heatmap(){
+  const t=(S.time||{}).days||{}, weeks=17, end=new Date(); end.setHours(0,0,0,0); const start=new Date(end); start.setDate(start.getDate()-start.getDay()-(weeks-1)*7);
+  const cells=[]; let active=0;
+  for(let w=0;w<weeks;w++){ const col=[]; for(let d=0;d<7;d++){ const x=new Date(start); x.setDate(start.getDate()+w*7+d); const k=dkey(x), q=S.days[k]||0, m=(t[k]||0)/60, v=q+m; if(v>0&&x<=end) active++;
+      const lv= x>end?-1 : v===0?0 : v<10?1 : v<25?2 : v<50?3 : 4; col.push(`<i class="h${lv}" title="${k}: ${q} questions, ${Math.round(m)} min"></i>`); } cells.push(`<div class="hw">${col.join("")}</div>`); }
+  return `<section class="panel"><div class="ph"><h3>Study calendar</h3><span class="muted mini">${active} active day${active===1?"":"s"} in the last ${weeks} weeks</span></div>
+    <div class="heat">${cells.join("")}</div><div class="hleg muted mini">Less <i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i> More</div></section>`;
+}
+
+/* =====================================================================
+   PREDICTOR EXTRAS  (calibration with full tests, what-if simulator, history chart)
+   ===================================================================== */
+function calibration(){
+  const fs=(S.full||[]).filter(f=>typeof f.pred==="number"&&f.len!=="quick").slice(-4);
+  if(!fs.length) return {b:0,n:0};
+  const ds=fs.map(f=>f.total-f.pred), avg=ds.reduce((a,b)=>a+b,0)/ds.length, b=clamp(r10(avg*fs.length/(fs.length+1)),-80,80);
+  return {b,n:fs.length,avg:Math.round(avg)};
+}
+function shiftSat(sat,b){
+  if(!b) return sat; const tot=sat.tot.map(v=>clamp(v+b,400,1600)), s=tot.slice().sort((x,y)=>x-y), sh=(o,k)=>({s:o.s.map(v=>clamp(v+k,200,800)),med:clamp(o.med+k,200,800),lo:clamp(o.lo+k,200,800),hi:clamp(o.hi+k,200,800),mean:o.mean+k});
+  return Object.assign({},sat,{tot,T:{s,med:qtile(s,.5),lo:qtile(s,.1),hi:qtile(s,.9),mean:s.reduce((x,y)=>x+y,0)/s.length},SE:sh(sat.SE,r10(b/2)),SM:sh(sat.SM,b-r10(b/2))});
+}
+let WI={pr:null,M:null,t:null};
+function wiPanel(pr,M,tS){
+  WI.pr=pr; WI.M=M;
+  const doms=[...SAT_DOM.E,...SAT_DOM.M], slow=M.paceGain>=10;
+  return `<section class="panel"><div class="ph"><h3>What if…?</h3><span class="muted mini">Drag to see how improving each area changes your score</span></div>
+    <div class="wigrid">${doms.map(d=>{ const x=domSkill(pr,SAT_DOM.E.includes(d)?"E":"M",d), bd=band(x); return `<label class="wi"><span>${d.n}</span><input type="range" min="0" max="${Math.max(0,7-bd)}" step="1" value="0" data-k="${d.k}" oninput="wiRun()" ${bd>=7?"disabled":""}><em id="wi-${d.k}">Band ${bd}</em></label>`; }).join("")}
+      ${slow?`<label class="wi chk"><input type="checkbox" id="wi-pace" onchange="wiRun()"><span>Finish every module on time</span></label>`:""}</div>
+    <div class="wiout"><div><span class="muted mini">Predicted SAT</span><b id="wi-score">${M.sat.T.med}</b></div><div><span class="muted mini">Change</span><b id="wi-delta">+0</b></div>${tS?`<div><span class="muted mini">Chance of ${tS}+</span><b id="wi-p">—</b></div>`:""}<button class="btn sm ghost" onclick="wiReset()">Reset</button></div></section>`;
+}
+function wiReset(){ document.querySelectorAll(".wi input[type=range]").forEach(r=>{ r.value=0; }); const p=$("wi-pace"); if(p) p.checked=false; wiRun(); }
+function wiRun(){
+  clearTimeout(WI.t); const bo={}; let any=false;
+  document.querySelectorAll(".wi input[type=range]").forEach(r=>{ const k=r.dataset.k, v=+r.value, base=+(($("wi-"+k).textContent.match(/\d+/)||[0])[0]); bo[k]=v*.87; if(v) any=true; const e=$("wi-"+k); if(e){ e.dataset.b=e.dataset.b||base; e.textContent="Band "+(+e.dataset.b+v); e.classList.toggle("up",v>0); } });
+  const pace=$("wi-pace")&&$("wi-pace").checked;
+  WI.t=setTimeout(()=>{ const pr=WI.pr, M=WI.M; if(!pr) return; const cal=calibration().b;
+    const r=simSAT(pr,400,{boost:bo,pace:pace?{E:Math.min(.85,pr.pace.E.r),M:Math.min(.85,pr.pace.M.r)}:null}), r0=simSAT(pr,400);
+    const delta=r10(r.T.mean-r0.T.mean), score=clamp(r10(M.sat.T.med+(any||pace?delta:0)),400,1600);
+    $("wi-score").textContent=score; const dl=$("wi-delta"); dl.textContent=(delta>=0?"+":"")+(any||pace?delta:0); dl.className=delta>0&&(any||pace)?"up":"";
+    const tS=targetFor("SAT"), pe=$("wi-p"); if(pe&&tS){ const sh=(any||pace?delta:0); const p=M.sat.tot.filter(v=>v+sh>=tS).length/M.sat.tot.length; pe.textContent=p<.01?"under 1%":p>.99?"over 99%":Math.round(p*100)+"%"; }
+  },120);
+}
+function histChart(tS){
+  const p=S.plog||{}, ks=Object.keys(p).sort().slice(-60); if(ks.length<2&&!(S.full||[]).length) return "";
+  const pts=ks.map(k=>[new Date(k+"T00:00:00").getTime(),p[k][0]]), fulls=(S.full||[]).filter(f=>f.len!=="quick").map(f=>[new Date(f.d+"T00:00:00").getTime(),f.total]);
+  const all=[...pts,...fulls]; if(all.length<2) return ""; const xs=all.map(a=>a[0]), ys=all.map(a=>a[1]).concat(tS?[tS]:[]);
+  let x0=Math.min(...xs), x1=Math.max(...xs); if(x1===x0) x1=x0+864e5; const y0=Math.max(400,Math.floor((Math.min(...ys)-40)/50)*50), y1=Math.min(1600,Math.ceil((Math.max(...ys)+40)/50)*50), W=320, H=110;
+  const X=t=>((t-x0)/(x1-x0)*(W-10)+5).toFixed(1), Y=v=>(H-6-(v-y0)/(y1-y0)*(H-12)).toFixed(1);
+  return `<div class="hchart"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+    ${tS&&tS>=y0&&tS<=y1?`<line x1="0" x2="${W}" y1="${Y(tS)}" y2="${Y(tS)}" class="tline"/>`:""}
+    ${pts.length>1?`<polyline points="${pts.map(a=>X(a[0])+","+Y(a[1])).join(" ")}" class="pl"/>`:""}
+    ${fulls.map(a=>`<circle cx="${X(a[0])}" cy="${Y(a[1])}" r="4" class="fd"/>`).join("")}</svg>
+    <div class="row between mini muted"><span>${y0}–${y1}</span><span><i class="lg pl"></i> predicted <i class="lg fd"></i> full tests${tS?` <i class="lg tl"></i> target`:""}</span></div></div>`;
+}
+
+/* =====================================================================
    KEYBOARD + INIT
    ===================================================================== */
 document.addEventListener("keydown",e=>{
@@ -4876,7 +5552,14 @@ document.addEventListener("keydown",e=>{
     if(!DZ.answered && idx>=0 && idx<DZ.q.c.length){ e.preventDefault(); dzAns(idx); }
     else if(!DZ.answered && k==="h"){ e.preventDefault(); dzHint(); }
     else if(DZ.answered && k==="enter"){ e.preventDefault(); dzGo(); }
-  } else if(view==="cards" && !FC.edit){
+  } else if(view==="arcade" && G && !G.done && G.g!=="match"){
+    const q=G.g==="daily"?G.qs[G.i]:G.q;
+    if(idx>=0 && q && idx<q.c.length){ e.preventDefault(); if(G.g==="blitz") blitzAns(idx); else if(G.g==="surv") survAns(idx); else dailyAns(idx); }
+    else if(k==="enter"){ if(G.g==="surv"&&G.answered&&G.pick!==G.q.a){ e.preventDefault(); survCont(); } else if(G.g==="daily"&&G.answered){ e.preventDefault(); dailyNext(); } }
+  } else if(view==="cards" && !FC.edit && FC.mode!=="cards" && ST){
+    if(ST.m==="learn"&&ST.q&&!ST.end){ if(!ST.ans&&ST.q.kind==="mc"&&idx>=0&&idx<ST.q.opts.length){ e.preventDefault(); learnAnswer(idx); } else if(ST.ans&&k==="enter"){ e.preventDefault(); learnCont(); } }
+    else if(ST.m==="type"&&ST.ans&&k==="enter"){ e.preventDefault(); typeNext(); }
+  } else if(view==="cards" && !FC.edit && (FC.mode||"cards")==="cards"){
     if(k===" "||(k==="enter"&&e.target.tagName!=="BUTTON")){ e.preventDefault(); fcFlip(); }
     else if(k==="arrowright") fcMove(1); else if(k==="arrowleft") fcMove(-1);
     else if(k==="k") fcMark("know"); else if(k==="l") fcMark("learn");
