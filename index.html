@@ -777,6 +777,196 @@ details.how summary h3{margin:0}
   .sti{grid-template-columns:1fr}
 }
 @media (max-width:440px){ .row>.btn.lg{flex:1 1 100%} }
+
+/* =====================================================================
+   v10 LOOK: brighter, bolder, more fun
+   ===================================================================== */
+body{background:radial-gradient(1100px 620px at 105% -10%,color-mix(in srgb,var(--eng) 11%,transparent),transparent 60%),radial-gradient(900px 560px at -10% 110%,color-mix(in srgb,var(--math) 10%,transparent),transparent 60%),var(--bg);background-attachment:fixed}
+.side{background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.navi{transition:background .15s,color .15s,transform .15s}
+.navi:hover{transform:translateX(2px)}
+.navi.on{background:linear-gradient(135deg,var(--accent-deep),color-mix(in srgb,var(--accent-deep) 55%,#a24bff));color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--accent-deep) 35%,transparent)}
+.navi.on .badge{background:#fff;color:var(--bad)}
+.topbar h1{background:linear-gradient(120deg,var(--ink) 30%,color-mix(in srgb,var(--accent) 80%,var(--eng)));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{transition:transform .12s,box-shadow .15s,background .15s,border-color .15s,filter .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.pri{background:linear-gradient(135deg,var(--accent-deep),color-mix(in srgb,var(--accent-deep) 55%,#a24bff));border-color:transparent;color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--accent-deep) 32%,transparent)}
+.btn.pri:hover{filter:brightness(1.08);box-shadow:0 10px 26px color-mix(in srgb,var(--accent-deep) 40%,transparent)}
+.panel{box-shadow:0 1px 0 rgba(255,255,255,.04) inset,var(--shadow)}
+.choice{transition:transform .12s,border-color .15s,background .15s,box-shadow .15s}
+.choice:not([disabled]):hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.choice.correct{box-shadow:0 0 0 3px color-mix(in srgb,var(--good) 25%,transparent)}
+.tabbar button.on span{font-weight:800}
+.tabbar button.on .ic{filter:drop-shadow(0 2px 6px color-mix(in srgb,var(--accent) 60%,transparent))}
+.tabbar button.on::before{content:"";position:absolute;top:-6px;left:28%;right:28%;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--accent),var(--eng))}
+
+/* ---------- home ---------- */
+.hero2{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:34px 34px;border-radius:calc(var(--r) + 8px);color:#fff;margin-bottom:var(--gap);
+  background:linear-gradient(125deg,var(--accent-deep) 0%,color-mix(in srgb,var(--accent-deep) 45%,#a24bff) 55%,#ff6fb1 120%);box-shadow:0 18px 50px color-mix(in srgb,var(--accent-deep) 35%,transparent)}
+.hero2 .blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.35;pointer-events:none;animation:float 9s ease-in-out infinite}
+.hero2 .b1{width:220px;height:220px;right:-60px;top:-70px;background:radial-gradient(circle at 30% 30%,#fff,transparent 65%)}
+.hero2 .b2{width:140px;height:140px;left:38%;bottom:-70px;background:radial-gradient(circle at 50% 50%,#7ef9ff,transparent 65%);animation-delay:-3s}
+.hero2 .b3{width:90px;height:90px;left:-20px;top:30px;background:radial-gradient(circle at 50% 50%,#ffd36e,transparent 65%);animation-delay:-6s}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-12px)}}
+.h2l{position:relative;min-width:0;max-width:600px}
+.h2eyebrow{display:inline-block;font-weight:750;font-size:.9rem;padding:5px 12px;border-radius:20px;background:rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.hero2 h1{font-size:2.35rem;font-weight:850;line-height:1.12;margin:12px 0 6px;color:#fff;letter-spacing:-.02em}
+.hero2 p{color:rgba(255,255,255,.9);margin:0}
+.hero2 a{color:#fff;text-decoration:underline}
+.hbtn{background:#fff;color:var(--accent-deep);border:0;font-weight:800;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.hbtn2{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+.hbtn2:hover{background:rgba(255,255,255,.26)}
+.h2r{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;flex:none}
+.hero2 .ring svg circle:first-child{stroke:rgba(255,255,255,.22)}
+.hero2 .ringlbl b,.hero2 .ringlbl b span,.hero2 .ringlbl small{color:#fff}
+.hero2 .ringlbl small{opacity:.85}
+.lvchip{display:flex;flex-direction:column;align-items:center;gap:3px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);color:#fff;border-radius:14px;padding:7px 14px;min-width:130px;backdrop-filter:blur(6px)}
+.lvchip b{font-family:var(--hfont);font-size:1.05rem}
+.lvchip span{font-size:.72rem;font-weight:700;opacity:.9;text-transform:uppercase;letter-spacing:.06em}
+.lvchip i{display:block;width:100%;height:5px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden}
+.lvchip u{display:block;height:100%;background:#fff;text-decoration:none}
+.hchips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:var(--gap)}
+.hchip{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow);min-width:0}
+.he{font-size:1.6rem;width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:var(--surface2);flex:none}
+.hchip b{display:block;font-family:var(--hfont);font-size:1.35rem;line-height:1.1}
+.hchip span{font-size:.78rem;color:var(--muted);font-weight:650}
+em.up,em.down{font-style:normal;font-weight:800;font-size:.75rem}
+em.up{color:var(--good)} em.down{color:var(--bad)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:var(--gap)}
+.mpill{font-size:.75rem;font-weight:800;padding:4px 10px;border-radius:20px;background:var(--accent-soft);color:var(--accent)}
+.mission{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid var(--line);background:var(--surface2);border-radius:var(--rs);padding:11px 13px;margin-top:8px;color:var(--ink);transition:transform .12s,border-color .15s}
+.mission:hover{transform:translateX(3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.mission.done{opacity:.7;background:var(--good-soft);border-color:transparent}
+.mission.done b{text-decoration:line-through;text-decoration-thickness:2px}
+.mem{font-size:1.35rem;width:36px;text-align:center;flex:none}
+.mt2{flex:1;min-width:0;display:flex;flex-direction:column}
+.mt2 small{color:var(--muted);font-size:.8rem}
+.mbar{display:block;height:5px;border-radius:3px;background:var(--surface3);margin-top:6px;overflow:hidden}
+.mbar u{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--eng));text-decoration:none}
+.allset{text-align:center;font-weight:750;margin:12px 0 0}
+.wkstrip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:6px 0 16px}
+.wkd{display:flex;flex-direction:column;align-items:center;gap:4px}
+.wkc{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--surface3);font-size:.8rem;font-weight:800;color:var(--muted)}
+.wkd.some .wkc{background:var(--accent-soft);color:var(--accent)}
+.wkd.met .wkc{background:linear-gradient(135deg,#ffb347,#ff5f6d);font-size:1.05rem;box-shadow:0 4px 12px rgba(255,95,109,.35)}
+.wkd.cur .wkc{outline:2px solid var(--accent);outline-offset:2px}
+.wkd small{font-size:.72rem;font-weight:750;color:var(--muted)}
+.wkacc{display:grid;gap:6px}
+.focus{margin-top:14px}
+.fpills{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.fpill{border:1px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:20px;padding:6px 12px;font-size:.82rem;font-weight:650}
+.fpill b{color:var(--warn);margin-left:4px}
+.fpill:hover{border-color:var(--accent)}
+.launch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:var(--gap)}
+.ltile{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;border:0;border-radius:var(--r);padding:16px;color:#fff;min-height:128px;transition:transform .15s,box-shadow .15s;box-shadow:var(--shadow)}
+.ltile::after{content:"";position:absolute;right:-30px;bottom:-30px;width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,.14)}
+.ltile:hover{transform:translateY(-3px) rotate(-.4deg);box-shadow:var(--shadow-lg)}
+.ltile .li{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.2);margin-bottom:6px}
+.ltile b{font-size:1.02rem;font-weight:800}
+.ltile small{font-size:.8rem;opacity:.92;line-height:1.35}
+.t1{background:linear-gradient(135deg,#5b6cff,#8b5cf6)} .t2{background:linear-gradient(135deg,#0ea5e9,#2563eb)} .t3{background:linear-gradient(135deg,#f97316,#ec4899)} .t4{background:linear-gradient(135deg,#10b981,#0d9488)}
+.t5{background:linear-gradient(135deg,#14b8a6,#0891b2)} .t6{background:linear-gradient(135deg,#a855f7,#6366f1)} .t7{background:linear-gradient(135deg,#ef4444,#f97316)} .t8{background:linear-gradient(135deg,#64748b,#334155)}
+.tipcard{display:flex;gap:14px;align-items:flex-start}
+.tipem{font-size:1.8rem}
+.tipcard p{margin:4px 0 0;color:var(--muted)}
+
+/* ---------- arcade v10 ---------- */
+.lvcard{display:flex;gap:18px;align-items:center;padding:20px 22px;border-radius:calc(var(--r) + 6px);margin-bottom:var(--gap);color:#fff;background:linear-gradient(125deg,#f97316,#ec4899 60%,#8b5cf6);box-shadow:0 14px 40px rgba(236,72,153,.3)}
+.lvcard .lvbadge{background:rgba(255,255,255,.2);box-shadow:none;border:2px solid rgba(255,255,255,.5)}
+.lvcard .mini{color:rgba(255,255,255,.9)}
+.xpbar{height:10px;border-radius:6px;background:rgba(255,255,255,.25);overflow:hidden}
+.xpbar i{display:block;height:100%;border-radius:6px;background:#fff;box-shadow:0 0 12px rgba(255,255,255,.8)}
+.demo{font-size:2rem}
+.games{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.game{background:var(--surface);border:1px solid var(--line);border-radius:calc(var(--r) + 4px);padding:20px;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s}
+.game:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.game::before{content:"";position:absolute;inset:0 0 auto 0;height:5px}
+.g1::before{background:linear-gradient(90deg,#f59f00,#f76707)} .g2::before{background:linear-gradient(90deg,#fa5252,#c2255c)} .g3::before{background:linear-gradient(90deg,var(--math),#1c7ed6)} .g4::before{background:linear-gradient(90deg,#8b5cf6,#ec4899)}
+.g4 .gi{background:linear-gradient(135deg,#8b5cf6,#ec4899)}
+.gtop{display:flex;justify-content:space-between;align-items:center}
+.gemo{font-size:2.2rem;line-height:1}
+.game p{color:var(--muted)}
+.gfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.88rem}
+.gplay{background:var(--ink);color:var(--bg);border:0;font-weight:800}
+.gendemo{font-size:3.6rem;line-height:1;animation:pop .5s ease}
+.tbar{height:8px;border-radius:5px;background:var(--surface3);overflow:hidden;margin:-4px 0 10px}
+.tbar i{display:block;height:100%;background:linear-gradient(90deg,#f76707,#f59f00);transition:width .2s linear}
+.pwrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.pw{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:20px;padding:6px 12px;font-weight:750;font-size:.85rem}
+.pw b{margin-left:4px;padding:0 6px;border-radius:8px;background:var(--accent-soft);color:var(--accent)}
+.pw:not([disabled]){border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);animation:pop .6s ease}
+.pw[disabled]{opacity:.5;cursor:default}
+.streakm{margin-left:auto;font-weight:750;font-size:.88rem;color:var(--muted)}
+.fl{display:inline-block;filter:grayscale(1);opacity:.5}
+.fl.on{filter:none;opacity:1;animation:flick .6s ease-in-out infinite alternate}
+@keyframes flick{from{transform:scale(1) rotate(-4deg)}to{transform:scale(1.18) rotate(4deg)}}
+.fxs{position:fixed;left:50%;top:26%;transform:translateX(-50%);z-index:50;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none}
+.fx{font-weight:850;font-size:1.05rem;color:var(--good);background:var(--surface);padding:4px 12px;border-radius:20px;box-shadow:var(--shadow-lg);animation:floatup 1s ease forwards}
+.fx.big{font-family:var(--hfont);font-size:2.2rem;background:none;box-shadow:none;text-shadow:0 4px 18px color-mix(in srgb,var(--good) 45%,transparent)}
+.fx.bad{color:var(--bad)}
+.choice.gone{visibility:hidden}
+.shield{font-size:1.1rem;margin-left:4px}
+.tierb{display:inline-block;font-size:.72rem;font-weight:850;text-transform:uppercase;letter-spacing:.06em;padding:3px 9px;border-radius:10px;color:#fff;background:var(--tc);margin-right:4px;vertical-align:2px}
+.tierprog{display:grid;gap:4px;margin:-2px 0 10px}
+.arena{position:relative;display:flex;align-items:center;gap:18px;padding:18px 20px;margin-bottom:12px;border-radius:calc(var(--r) + 4px);color:#fff;background:linear-gradient(135deg,#1e1b4b,#4c1d95 60%,#831843);box-shadow:var(--shadow-lg);overflow:hidden}
+.bem{font-size:4.2rem;line-height:1;animation:bob 2.2s ease-in-out infinite;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.arena.hit .bem{animation:hit .45s ease}
+@keyframes hit{0%{transform:translateX(0)}20%{transform:translateX(-10px) rotate(-8deg);filter:brightness(2)}40%{transform:translateX(8px) rotate(6deg)}60%{transform:translateX(-5px)}100%{transform:none}}
+.arena.dead .bem{animation:die .9s ease forwards}
+@keyframes die{to{transform:scale(.2) rotate(90deg);opacity:0}}
+.arena.hurt{animation:shake .4s ease;box-shadow:0 0 0 3px var(--bad),var(--shadow-lg)}
+.binfo{flex:1;min-width:0;display:grid;gap:6px}
+.binfo b{font-family:var(--hfont);font-size:1.25rem}
+.hpbar{height:14px;border-radius:8px;background:rgba(255,255,255,.18);overflow:hidden}
+.hpbar i{display:block;height:100%;background:linear-gradient(90deg,#34d399,#a3e635);transition:width .5s ease}
+.hpbar i.low{background:linear-gradient(90deg,#ef4444,#f97316)}
+.dmg{position:absolute;right:22px;top:12px;font-family:var(--hfont);font-weight:900;font-size:1.6rem;color:#fde047;text-shadow:0 3px 12px rgba(0,0,0,.5);animation:floatup 1.1s ease forwards}
+.dmg.crit{font-size:2rem;color:#fb923c}
+.dmg.ouch{color:#fca5a5;font-size:1.1rem}
+
+/* ---------- progress: right & wrong ---------- */
+.accgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.accc{display:flex;flex-direction:column;gap:1px;padding:12px 14px;border-radius:var(--rs);background:var(--surface2);border:1px solid var(--line)}
+.accc b{font-family:var(--hfont);font-size:1.6rem;line-height:1.15}
+.rwchart{display:flex;align-items:flex-end;gap:6px;height:190px;padding-top:6px}
+.rwc{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px}
+.rwc .pct{font-size:.68rem;font-weight:800;color:var(--muted)}
+.rwc .stk{width:100%;max-width:38px;min-height:2px;display:flex;flex-direction:column;border-radius:6px 6px 3px 3px;overflow:hidden;background:var(--surface3)}
+.stk .r{background:var(--good)} .stk .w{background:var(--bad);opacity:.85}
+.rwc .lb{font-size:.64rem;color:var(--muted);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.rwc.cur .lb{color:var(--accent)}
+.lgr,.lgw{display:inline-block;width:11px;height:11px;border-radius:3px;margin:0 2px 0 8px;vertical-align:-1px}
+.lgr{background:var(--good)} .lgw{background:var(--bad)}
+/* ---------- predictor: improvement ---------- */
+.impgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.impc{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:var(--rs);background:var(--surface2);border:1px solid var(--line);border-top:4px solid var(--eng)}
+.impc.m{border-top-color:var(--math)} .impc.tot{border-top-color:var(--good)}
+.impline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.impline .was{font-family:var(--hfont);font-size:1.2rem;color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
+.impline b{font-family:var(--hfont);font-size:1.7rem}
+.impline b.up{color:var(--good)}
+.impline em{font-style:normal;font-weight:850;padding:2px 8px;border-radius:10px;background:var(--surface3)}
+.impline em.up{background:var(--good-soft);color:var(--good)} .impline em.down{background:var(--bad-soft);color:var(--bad)}
+
+@media (max-width:1060px){ .launch{grid-template-columns:repeat(2,minmax(0,1fr))} .hchips{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:860px){
+  .hero2{flex-direction:column;align-items:stretch;padding:24px 20px;text-align:left}
+  .hero2 h1{font-size:1.75rem}
+  .h2r{flex-direction:row;justify-content:space-between}
+  .hgrid{grid-template-columns:1fr}
+  .accgrid{grid-template-columns:1fr 1fr}
+  .impgrid{grid-template-columns:1fr}
+  .games{grid-template-columns:1fr!important}
+  .rwchart{gap:3px;height:160px}
+  .rwc .lb{font-size:.58rem}
+  .wkc{width:34px;height:34px}
+  .ltile{min-height:112px;padding:14px}
+  .bem{font-size:3.2rem}
+  .arena{padding:14px;gap:12px}
+}
+@media (max-width:440px){ .hero2 .ring{transform:scale(.85)} .hchip{padding:12px} .he{width:38px;height:38px;font-size:1.35rem} .hchip b{font-size:1.15rem} }
 </style>
 </head>
 <body>
@@ -3314,7 +3504,7 @@ function loadProfiles(){
 }
 function savePro(){ lsSet(PKEY,JSON.stringify(P)); }
 function DEFSET(){ return {theme:"system",accent:"indigo",size:"m",radius:"round",density:"comfy",pfont:"serif",motion:true,hints:true,autoNext:0,sound:false,showGen:true,confetti:true,ufont:"jakarta",hfont:"fraunces",mixE:60,timeMult:1,showTimer:true,confirmLeave:true}; }
-function DEF(){ return {profile:{name:"",email:"",remind:true,secret:"",grade:"9",test:"SAT",target:"",date:"",goal:20,color:0},settings:DEFSET(),stats:{},days:{},streak:{cur:0,best:0},missed:[],cards:{},tests:[],custom:[],seenQ:[],recentSig:[],hist:[],full:[],fit:{},plog:{},dz:{n:0,c:0,h:0},arcade:{best:{},daily:{},badges:[],plays:0,xp:0},srs:{},time:{days:{},by:{},total:0}}; }
+function DEF(){ return {profile:{name:"",email:"",remind:true,secret:"",grade:"9",test:"SAT",target:"",date:"",goal:20,color:0},settings:DEFSET(),stats:{},days:{},streak:{cur:0,best:0},missed:[],cards:{},tests:[],custom:[],seenQ:[],recentSig:[],hist:[],full:[],fit:{},plog:{},dz:{n:0,c:0,h:0},arcade:{best:{},daily:{},badges:[],plays:0,xp:0},srs:{},time:{days:{},by:{},total:0},dc:{},srsDay:""}; }
 function normalize(o){
   const d=DEF(); if(!o||typeof o!=="object") return d;
   for(const k of ["stats","days","cards"]) if(o[k]&&typeof o[k]==="object"&&!Array.isArray(o[k])) d[k]=o[k];
@@ -3331,6 +3521,8 @@ function normalize(o){
   if(Array.isArray(o.recentSig)) d.recentSig=o.recentSig.filter(x=>typeof x==="string").slice(-800);
   if(Array.isArray(o.hist)) d.hist=o.hist.filter(r=>Array.isArray(r)&&r.length>=6&&r.every(x=>typeof x==="number")).slice(-4000);
   if(Array.isArray(o.full)) d.full=o.full.filter(x=>x&&typeof x==="object"&&typeof x.total==="number"&&Array.isArray(x.mods)).slice(-30);
+  if(o.dc&&typeof o.dc==="object") for(const k in o.dc){ const v=o.dc[k]; if(/^\d{4}-\d\d-\d\d$/.test(k)&&Array.isArray(v)&&v.length===2) d.dc[k]=[Math.max(0,+v[0]||0),clamp(+v[1]||0,0,Math.max(0,+v[0]||0))]; }
+  if(typeof o.srsDay==="string") d.srsDay=o.srsDay.slice(0,10);
   if(o.srs&&typeof o.srs==="object") for(const k in o.srs){ const r=o.srs[k]; if(r&&typeof r==="object"){ d.srs[k]={}; for(const id in r){ const x=r[id]; if(x&&typeof x.b==="number"&&typeof x.d==="number") d.srs[k][id]={b:clamp(x.b,0,6),d:x.d}; } } }
   if(o.time&&typeof o.time==="object"){ const t=o.time; if(t.days&&typeof t.days==="object") for(const k in t.days) if(/^\d{4}-\d\d-\d\d$/.test(k)&&typeof t.days[k]==="number") d.time.days[k]=Math.max(0,t.days[k]); if(t.by&&typeof t.by==="object") for(const k in t.by) if(typeof t.by[k]==="number") d.time.by[String(k).slice(0,30)]=Math.max(0,t.by[k]); d.time.total=Math.max(0,+t.total||0); }
   if(o.arcade&&typeof o.arcade==="object"){ const a=o.arcade, D=d.arcade;
@@ -3374,7 +3566,7 @@ function today(){ return dkey(new Date()); }
 function dayStreak(){ let n=0; const d=new Date(); if(!S.days[dkey(d)]) d.setDate(d.getDate()-1); while(S.days[dkey(d)]){ n++; d.setDate(d.getDate()-1); } return n; }
 function goal(){ return Math.max(1,Number(S.profile.goal)||20); }
 function rec(q,ok,fromReview,quiet){
-  const st=S.stats[q.t]||(S.stats[q.t]={n:0,c:0}); st.n++; if(ok) st.c++; logAns(q,ok);
+  const st=S.stats[q.t]||(S.stats[q.t]={n:0,c:0}); st.n++; if(ok) st.c++; logAns(q,ok); logDC(ok);
   const d=today(); S.days[d]=(S.days[d]||0)+1;
   S.streak.cur= ok? S.streak.cur+1 : 0; S.streak.best=Math.max(S.streak.best,S.streak.cur);
   if(!ok) addMissed(q); else if(fromReview) removeMissed(q.id);
@@ -3743,48 +3935,63 @@ const TIPS=[
 function greet(){ const h=new Date().getHours(); return h<5?"Burning the midnight oil":h<12?"Good morning":h<18?"Good afternoon":"Good evening"; }
 function countdown(){ const d=S.profile.date; if(!d) return null; const t=new Date(d+"T00:00:00"); if(isNaN(t)) return null; const now=new Date(); now.setHours(0,0,0,0); return Math.round((t-now)/864e5); }
 function rHome(){
-  const t=totals(), te=totals("E"), tm=totals("M"), ds=dayStreak(), td=S.days[today()]||0, g=goal(), cd=countdown();
-  const cdTxt= cd===null? `<a href="#" onclick="go('settings');return false">Add your test date</a> to see a countdown.`
-    : cd>1? `<b>${cd} days</b> until your ${esc(testName())}.` : cd===1? `Your ${esc(testName())} is <b>tomorrow</b>. Review lightly and get some sleep!`
+  backfillDC();
+  const ds=dayStreak(), td=S.days[today()]||0, g=goal(), cd=countdown(), x=xpInfo(), wk=rangeSum(7), pwk=rangeSum(7,7), tw=timeIn(7), nm=esc(firstName());
+  const head= td>=g? "Goal crushed today. Bonus round? 😎" : ds>=2? `Keep your ${ds}-day streak alive 🔥` : td>0? "Nice start. Let’s finish today’s goal 💪" : "Let’s get a few questions in today ✨";
+  const cdTxt= cd===null? `<a href="#" onclick="go('settings');return false">Add your test date</a> for a countdown.`
+    : cd>1? `<b>${cd} days</b> until your ${esc(testName())}.` : cd===1? `Your ${esc(testName())} is <b>tomorrow</b>. Review lightly and sleep well!`
     : cd===0? `<b>Test day!</b> You’ve got this.` : `Your test date has passed. <a href="#" onclick="go('settings');return false">Update it</a>.`;
-  const weak=Object.keys(TOPICS).filter(k=>S.stats[k]&&S.stats[k].n>=3).sort((a,b)=>acc(a)-acc(b)).slice(0,3);
-  const learn=Object.values(S.cards).reduce((n,d)=>n+Object.values(d).filter(v=>v==="learn").length,0);
-  const sline=(l,x,cls)=>`<div class="sline"><span>${l}</span><div class="bar"><i class="${cls}" style="width:${x.n?x.p:0}%"></i></div><span class="n">${x.n?x.p+"%":"—"}</span></div>`;
+  const pl=S.plog||{}, pk=Object.keys(pl).sort(), lastPred=pk.length?pl[pk[pk.length-1]][0]:null, oldPred=pk.length>1?pl[pk[Math.max(0,pk.length-8)]][0]:null;
+  // flashcards due
+  let due=0, dueDeck=null; for(const dk of deckList()){ const d=deckDue(dk.key); if(d.due){ due+=d.due; if(!dueDeck) dueDeck=dk.key; } }
+  const studied=S.srsDay===today(), dailyDone=!!A().daily[today()], lastT=(S.tests||[]).slice(-1)[0], lastF=(S.full||[]).slice(-1)[0];
+  const weekTest=[lastT&&lastT.d,lastF&&lastF.d].some(d=>d&&(Date.now()-new Date(d+"T00:00:00"))<7*864e5);
+  const ms=[
+    {done:td>=g,em:"🎯",t:`Answer ${g} questions`,s:`${Math.min(td,g)}/${g} today`,p:Math.min(1,td/g),fn:"startPractice('smart')"},
+    {done:dailyDone,em:"📅",t:"Play the Daily Challenge",s:dailyDone?`${A().daily[today()].c}/10 · nice!`:"Same 10 questions as your friends",fn:"go('arcade');dailyStart()"},
+    {done:studied&&!due,em:"🃏",t:due?`Review ${due} flashcard${due===1?"":"s"}`:"Learn 8 new flashcards",s:due?"Due today, before you forget them":"Vocabulary that shows up on the test",fn:`FC.mode='learn';ST=null;${dueDeck?`FC.deck='${dueDeck}';`:""}go('cards')`},
+    {done:weekTest,em:"⏱️",t:"Take a timed or full test this week",s:weekTest?"Done this week":"Builds test-day pacing",fn:"go('full')"}];
+  const nd=ms.filter(m=>m.done).length;
+  // week strip
+  const days=[]; for(let i=6;i>=0;i--){ const d=new Date(); d.setDate(d.getDate()-i); const n=S.days[dkey(d)]||0; days.push({l:["S","M","T","W","T","F","S"][d.getDay()],n,met:n>=g,cur:i===0}); }
+  const weak=Object.keys(TOPICS).filter(k=>S.stats[k]&&S.stats[k].n>=3).sort((a,b)=>acc(a)-acc(b)).slice(0,4);
+  const dlt=wk.p!=null&&pwk.p!=null?Math.round((wk.p-pwk.p)*100):null;
+  const chip=(em,v,l,extra)=>`<div class="hchip"><span class="he">${em}</span><div><b>${v}</b><span>${l}${extra||""}</span></div></div>`;
+  const tiles=[["bolt","Smart Mix","Questions aimed at your weak spots","startPractice('smart')","t1"],["full","Full Test","Real SAT format, 4 modules","go('full')","t2"],["arcade","Arcade","Boss battles, combos & daily challenge","go('arcade')","t3"],["cards","Flashcards",`${due?`<b>${due} due</b> · `:""}Learn, type & test`,"go('cards')","t4"],
+    ["desmos","Desmos","Master the built-in calculator","go('desmos')","t5"],["predict","Score Predictor",lastPred?`Predicted <b>${lastPred}</b>`:"See your likely score","go('predict')","t6"],["review","Review",S.missed.length?`<b>${S.missed.length}</b> to fix`:"Nothing waiting","go('review')","t7"],["test","Timed Test","Beat the clock","go('test')","t8"]];
   app.innerHTML=`
-  <section class="hero">
-    <div>
-      <p class="eyebrow">${greet()}</p>
-      <h1>${esc(firstName())}, ready to practice?</h1>
-      <p class="sub">${cdTxt}${S.profile.target?` Target score: <b>${esc(S.profile.target)}</b>.`:""}${timeIn(7)>=60?` <span class="tstud">${ic("test",14)} ${fmtDur(timeIn(7))} studied this week</span>`:""}</p>
-      <div class="row" style="margin-top:20px"><button class="btn pri lg" onclick="startPractice('smart')">${ic("bolt",18)} Start Smart Mix</button><button class="btn lg" onclick="go('test')">${ic("test",18)} Timed test</button></div>
+  <section class="hero2">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <div class="h2l">
+      <span class="h2eyebrow">${greet()}, ${nm} 👋</span>
+      <h1>${head}</h1>
+      <p>${cdTxt}${S.profile.target?` Target: <b>${esc(S.profile.target)}</b>.`:""}</p>
+      <div class="row" style="margin-top:18px"><button class="btn hbtn lg" onclick="startPractice('smart')">${ic("bolt",18)} ${td?"Keep going":"Start practicing"}</button><button class="btn hbtn2 lg" onclick="go('arcade')">${ic("arcade",18)} Play a game</button></div>
     </div>
-    <div class="hero-r">${ring(td/g,136,12,`${td}<span>/${g}</span>`,"today",td>=g?"var(--good)":"")}
-      <small class="muted" style="max-width:150px">${td>=g?"Daily goal complete. Nice work!":`${g-td} more to hit your daily goal`}</small></div>
+    <div class="h2r">
+      ${ring(td/g,150,13,`${td}<span>/${g}</span>`,td>=g?"goal done!":"today","#fff")}
+      <button class="lvchip" onclick="go('arcade')" title="Your level"><b>Lv ${x.lv}</b><span>${x.title}</span><i><u style="width:${Math.round(100*x.cur/x.need)}%"></u></i></button>
+    </div>
   </section>
-  <div class="tiles">
-    ${tile("check","Answered",t.n,t.n?`${t.p}% correct overall`:"Let’s get started")}
-    ${tile("flame","Day streak",ds,ds?`day${ds===1?"":"s"} in a row`:"Practice today to start one","hot")}
-    ${tile("trophy","Best answer streak",S.streak.best,`Current: ${S.streak.cur}`,"good")}
-    ${tile("review","To review",S.missed.length,S.missed.length?"missed questions saved":"Nothing waiting","bad")}
+  <div class="hchips">
+    ${chip("🔥",ds,`day streak`)}
+    ${chip("🎯",wk.p!=null?Math.round(wk.p*100)+"%":"—","right this week",dlt?` <em class="${dlt>0?"up":"down"}">${dlt>0?"▲":"▼"}${Math.abs(dlt)}</em>`:"")}
+    ${chip("⏱️",fmtDur(tw),"studied this week")}
+    ${chip("📈",lastPred||"—",lastPred?`predicted SAT${oldPred&&lastPred!==oldPred?` <em class="${lastPred>oldPred?"up":"down"}">${lastPred>oldPred?"▲":"▼"}${Math.abs(lastPred-oldPred)}</em>`:""}`:"open Score to unlock")}
+  </div>
+  <div class="hgrid">
+    <section class="panel missions"><div class="ph"><h3>Today’s missions</h3><span class="mpill">${nd}/${ms.length} done</span></div>
+      ${ms.map(m=>`<button class="mission ${m.done?"done":""}" onclick="${m.fn}"><span class="mem">${m.done?"✅":m.em}</span><span class="mt2"><b>${m.t}</b><small>${m.s}</small>${m.p!=null&&!m.done?`<i class="mbar"><u style="width:${Math.round(m.p*100)}%"></u></i>`:""}</span>${m.done?"":ic("arrow",16)}</button>`).join("")}
+      ${nd===ms.length?`<p class="allset">🎉 All missions done. Legendary.</p>`:""}</section>
+    <section class="panel wkpanel"><div class="ph"><h3>Your week</h3><span class="muted mini">${days.filter(d=>d.met).length}/7 goals met</span></div>
+      <div class="wkstrip">${days.map(d=>`<div class="wkd ${d.met?"met":d.n?"some":""} ${d.cur?"cur":""}"><span class="wkc">${d.met?"🔥":d.n?d.n:""}</span><small>${d.l}</small></div>`).join("")}</div>
+      <div class="wkacc"><span class="muted mini">Accuracy, last 7 days</span><div class="bar"><i class="g" style="width:${wk.p!=null?Math.round(wk.p*100):0}%"></i></div><span class="mini">${wk.n?`<b>${wk.c}</b> right · <b>${wk.n-wk.c}</b> wrong`:"No answers yet this week"}</span></div>
+      ${weak.length?`<div class="focus"><span class="muted mini">Focus next</span><div class="fpills">${weak.map(k=>`<button class="fpill" onclick="startPractice('topic','${k}')">${TOPICS[k].n} <b>${acc(k)}%</b></button>`).join("")}</div></div>`:""}</section>
   </div>
   <h3 class="h-sec">Jump in</h3>
-  <div class="quick">
-    ${qk("startPractice('smart')","bolt","Smart Mix","Targets your weakest topics, weighted toward English.")}
-    ${qk("startPractice('E')","book","All English","Grammar, transitions, vocabulary, and reading.","eng")}
-    ${qk("startPractice('M')","calc","All Math","Algebra, functions, geometry, trig, and data.","math")}
-    ${qk("go('review')","review",`Review missed`,`${S.missed.length} question${S.missed.length===1?"":"s"} waiting.`,"bad")}
-    ${qk("go('cards')","cards","Flashcards",learn?`${learn} card${learn===1?"":"s"} marked “still learning.”`:"Vocabulary, grammar rules, and formulas.","hot")}
-    ${qk("go('progress')","progress","Your progress","Accuracy by topic and your 14-day history.","good")}
-  </div>
-  <div class="grid2" style="margin-top:var(--gap)">
-    <section class="panel"><h3>Section strength</h3>
-      ${sline("English",te,barCls(te.n?te.p:null))}${sline("Math",tm,barCls(tm.n?tm.p:null))}
-      <div style="margin-top:14px">${weak.length?`<div class="muted mini" style="margin-bottom:4px">Focus next</div>`+weak.map(k=>`<div class="wk"><span><b>${TOPICS[k].n}</b> <span class="muted">· ${acc(k)}%</span></span><button class="btn sm" onclick="startPractice('topic','${k}')">Practice</button></div>`).join("")
-        :`<p class="muted mini">Answer at least 3 questions in a topic and your weakest areas will show up here.</p>`}</div>
-    </section>
-    <section class="panel"><h3>Tip of the day</h3><div class="tipbox">${TIPS[Math.floor(Date.now()/864e5)%TIPS.length]}</div>
-      <p class="muted mini" style="margin-top:14px">${BANK.length} hand-written questions · ${Object.values(GEN).reduce((n,a)=>n+a.length,0)} question generators · ${DECKS.vocab.length} vocabulary words</p></section>
-  </div>`;
+  <div class="launch">${tiles.map(([i,t,d,fn,c])=>`<button class="ltile ${c}" onclick="${fn}"><span class="li">${ic(i,22)}</span><b>${t}</b><small>${d}</small></button>`).join("")}</div>
+  <section class="panel tipcard"><span class="tipem">💡</span><div><b>Tip of the day</b><p>${TIPS[Math.floor(Date.now()/864e5)%TIPS.length]}</p></div></section>
+  <p class="muted mini" style="text-align:center">${BANK.length} hand-written questions · ${Object.values(GEN).reduce((n,a)=>n+a.length,0)+DZG.length} question generators · ${DECKS.vocab.length} vocabulary words</p>`;
 }
 
 /* =====================================================================
@@ -4071,7 +4278,7 @@ function rProgress(){
   const mx=Math.max(goal(),5,...days.map(x=>x[1]));
   const row=k=>{ const s=S.stats[k], a=acc(k); return `<tr><td>${TOPICS[k].n}</td><td style="width:34%"><div class="bar thin"><i class="${barCls(a)}" style="width:${a||0}%"></i></div></td><td class="n"><b>${s&&s.n?a+"%":"—"}</b></td><td class="n muted">${s?s.c+"/"+s.n:"0/0"}</td><td class="n"><button class="btn sm ghost" onclick="startPractice('topic','${k}')" aria-label="Practice ${TOPICS[k].n}">${ic("arrow",15)}</button></td></tr>`; };
   const lastT=S.tests[S.tests.length-1];
-  app.innerHTML=timePanel()+`<div class="tiles">
+  app.innerHTML=accPanel()+timePanel()+`<div class="tiles">
     ${tile("check","Total answered",t.n,`${t.p}% accuracy`)}
     ${tile("flame","Day streak",dayStreak(),"consecutive days","hot")}
     ${tile("trophy","Answer streak",S.streak.cur,`Best ever: ${S.streak.best}`,"good")}
@@ -4256,14 +4463,15 @@ function ordinal(n){ const s=["th","st","nd","rd"], v=n%100; return n+(s[(v-20)%
 function smoothAcc(ts){ let n=0,c=0; for(const t of ts){ const s=S.stats[t]; if(s){ n+=s.n; c+=s.c; } } return {n,c,p:(c+3*.6)/(n+3)}; }
 
 function gatherItems(){
-  const now=dayNum(), H=S.hist||[], sec={E:[],M:[]}, top={}, hn={}, hc={};
-  for(const r of H){ const t=TKEYS[r[1]]; if(!t) continue;
-    const w=Math.pow(.5,Math.max(0,now-r[0])/30)*(r[5]===2?1.5:r[5]===1?1.2:r[5]===4?.5:(r[5]===0&&r[3]>0&&r[3]<3)?.6:1), it=[bOf(r[4]/100),r[2],w];
-    sec[TOPICS[t].s].push(it); (top[t]=top[t]||[]).push(it); hn[t]=(hn[t]||0)+1; hc[t]=(hc[t]||0)+r[2]; }
-  // answers from before history was kept: count them at the topic's typical difficulty
-  for(const t in S.stats){ const st=S.stats[t], nl=Math.max(0,st.n-(hn[t]||0)); if(!nl) continue;
-    const cl=clamp(st.c-(hc[t]||0),0,nl), b=bOf(TBASE[t]+.08), a=[[b,1,.6*cl],[b,0,.6*(nl-cl)]].filter(x=>x[2]>0);
-    sec[TOPICS[t].s].push(...a); (top[t]=top[t]||[]).push(...a); }
+  const now=dayNum(), H=S.hist||[], sec={E:[],M:[]}, top={}, hn={}, hc={}, cnt={E:0,M:0}, tot={E:0,M:0};
+  for(const r of H){ const t=TKEYS[r[1]]; if(t) tot[TOPICS[t].s]++; }
+  for(const r of H){ const t=TKEYS[r[1]]; if(!t) continue; const s=TOPICS[t].s, x=(tot[s]-(++cnt[s]))/100;
+    const w=Math.pow(.5,Math.max(0,now-r[0])/60)*Math.pow(.5,x/8)*(r[5]===2?1.5:r[5]===1?1.2:r[5]===4?.5:(r[5]===0&&r[3]>0&&r[3]<3)?.6:1), it=[bOf(r[4]/100),r[2],w,x];
+    sec[s].push(it); (top[t]=top[t]||[]).push(it); hn[t]=(hn[t]||0)+1; hc[t]=(hc[t]||0)+r[2]; }
+  // answers from before history was kept: oldest, at the topic's typical difficulty
+  for(const t in S.stats){ const st=S.stats[t], nl=Math.max(0,st.n-(hn[t]||0)); if(!nl) continue; const s=TOPICS[t].s, x=(tot[s]+nl/2)/100;
+    const cl=clamp(st.c-(hc[t]||0),0,nl), b=bOf(TBASE[t]+.08), wx=.6*Math.pow(.5,x/8), a=[[b,1,wx*cl,x],[b,0,wx*(nl-cl),x]].filter(q=>q[2]>0);
+    sec[s].push(...a); (top[t]=top[t]||[]).push(...a); }
   return {sec,top};
 }
 function paceInfo(){
@@ -4285,9 +4493,9 @@ function paceAdj(th,r){
 }
 function predict(){
   const G=gatherItems(), tE=totals("E"), tM=totals("M"), n=tE.n+tM.n;
-  const th={E:estTheta(G.sec.E),M:estTheta(G.sec.M)}, res={};
+  const th={E:trendTheta(G.sec.E),M:trendTheta(G.sec.M)}, res={};
   for(const t of TKEYS){ const it=G.top[t]; if(!it||!it.length){ res[t]={r:0,w:0}; continue; }
-    const T0=th[TOPICS[t].s].th; let num=0,den=0; for(const [b,ok,w] of it){ num+=w*(ok-pCorr(T0,b)); den+=w; }
+    const T0=th[TOPICS[t].s].th, S0=th[TOPICS[t].s].slope; let num=0,den=0; for(const [b,ok,w,x] of it){ num+=w*(ok-pCorr(T0-S0*(x||0),b)); den+=w; }
     res[t]={r:num/(den+6),w:den}; }
   const pace=paceInfo();
   const sect=(bp,r)=>{ let base=0,adj=0,unc=0,se=0;
@@ -4474,8 +4682,9 @@ function scoreModel(pr){
 
 /* ---------- what the answer history says ---------- */
 function histItems(pr){
-  return (S.hist||[]).filter(h=>TKEYS[h[1]]).map(h=>{ const t=TKEYS[h[1]], s=TOPICS[t].s, b=bOf(h[4]/100);
-    return {day:h[0],t,s,ok:h[2],secs:h[3],src:h[5],d:h[4],b,P:pCorr(pr.th[s].th+clamp(pr.res[t].r*3.2,-1.5,1.5),b)}; });
+  const H=(S.hist||[]).filter(h=>TKEYS[h[1]]), tot={E:0,M:0}, cnt={E:0,M:0}; for(const h of H) tot[TOPICS[TKEYS[h[1]]].s]++;
+  return H.map(h=>{ const t=TKEYS[h[1]], s=TOPICS[t].s, b=bOf(h[4]/100), x=(tot[s]-(++cnt[s]))/100, thx=pr.th[s].th-(pr.th[s].slope||0)*x;
+    return {day:h[0],t,s,ok:h[2],secs:h[3],src:h[5],d:h[4],b,x,P:pCorr(thx+clamp(pr.res[t].r*3.2,-1.5,1.5),b)}; });
 }
 function analyze(pr,M){
   const I=histItems(pr), out=[], pc=x=>Math.round(x*100)+"%", now=dayNum(), PPQ=10;
@@ -4547,7 +4756,7 @@ function predictorBody(pr,M){
   const secName2={E:"Reading &amp; Writing",M:"Math"};
   const how=`<details class="how" open><summary><h3>How we got your score</h3><span class="muted mini">It’s more than your percent correct</span></summary>
     <ol class="howsteps">
-      <li><b>Your skill, adjusted for difficulty.</b> ${["E","M"].map(s=>`In ${secName2[s]} you got <b>${pc(acc[s])}</b> right${lvl[s]!=null?` on questions averaging difficulty level <b>${lvl[s]}</b> (a real SAT medium question is about 55)`:""}. Percent correct alone would suggest about ${naive[s]}; adjusting for how hard your questions were puts your skill at about <b>${skill[s]}</b>.`).join(" ")} Recent answers count more, and timed and full tests count extra.</li>
+      <li><b>Your skill, adjusted for difficulty.</b> ${["E","M"].map(s=>`In ${secName2[s]} you got <b>${pc(acc[s])}</b> right${lvl[s]!=null?` on questions averaging difficulty level <b>${lvl[s]}</b> (a real SAT medium question is about 55)`:""}. Percent correct alone would suggest about ${naive[s]}; adjusting for how hard your questions were puts your skill at about <b>${skill[s]}</b>.`).join(" ")} We follow your learning curve, so mistakes from when you were just starting don’t hold you back. Timed and full tests count extra.</li>
       <li><b>Topic by topic.</b> Your skill is adjusted up or down in each of the 8 official SAT content areas, depending on how you do in those topics compared with your overall level.</li>
       <li><b>1,000 simulated test days.</b> We ran ${sat.N.toLocaleString()} virtual digital SATs: ${54} Reading &amp; Writing and ${44} Math questions with the real mix of content, real difficulty spread, and the adaptive Module 2. You reached the harder Module 2 in <b>${pc(sat.hard.E/sat.N)}</b> of runs in R&amp;W and <b>${pc(sat.hard.M/sat.N)}</b> in Math. Each run also allows for your pacing and normal test-day ups and downs.</li>
       <li><b>Scored like the real SAT.</b> Harder questions count for more, and an easier Module 2 caps a section at about 640. Your predicted score is the <b>middle</b> result (${sat.T.med}). Eight of every ten runs landed between <b>${sat.T.lo}</b> and <b>${sat.T.hi}</b>.</li>
@@ -4593,6 +4802,7 @@ function predictorBody(pr,M){
       <p class="muted mini" style="margin:8px 0 0">${act.un.E+act.un.M+act.un.R>=3?`On the ACT’s faster clock you’d likely have to guess on about <b>${Math.round(act.un.E+act.un.M+act.un.R)}</b> questions. `:""}Science is optional and not in the composite.</p></section>
   </div>
   <section class="panel">${how}</section>
+  ${improvePanel(pr)}
   <section class="panel"><div class="ph"><h3>Where your points go</h3><span class="muted mini">Points lost per area</span></div>
       <p class="muted mini" style="margin-top:-4px">Bars show your skill band (1–7, like the official score report). The number is how many points you’d gain if that area were perfect.</p>
       <div class="grid2 domgrid"><div><div class="domh">Reading &amp; Writing <span>${sat.SE.med}</span></div>${lostRows("E")}</div><div><div class="domh">Math <span>${sat.SM.med}</span></div>${lostRows("M")}</div></div>
@@ -5126,25 +5336,54 @@ function celebrate(){ if(S.settings.confetti) confetti(); }
 
 /* ---------- Lightning Round ---------- */
 const MULT=c=>c>=10?4:c>=6?3:c>=3?2:1;
-function blitzStart(){ arcStop(); G={g:"blitz",mix:arcMix,score:0,combo:0,bestC:0,n:0,c:0,end:Date.now()+90000,seen:new Set(),miss:[]}; G.q=arcDraw(G.mix); gTimer=setInterval(gTick,250); rArcade(); window.scrollTo(0,0); }
+const BLITZ_SECS=90;
+function blitzStart(){ arcStop(); G={g:"blitz",mix:arcMix,score:0,combo:0,bestC:0,n:0,c:0,end:Date.now()+BLITZ_SECS*1000,seen:new Set(),miss:[],pw:{freeze:0,half:0},hide:[],shown:Date.now(),fx:null}; G.q=arcDraw(G.mix); gTimer=setInterval(gTick,200); rArcade(); window.scrollTo(0,0); }
 function blitzAns(i){
-  if(!G||G.g!=="blitz"||G.done||G.lock) return; const q=G.q, ok=i===q.a; G.pick=i; recG(q,ok); G.n++;
-  if(ok){ G.c++; G.combo++; G.bestC=Math.max(G.bestC,G.combo); G.gain=100*MULT(G.combo); G.score+=G.gain; } else { G.combo=0; G.gain=0; G.end-=3000; G.miss.push({q,i}); }
+  if(!G||G.g!=="blitz"||G.done||G.lock||G.hide.includes(i)) return; const q=G.q, ok=i===q.a, secs=(Date.now()-G.shown)/1000; G.pick=i; recG(q,ok); G.n++; G.fx=[];
+  if(ok){ G.c++; G.combo++; G.bestC=Math.max(G.bestC,G.combo); const m=MULT(G.combo), sp=secs<6?50:0; G.gain=100*m+sp; G.score+=G.gain; G.fx.push(`+${G.gain}`);
+    if(sp) G.fx.push("⚡ Speed bonus"); if([3,6,10].includes(G.combo)) G.fx.push(`🔥 ×${m} combo!`);
+    if(G.combo%5===0){ G.pw.freeze++; G.fx.push("❄️ Freeze earned"); } if(G.combo%8===0){ G.pw.half++; G.fx.push("✂️ 50/50 earned"); } }
+  else { G.combo=0; G.gain=0; G.end-=3000; G.miss.push({q,i}); G.fx.push("−3 s"); }
   G.flash=ok?"ok":"no"; G.lock=true; beep(ok); rArcade();
-  G.auto=setTimeout(()=>{ if(!G||G.g!=="blitz"||G.done) return; G.lock=false; G.flash=null; G.pick=null; G.q=arcDraw(G.mix); rArcade(); }, ok?300:1100);
+  G.auto=setTimeout(()=>{ if(!G||G.g!=="blitz"||G.done) return; G.lock=false; G.flash=null; G.pick=null; G.hide=[]; G.fx=null; G.q=arcDraw(G.mix); G.shown=Date.now(); rArcade(); }, ok?380:1100);
 }
+function blitzPower(k){ if(!G||G.g!=="blitz"||G.done||G.lock||!G.pw[k]) return; G.pw[k]--;
+  if(k==="freeze"){ G.end+=8000; toast("❄️ +8 seconds!","good"); } else { G.hide=shuffle(G.q.c.map((_,j)=>j).filter(j=>j!==G.q.a)).slice(0,2); }
+  rArcade(); }
 function blitzEnd(){ arcStop(); G.done=true; G.lock=false; G.rec=newBest("blitz"+G.mix,G.score); arcFinish(G.score/20); if(G.rec) celebrate(); rArcade(); }
 
 /* ---------- Survival ---------- */
-function survStart(){ arcStop(); G={g:"surv",mix:arcMix,lives:3,lvl:1,n:0,c:0,seen:new Set()}; survNext(); rArcade(); window.scrollTo(0,0); }
+const TIERS=[[1,"Bronze","#d08a4a"],[6,"Silver","#9fb0c6"],[11,"Gold","#f2b705"],[16,"Platinum","#41d1c6"],[21,"Diamond","#7c9cff"],[31,"Legend","#ff5fa2"]];
+function tierOf(l){ let t=TIERS[0]; for(const x of TIERS) if(l>=x[0]) t=x; return t; }
+function survStart(){ arcStop(); G={g:"surv",mix:arcMix,lives:3,shield:0,lvl:1,n:0,c:0,seen:new Set()}; survNext(); rArcade(); window.scrollTo(0,0); }
 function survTarget(){ return clamp(.3+G.lvl*.028,.3,.98); }
-function survNext(){ G.q=arcDraw(G.mix,survTarget()); G.pick=null; G.answered=false; }
+function survNext(){ G.q=arcDraw(G.mix,survTarget()); G.pick=null; G.answered=false; G.blocked=false; }
+function survUp(){ const before=tierOf(G.lvl)[1]; G.lvl++; const t=tierOf(G.lvl);
+  if(G.lvl%5===0){ G.shield++; toast("🛡️ Shield earned! It blocks your next wrong answer.","good"); }
+  if(t[1]!==before){ toast(`🏅 ${t[1]} tier reached!`,"good"); if(S.settings.confetti&&G.lvl>=11) confetti(); } }
 function survAns(i){
   if(!G||G.g!=="surv"||G.answered||G.done) return; const q=G.q, ok=i===q.a; G.pick=i; G.answered=true; G.n++; recG(q,ok); beep(ok);
-  if(ok){ G.c++; rArcade(); G.auto=setTimeout(()=>{ if(!G||G.g!=="surv"||G.done) return; G.lvl++; survNext(); rArcade(); },650); }
-  else { G.lives--; if(G.lives<=0){ G.done=true; G.rec=newBest("surv",G.lvl); arcFinish(G.lvl*25); if(G.rec) celebrate(); } rArcade(); }
+  if(ok){ G.c++; rArcade(); G.auto=setTimeout(()=>{ if(!G||G.g!=="surv"||G.done) return; survUp(); survNext(); rArcade(); },650); }
+  else { if(G.shield>0){ G.shield--; G.blocked=true; } else G.lives--;
+    if(G.lives<=0){ G.done=true; G.rec=newBest("surv",G.lvl); arcFinish(G.lvl*25); if(G.rec) celebrate(); } rArcade(); }
 }
-function survCont(){ if(!G||G.g!=="surv"||G.done) return; G.lvl++; survNext(); rArcade(); window.scrollTo(0,0); }
+function survCont(){ if(!G||G.g!=="surv"||G.done) return; survUp(); survNext(); rArcade(); window.scrollTo(0,0); }
+
+/* ---------- Boss Battle ---------- */
+const BOSSES=[["The Comma Kraken","🦑","E"],["Captain Quadratic","🦜","M"],["The Vocab Vampire","🧛","E"],["The Slope Golem","🗿","M"],["Count Dangling Modifier","🧟","E"],["Mega Function Bot","🤖","M"],["The Data Dragon","🐉","X"],["The Final Boss of Finals","👹","X"]];
+function bossList(mix){ return mix==="X"?BOSSES:BOSSES.filter(b=>b[2]===mix||b[2]==="X"); }
+function bossStart(){ arcStop(); G={g:"boss",mix:arcMix,list:bossList(arcMix),bi:0,hearts:3,n:0,c:0,seen:new Set(),dmgTot:0,defeated:0}; bossSpawn(); rArcade(); window.scrollTo(0,0); }
+function bossSpawn(){ const b=G.list[G.bi%G.list.length], hp=700+250*G.bi; G.boss={name:b[0],em:b[1],kind:b[2]==="X"?G.mix:b[2],hp,max:hp}; bossNext(); }
+function bossNext(){ G.q=arcDraw(G.boss.kind,clamp(.4+G.bi*.07,.3,.95)); G.pick=null; G.answered=false; G.shown=Date.now(); G.hit=null; G.hurt=false; }
+function bossAns(i){
+  if(!G||G.g!=="boss"||G.answered||G.done) return; const q=G.q, ok=i===q.a, secs=(Date.now()-G.shown)/1000; G.pick=i; G.answered=true; G.n++; recG(q,ok); beep(ok);
+  if(ok){ G.c++; const crit=secs<12, dmg=Math.round((crit?220:140)+Math.random()*40); G.boss.hp=Math.max(0,G.boss.hp-dmg); G.dmgTot+=dmg; G.hit={dmg,crit};
+    const dead=G.boss.hp<=0; if(dead) G.defeated++;
+    G.auto=setTimeout(()=>{ if(!G||G.g!=="boss"||G.done) return; if(dead){ const nm=G.boss.name; G.bi++; G.hearts=Math.min(3,G.hearts+1); toast(`💥 ${nm} defeated! +1 heart`,"good"); if(S.settings.confetti) confetti(); bossSpawn(); } else bossNext(); rArcade(); }, dead?1300:800); }
+  else { G.hearts--; G.hurt=true; if(G.hearts<=0){ G.done=true; G.score=G.defeated*1000+G.dmgTot; G.rec=newBest("boss",G.score); newBest("bossN",G.defeated); arcFinish(G.score/25); if(G.rec) celebrate(); } }
+  rArcade();
+}
+function bossCont(){ if(!G||G.g!=="boss"||G.done) return; bossNext(); rArcade(); window.scrollTo(0,0); }
 
 /* ---------- Word Match ---------- */
 function matchDecks(){
@@ -5201,7 +5440,7 @@ function dailyShare(){
 /* ---------- timer + badges ---------- */
 function gTick(){
   if(!G||G.done){ arcStop(); return; } const el=$("gtime");
-  if(G.g==="blitz"){ const left=Math.max(0,(G.end-Date.now())/1000); if(el){ el.textContent=fmtTime(left); el.parentNode.classList.toggle("low",left<15); } if(left<=0) blitzEnd(); }
+  if(G.g==="blitz"){ const left=Math.max(0,(G.end-Date.now())/1000); if(el){ el.textContent=fmtTime(left); el.parentNode.classList.toggle("low",left<15); } const bf=$("gbarfill"); if(bf) bf.style.width=Math.min(100,left/BLITZ_SECS*100)+"%"; if(left<=0) blitzEnd(); }
   else if(el) el.textContent=fmtTime((Date.now()-G.start)/1000);
 }
 const BADGES=[
@@ -5224,6 +5463,7 @@ const BADGES=[
   ["daily10","star","Perfect Day","Get 10/10 on a Daily Challenge",()=>Object.values(A().daily).some(d=>d.c===10)],
   ["daily5","calendar","Regular","Daily Challenge 5 days in a row",()=>dailyStreak()>=5]
 ];
+BADGES.push(["boss3","trophy","Boss Slayer","Defeat 3 bosses in one Boss Battle",()=>(A().best.bossN||0)>=3]);
 function checkBadges(loud){
   const a=A(), got=new Set(a.badges); let fresh=[];
   for(const b of BADGES){ let ok=false; try{ ok=b[4](); }catch(e){} if(ok&&!got.has(b[0])){ a.badges.push(b[0]); fresh.push(b); } }
@@ -5238,65 +5478,76 @@ function arcHome(){
   checkBadges(false);
   const x=xpInfo(), a=A(), d=a.daily[today()], ds=dailyStreak(), seg=`<div class="seg sm">${[["X","Mixed"],["E","English"],["M","Math"]].map(([k,l])=>`<button class="${arcMix===k?"on":""}" onclick="arcMix='${k}';rArcade()">${l}</button>`).join("")}</div>`;
   const best=k=>a.best[k]!=null?a.best[k].toLocaleString():"—";
-  return `<section class="panel lvcard"><div class="lvbadge"><b>${x.lv}</b><small>Level</small></div>
-    <div class="lvinfo"><div class="row between"><b>${x.title}</b><span class="muted mini">${x.xp.toLocaleString()} XP</span></div>
-      <div class="bar"><i style="width:${Math.round(100*x.cur/x.need)}%"></i></div>
-      <span class="muted mini">${(x.need-x.cur).toLocaleString()} XP to Level ${x.lv+1}. Earn XP for every answer (more for right ones), games, and full tests.</span></div></section>
-  <section class="panel daily"><div class="dl"><span class="ti hot">${ic("calendar",20)}</span><div><h3>Daily Challenge</h3><p class="muted mini">The same 10 questions for everyone today. Compare with your classmates!${ds?` · <b>${ds}-day streak</b>`:""}</p></div></div>
+  const game=(cls,icon,emoji,title,desc,bestTxt,fn,extra)=>`<section class="game ${cls}"><div class="gtop"><span class="gemo">${emoji}</span><span class="gi">${ic(icon,22)}</span></div><h3>${title}</h3><p>${desc}</p>${extra||""}<div class="gfoot"><span>${bestTxt}</span><button class="btn gplay" onclick="${fn}">Play ${ic("arrow",16)}</button></div></section>`;
+  return `<section class="lvcard"><div class="lvbadge"><b>${x.lv}</b><small>Level</small></div>
+    <div class="lvinfo"><div class="row between"><b>${x.title}</b><span class="mini">${x.xp.toLocaleString()} XP</span></div>
+      <div class="xpbar"><i style="width:${Math.round(100*x.cur/x.need)}%"></i></div>
+      <span class="mini">${(x.need-x.cur).toLocaleString()} XP to Level ${x.lv+1} · earn XP from every answer, game, and full test</span></div></section>
+  <section class="panel daily"><div class="dl"><span class="demo">📅</span><div><h3>Daily Challenge</h3><p class="muted mini">The same 10 questions for everyone today. Beat your friends!${ds?` · <b>🔥 ${ds}-day streak</b>`:""}</p></div></div>
     ${d?`<div class="dres"><span class="dots">${d.r.split("").map(x=>`<i class="${x==="1"?"g":"r"}"></i>`).join("")}</span><b>${d.c}/10</b><span class="muted mini">in ${fmtTime(d.secs)}</span></div>
       <div class="row"><button class="btn pri" onclick="dailyShare()">${ic("copy",16)} Share result</button><button class="btn" onclick="dailyStart()">Play again</button></div>`
      :`<button class="btn pri lg" onclick="dailyStart()">Play today’s challenge ${ic("arrow",18)}</button>`}</section>
   <div class="ph"><h3 class="h-sec">Games</h3>${seg}</div>
   <div class="games">
-    <section class="panel game g1"><span class="gi">${ic("bolt",24)}</span><h3>Lightning Round</h3><p class="muted">90 seconds. Answer as many as you can. Streaks multiply your points up to ×4. Wrong answers cost 3 seconds.</p>
-      <div class="row between"><span class="mini">Best: <b>${best("blitz"+arcMix)}</b></span><button class="btn pri" onclick="blitzStart()">Play</button></div></section>
-    <section class="panel game g2"><span class="gi">${ic("heart",24)}</span><h3>Survival</h3><p class="muted">Three lives. Every level is a little harder. How high can you climb?</p>
-      <div class="row between"><span class="mini">Best level: <b>${best("surv")}</b></span><button class="btn pri" onclick="survStart()">Play</button></div></section>
-    <section class="panel game g3"><span class="gi">${ic("cards",24)}</span><h3>Word Match</h3><p class="muted">Match each word to its meaning as fast as you can. Three rounds.</p>
-      <select class="inp sm" onchange="arcDeck=this.value" aria-label="Deck">${matchDecks().map(([k,l])=>`<option value="${esc(k)}" ${arcDeck===k?"selected":""}>${esc(l)}</option>`).join("")}</select>
-      <div class="row between"><span class="mini">Best: <b>${best("match")}</b>${a.best.matchT!=null?` · ${fmtTime(a.best.matchT)}`:""}</span><button class="btn pri" onclick="matchStart()">Play</button></div></section>
+    ${game("g1","bolt","⚡","Lightning Round","90 seconds of rapid fire. Streaks multiply your points ×4, fast answers earn bonus points, and combos unlock ❄️ Freeze and ✂️ 50/50 power-ups.",`Best <b>${best("blitz"+arcMix)}</b>`,"blitzStart()")}
+    ${game("g4","trophy","👹","Boss Battle","Defeat a gauntlet of bosses like the Comma Kraken and Captain Quadratic. Fast answers land critical hits. Wrong answers hurt!",`Best <b>${best("boss")}</b>${a.best.bossN?` · ${a.best.bossN} bosses`:""}`,"bossStart()")}
+    ${game("g2","heart","🧗","Survival","Three lives and a climb from Bronze to Diamond. Every level gets harder, and every 5th level earns a 🛡️ shield.",`Best level <b>${best("surv")}</b>${a.best.surv?` · ${tierOf(a.best.surv)[1]}`:""}`,"survStart()")}
+    ${game("g3","cards","🧩","Word Match","Match each word to its meaning against the clock. Works with any flashcard set, including your own.",`Best <b>${best("match")}</b>${a.best.matchT!=null?` · ${fmtTime(a.best.matchT)}`:""}`,"matchStart()",`<select class="inp sm" onchange="arcDeck=this.value" aria-label="Deck">${matchDecks().map(([k,l])=>`<option value="${esc(k)}" ${arcDeck===k?"selected":""}>${esc(l)}</option>`).join("")}</select>`)}
   </div>
   <div class="ph"><h3 class="h-sec">Badges</h3><span class="muted mini">${a.badges.length}/${BADGES.length} unlocked</span></div>
   <div class="badges">${BADGES.map(b=>{ const on=a.badges.includes(b[0]); return `<div class="bdg ${on?"on":""}" title="${esc(b[3])}"><span class="bi">${ic(on?b[1]:"lock",20)}</span><b>${b[2]}</b><small>${b[3]}</small></div>`; }).join("")}</div>
   <p class="muted mini" style="text-align:center;margin-top:12px">Game answers count toward your daily goal, stats, and score predictor. Missed questions go to your Review list.</p>`;
 }
-function rArcade(){ rArcade0(); try{ calcSync(); }catch(e){} }
+function fxHTML(){ return G.fx&&G.fx.length?`<div class="fxs">${G.fx.map((f,i)=>`<span class="fx ${i===0&&G.flash==="ok"?"big":""} ${G.flash==="no"?"bad":""}" style="animation-delay:${i*.08}s">${f}</span>`).join("")}</div>`:""; }
+function rArcade(){ rArcade0(); if(G&&G.hide&&G.hide.length) document.querySelectorAll(".choices .choice").forEach((b,j)=>{ if(G.hide.includes(j)){ b.classList.add("gone"); b.disabled=true; } }); try{ calcSync(); }catch(e){} }
 function rArcade0(){
   if(!G){ app.innerHTML=arcHome(); return; }
-  const quit=`<button class="btn ghost sm" onclick="arcQuit()">${ic("back",16)} Arcade</button>`;
+  const quit=`<button class="btn ghost sm" onclick="arcQuit()">${ic("back",16)} ${G.from==="cards"?"Cards":"Arcade"}</button>`;
+  const endCard=(emoji,title,big,stats,again,extra)=>`<div class="qwrap"><section class="panel gend"><div class="gendemo">${emoji}</div><h2>${title}</h2><div class="gscore">${big}</div>
+    <div class="row" style="justify-content:center;gap:28px">${stats.map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("")}</div>${extra||""}
+    <div class="row" style="justify-content:center;margin-top:18px"><button class="btn pri" onclick="${again}">Play again</button><button class="btn" onclick="arcQuit()">${G.from==="cards"?"Back to flashcards":"Arcade"}</button></div></section>`;
   if(G.g==="blitz"){
-    if(G.done){ app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("bolt",30)}</span><h2>${G.rec?"New record!":"Time’s up!"}</h2><div class="gscore">${G.score.toLocaleString()}</div>
-      <div class="row" style="justify-content:center;gap:28px"><div class="stat"><b>${G.c}/${G.n}</b><span>correct</span></div><div class="stat"><b>${G.bestC}</b><span>best streak</span></div><div class="stat"><b>${(A().best["blitz"+G.mix]||0).toLocaleString()}</b><span>your best</span></div></div>
-      <div class="row" style="justify-content:center;margin-top:18px"><button class="btn pri" onclick="blitzStart()">Play again</button><button class="btn" onclick="arcQuit()">Arcade</button></div></section>
-      ${G.miss.length?`<section class="panel"><h3>Questions you missed</h3>${G.miss.map(({q,i},k)=>`<details class="rv"><summary><span class="dot no"></span>${k+1}. ${TOPICS[q.t].n}</summary><div class="body">${qBody(q)}${choicesHTML(q,i,true,"void")}<div class="fb">${q.e}</div></div></details>`).join("")}</section>`:""}</div>`; return; }
+    if(G.done){ app.innerHTML=endCard(G.rec?"🏆":"⏱️",G.rec?"New record!":"Time’s up!",G.score.toLocaleString(),[[`${G.c}/${G.n}`,"correct"],[G.bestC,"best streak"],[(A().best["blitz"+G.mix]||0).toLocaleString(),"your best"]],"blitzStart()")+
+      (G.miss.length?`<section class="panel"><h3>Questions you missed</h3>${G.miss.map(({q,i},k)=>`<details class="rv"><summary><span class="dot no"></span>${k+1}. ${TOPICS[q.t].n}</summary><div class="body">${qBody(q)}${choicesHTML(q,i,true,"void")}<div class="fb">${q.e}</div></div></details>`).join("")}</section>`:"")+`</div>`; return; }
     const left=Math.max(0,(G.end-Date.now())/1000), m=MULT(G.combo);
-    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<div class="timer ${left<15?"low":""}">${ic("test",20)}<span id="gtime">${fmtTime(left)}</span></div>`,`<div class="gpts"><b>${G.score.toLocaleString()}</b>${G.combo>=3?`<span class="combo x${m}">×${m}</span>`:""}</div>`)}
-      ${G.flash==="ok"?`<div class="popup">+${G.gain}</div>`:""}${gQuestion(G.q,G.pick,G.lock,"blitzAns")}<div class="actions"><span class="hint">${G.combo?`${G.combo} in a row`:"Build a streak for bonus points"}</span><span class="hint">${S.settings.hints?"<kbd>1</kbd>–<kbd>4</kbd> to answer":""}</span></div></article></div>`; return;
+    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<div class="timer ${left<15?"low":""}">${ic("test",20)}<span id="gtime">${fmtTime(left)}</span></div>`,`<div class="gpts"><b>${G.score.toLocaleString()}</b>${G.combo>=3?`<span class="combo x${m}">🔥×${m}</span>`:""}</div>`)}
+      <div class="tbar"><i id="gbarfill" style="width:${Math.min(100,left/BLITZ_SECS*100)}%"></i></div>
+      <div class="pwrow"><button class="pw" ${G.pw.freeze&&!G.lock?"":"disabled"} onclick="blitzPower('freeze')">❄️ Freeze <b>${G.pw.freeze}</b></button><button class="pw" ${G.pw.half&&!G.lock&&!G.hide.length?"":"disabled"} onclick="blitzPower('half')">✂️ 50/50 <b>${G.pw.half}</b></button><span class="streakm"><span class="fl ${G.combo>=3?"on":""}">🔥</span> ${G.combo} in a row</span></div>
+      ${fxHTML()}${gQuestion(G.q,G.pick,G.lock,"blitzAns")}<div class="actions"><span class="hint">${G.combo<3?"3 in a row = ×2 points":G.combo<6?"6 in a row = ×3":G.combo<10?"10 in a row = ×4":"Max multiplier!"}</span><span class="hint">${S.settings.hints?"<kbd>1</kbd>–<kbd>4</kbd> to answer":""}</span></div></article></div>`; return;
   }
   if(G.g==="surv"){
-    const hearts=[0,1,2].map(i=>`<span class="hrt ${i<G.lives?"on":""}">${ic("heart",20)}</span>`).join("");
-    if(G.done){ app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("heart",30)}</span><h2>${G.rec?"New record!":"Game over"}</h2><div class="gscore">Level ${G.lvl}</div>
-      <div class="row" style="justify-content:center;gap:28px"><div class="stat"><b>${G.c}/${G.n}</b><span>correct</span></div><div class="stat"><b>${A().best.surv||0}</b><span>best level</span></div></div>
-      <div class="fb no" style="text-align:left;margin-top:16px"><div class="res">The last one: the answer was ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div>
-      <div class="row" style="justify-content:center;margin-top:18px"><button class="btn pri" onclick="survStart()">Play again</button><button class="btn" onclick="arcQuit()">Arcade</button></div></section></div>`; return; }
-    const ok=G.answered&&G.pick===G.q.a;
-    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<div class="lvl">Level <b>${G.lvl}</b><div class="bar thin"><i style="width:${Math.round(survTarget()*100)}%"></i></div></div>`,`<div class="hearts">${hearts}</div>`)}
+    const t=tierOf(G.lvl), hearts=[0,1,2].map(i=>`<span class="hrt ${i<G.lives?"on":""}">${ic("heart",20)}</span>`).join("")+(G.shield?`<span class="shield">🛡️${G.shield>1?"×"+G.shield:""}</span>`:"");
+    if(G.done){ app.innerHTML=endCard(G.rec?"🏆":"🧗",G.rec?"New record!":"Game over",`Level ${G.lvl}`,[[`${G.c}/${G.n}`,"correct"],[t[1],"tier reached"],[A().best.surv||0,"best level"]],"survStart()",`<div class="fb no" style="text-align:left;margin-top:16px"><div class="res">The last one: the answer was ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div>`)+`</div>`; return; }
+    const ok=G.answered&&G.pick===G.q.a, nextT=TIERS.find(x=>x[0]>G.lvl);
+    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<div class="lvl"><span class="tierb" style="--tc:${t[2]}">${t[1]}</span> Level <b>${G.lvl}</b></div>`,`<div class="hearts">${hearts}</div>`)}
+      ${nextT?`<div class="tierprog"><span class="mini muted">${nextT[0]-G.lvl} level${nextT[0]-G.lvl===1?"":"s"} to <b style="color:${nextT[2]}">${nextT[1]}</b></span><div class="bar thin"><i style="width:${Math.round(100*(G.lvl-t[0])/(nextT[0]-t[0]))}%;background:${t[2]}"></i></div></div>`:""}
       ${gQuestion(G.q,G.pick,G.answered,"survAns")}
       ${G.answered?(ok?`<div class="fb ok"><div class="res">${ic("check",18)} Correct! Climbing to level ${G.lvl+1}…</div></div>`
-        :`<div class="fb no"><div class="res">${ic("x",18)} You lost a life. The answer is ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div><div class="actions"><span></span><button class="btn pri" onclick="survCont()">Keep climbing ${ic("arrow",16)}</button></div>`)
-        :`<div class="actions"><span class="hint">Difficulty: ${Math.round(survTarget()*100)}</span><span class="hint">${S.settings.hints?"<kbd>1</kbd>–<kbd>4</kbd> to answer":""}</span></div>`}</article></div>`; return;
+        :`<div class="fb no"><div class="res">${ic("x",18)} ${G.blocked?"🛡️ Your shield blocked it! No life lost.":"You lost a life."} The answer is ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div><div class="actions"><span></span><button class="btn pri" onclick="survCont()">Keep climbing ${ic("arrow",16)}</button></div>`)
+        :`<div class="actions"><span class="hint">Difficulty ${Math.round(survTarget()*100)}</span><span class="hint">${S.settings.hints?"<kbd>1</kbd>–<kbd>4</kbd> to answer":""}</span></div>`}</article></div>`; return;
+  }
+  if(G.g==="boss"){
+    const hearts=[0,1,2].map(i=>`<span class="hrt ${i<G.hearts?"on":""}">${ic("heart",20)}</span>`).join("");
+    if(G.done){ app.innerHTML=endCard(G.rec?"🏆":"💀",G.rec?"New record!":"Defeated…",G.score.toLocaleString(),[[G.defeated,`boss${G.defeated===1?"":"es"} beaten`],[`${G.c}/${G.n}`,"correct"],[(A().best.boss||0).toLocaleString(),"your best"]],"bossStart()",`<div class="fb no" style="text-align:left;margin-top:16px"><div class="res">The final blow: the answer was ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div>`)+`</div>`; return; }
+    const B=G.boss, hp=Math.round(100*B.hp/B.max), ok=G.answered&&G.pick===G.q.a;
+    app.innerHTML=`<div class="qwrap">${arcBar(quit,`<span class="pill">Boss ${G.bi+1}</span>`,`<div class="hearts">${hearts}</div>`)}
+      <section class="arena ${G.hit?"hit":""} ${G.hurt?"hurt":""} ${B.hp<=0?"dead":""}"><div class="bem">${B.em}</div>
+        <div class="binfo"><b>${B.name}</b><div class="hpbar"><i style="width:${hp}%" class="${hp<30?"low":""}"></i></div><span class="mini">${B.hp} / ${B.max} HP</span></div>
+        ${G.hit?`<div class="dmg ${G.hit.crit?"crit":""}">${G.hit.crit?"CRITICAL! ":""}−${G.hit.dmg}</div>`:""}${G.hurt?`<div class="dmg ouch">${B.name.split(" ").slice(-1)[0]} strikes! −❤️</div>`:""}</section>
+      ${gQuestion(G.q,G.pick,G.answered,"bossAns")}
+      ${G.answered?(ok?`<div class="fb ok"><div class="res">${ic("check",18)} ${B.hp<=0?`${B.name} is defeated! 💥`:G.hit.crit?"Critical hit! Fast answers deal double damage.":"Direct hit!"}</div></div>`
+        :`<div class="fb no"><div class="res">${ic("x",18)} The boss hits back! The answer is ${"ABCD"[G.q.a]}.</div><div>${G.q.e}</div></div><div class="actions"><span></span><button class="btn pri" onclick="bossCont()">Fight on ${ic("arrow",16)}</button></div>`)
+        :`<div class="actions"><span class="hint">Answer within 12 seconds for a critical hit</span><span class="hint">${S.settings.hints?"<kbd>1</kbd>–<kbd>4</kbd>":""}</span></div>`}</article></div>`; return;
   }
   if(G.g==="match"){
-    if(G.done){ app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("cards",30)}</span><h2>${G.rec?"New record!":"All matched!"}</h2><div class="gscore">${G.score.toLocaleString()}</div>
-      <div class="row" style="justify-content:center;gap:28px"><div class="stat"><b>${fmtTime(G.secs)}</b><span>time</span></div><div class="stat"><b>${G.mist}</b><span>mistakes</span></div><div class="stat"><b>${(A().best.match||0).toLocaleString()}</b><span>your best</span></div></div>
-      <div class="row" style="justify-content:center;margin-top:18px"><button class="btn pri" onclick="const f=G.from;matchStart();if(G)G.from=f">Play again</button><button class="btn" onclick="arcQuit()">${G.from==="cards"?"Back to flashcards":"Arcade"}</button></div></section></div>`; return; }
+    if(G.done){ app.innerHTML=endCard(G.rec?"🏆":"🧩",G.rec?"New record!":"All matched!",G.score.toLocaleString(),[[fmtTime(G.secs),"time"],[G.mist,"mistakes"],[(A().best.match||0).toLocaleString(),"your best"]],"const f=G.from;matchStart();if(G)G.from=f")+`</div>`; return; }
     app.innerHTML=`<div class="qwrap wide">${arcBar(quit,`<div class="timer">${ic("test",20)}<span id="gtime">${fmtTime((Date.now()-G.start)/1000)}</span></div>`,`<span class="pill">Round ${G.round+1}/${G.rounds}</span><span class="pill">${G.mist} miss${G.mist===1?"":"es"}</span>`)}
       <div class="mgrid">${G.tiles.map((t,k)=>`<button class="mt ${t.s} ${t.m?"m":""} ${G.sel===k?"sel":""} ${G.bad&&G.bad.includes(k)?"bad":""}" onclick="matchTap(${k})" ${t.m?"disabled":""}>${t.x}</button>`).join("")}</div>
       <p class="muted mini" style="text-align:center">Tap a word, then tap its meaning.</p></div>`; return;
   }
   if(G.g==="daily"){
     if(G.done){ const r=A().daily[today()];
-      app.innerHTML=`<div class="qwrap"><section class="panel gend"><span class="gi big">${ic("calendar",30)}</span><h2>${G.replay?"Practice run done":G.c===10?"Perfect day!":"Challenge complete!"}</h2><div class="gscore">${G.c}/10</div>
+      app.innerHTML=`<div class="qwrap"><section class="panel gend"><div class="gendemo">${G.c===10?"🌟":G.c>=8?"🎉":"📅"}</div><h2>${G.replay?"Practice run done":G.c===10?"Perfect day!":"Challenge complete!"}</h2><div class="gscore">${G.c}/10</div>
         <div class="dots big">${G.res.map(x=>`<i class="${x?"g":"r"}"></i>`).join("")}</div>
         <p class="muted">${fmtTime(G.secs)}${G.replay&&r?` · Your official score today: ${r.c}/10`:""} · Come back tomorrow for a new challenge.</p>
         <div class="row" style="justify-content:center;margin-top:14px">${r?`<button class="btn pri" onclick="dailyShare()">${ic("copy",16)} Share result</button>`:""}<button class="btn" onclick="arcQuit()">Arcade</button></div></section>
@@ -5327,7 +5578,7 @@ function srsMark(key,id,ok,firstTry){
   const r=srsOf(key), o=r[id]||{b:0,d:0};
   if(ok){ o.b=Math.min(6,firstTry?o.b+1:Math.max(1,o.b)); o.d=dayNum()+SRS_INT[o.b]; }
   else { o.b=0; o.d=dayNum(); }
-  r[id]=o; (S.cards[key]=S.cards[key]||{})[id]= ok&&o.b>=2?"know":ok?(S.cards[key]||{})[id]||"learn":"learn";
+  r[id]=o; S.srsDay=today(); (S.cards[key]=S.cards[key]||{})[id]= ok&&o.b>=2?"know":ok?(S.cards[key]||{})[id]||"learn":"learn";
 }
 function deckDue(key){ const r=(S.srs||{})[key]||{}, now=dayNum(), P=studyPairs(key); let due=0,fresh=0; for(const p of P){ const o=r[p.id]; if(!o) fresh++; else if(o.d<=now) due++; } return {due,fresh,n:P.length}; }
 function normAns(s){ return plain(s).toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\b(a|an|the|to)\b/g," ").replace(/\s+/g," ").trim(); }
@@ -5533,6 +5784,69 @@ function histChart(tS){
     <div class="row between mini muted"><span>${y0}–${y1}</span><span><i class="lgd pl"></i> predicted <i class="lgd fd"></i> full tests${tS?` <i class="lgd tl"></i> target`:""}</span></div></div>`;
 }
 
+/* ---- learning-curve ability: skill NOW plus its trend (logits per 100 answers) ---- */
+function trendTheta(items){
+  const pv=1/1.44, sv=1/(.3*.3); let th=0, s=0, span=0;
+  for(const it of items) span=Math.max(span,it[3]||0);
+  let h00=-pv,h01=0,h11=-sv;
+  for(let k=0;k<40;k++){ let g0=-th*pv, g1=-s*sv; h00=-pv; h01=0; h11=-sv;
+    for(const [b,ok,w,x0] of items){ const x=x0||0, e=1/(1+Math.exp(-IRT_A*(th-s*x-b))), P=.25+.75*e, dP=.75*IRT_A*e*(1-e), q=P*(1-P), kk=w*(ok-P)*dP/q, f=w*dP*dP/q;
+      g0+=kk; g1-=x*kk; h00-=f; h01+=x*f; h11-=x*x*f; }
+    const det=h00*h11-h01*h01; if(!(det>1e-12)) break;
+    const d0=(h11*g0-h01*g1)/det, d1=(h00*g1-h01*g0)/det; th=clamp(th-d0,-4,4); s=clamp(s-d1,-.5,1);
+    if(Math.abs(d0)+Math.abs(d1)<1e-5) break; }
+  const det=h00*h11-h01*h01, se=det>1e-12?Math.sqrt(Math.max(1e-6,-h11/det)):1.2;
+  return {th,se:Math.min(1.2,se),slope:s,span};
+}
+function improvement(pr){
+  const out={};
+  for(const s of ["E","M"]){ const H=(S.hist||[]).filter(h=>TKEYS[h[1]]&&TOPICS[TKEYS[h[1]]].s===s&&h[5]!==4);
+    if(H.length<60){ out[s]=null; continue; }
+    const st=estTheta(H.slice(0,50).map(h=>[bOf(h[4]/100),h[2],1]),3), now=pr.th[s].th;
+    out[s]={start:r10(satSecRaw(st.th)),now:r10(satSecRaw(now)),gain:r10(satSecRaw(now)-satSecRaw(st.th)),per100:Math.round(125*pr.th[s].slope),n:H.length,days:Math.max(1,H[H.length-1][0]-H[0][0]+1)}; }
+  return out;
+}
+function improvePanel(pr){
+  const im=improvement(pr), nm={E:"Reading &amp; Writing",M:"Math"}, have=["E","M"].filter(s=>im[s]);
+  const tot=have.length===2?im.E.gain+im.M.gain:null;
+  return `<section class="panel imp"><div class="ph"><h3>Your improvement</h3><span class="muted mini">We measure your skill <b>now</b>, not your average since day one</span></div>
+    ${have.length?`<div class="impgrid">${have.map(s=>{ const x=im[s]; return `<div class="impc ${s==="M"?"m":""}"><span class="muted mini">${nm[s]}</span>
+      <div class="impline"><span class="was">${x.start}</span>${ic("arrow",18)}<b>${x.now}</b><em class="${x.gain>0?"up":x.gain<0?"down":""}">${x.gain>0?"+":""}${x.gain}</em></div>
+      <span class="mini">${x.per100>0?`Climbing about <b>+${x.per100} points per 100 questions</b> right now.`:x.per100<0?`Dipping about ${x.per100} points per 100 questions lately.`:`Holding steady lately.`}</span>
+      <span class="muted mini">${x.n} questions over ${x.days} day${x.days===1?"":"s"}</span></div>`; }).join("")}
+      ${tot!=null?`<div class="impc tot"><span class="muted mini">Total since you started</span><div class="impline"><b class="${tot>0?"up":""}">${tot>0?"+":""}${tot}</b><span class="muted">points</span></div><span class="mini">${tot>=100?"Huge progress. This is exactly what practice is for. 🚀":tot>=30?"Real, measurable growth. Keep it rolling!":tot>0?"You’re moving in the right direction.":"Keep practicing. Gains usually show up after a few hundred questions."}</span></div>`:""}</div>
+      <p class="muted mini" style="margin-top:10px">How it works: the predictor follows your learning curve. Mistakes from when you were just starting don’t drag down today’s prediction. It weighs where you are now and how fast you’re improving.</p>`
+    :`<p class="muted">Answer at least 60 questions in a section and you’ll see how far you’ve come since you started.</p>`}</section>`;
+}
+
+/* ---- right & wrong by day / week / month ---- */
+function dnKey(d){ return new Date(d*864e5).toISOString().slice(0,10); }
+function backfillDC(){ const dc=S.dc||(S.dc={}); if(Object.keys(dc).length) return; for(const h of (S.hist||[])){ const k=dnKey(h[0]), v=dc[k]||(dc[k]=[0,0]); v[0]++; if(h[2]) v[1]++; } }
+function logDC(ok){ const dc=S.dc||(S.dc={}), k=today(), v=dc[k]||(dc[k]=[0,0]); v[0]++; if(ok) v[1]++; }
+let PRG={per:"day"};
+function periodBuckets(per){
+  const dc=S.dc||{}, out=[], now=new Date(); now.setHours(0,0,0,0);
+  if(per==="day"){ for(let i=13;i>=0;i--){ const d=new Date(now); d.setDate(d.getDate()-i); const v=dc[dkey(d)]||[0,0]; out.push({l:i===0?"Today":["S","M","T","W","T","F","S"][d.getDay()]+" "+d.getDate(),n:v[0],c:v[1],cur:i===0}); } }
+  else if(per==="week"){ const st=new Date(now); st.setDate(st.getDate()-st.getDay());
+    for(let w=11;w>=0;w--){ const a=new Date(st); a.setDate(a.getDate()-7*w); let n=0,c=0; for(let k=0;k<7;k++){ const d=new Date(a); d.setDate(a.getDate()+k); const v=dc[dkey(d)]; if(v){ n+=v[0]; c+=v[1]; } }
+      out.push({l:w===0?"This wk":(a.getMonth()+1)+"/"+a.getDate(),n,c,cur:w===0}); } }
+  else { for(let m=11;m>=0;m--){ const a=new Date(now.getFullYear(),now.getMonth()-m,1), pre=dkey(a).slice(0,7); let n=0,c=0; for(const k in dc) if(k.startsWith(pre)){ n+=dc[k][0]; c+=dc[k][1]; }
+      out.push({l:m===0?"This mo":a.toLocaleString(undefined,{month:"short"}),n,c,cur:m===0}); } }
+  return out;
+}
+function rangeSum(days,offset){ const dc=S.dc||{}; let n=0,c=0; for(let i=offset||0;i<(offset||0)+days;i++){ const d=new Date(); d.setDate(d.getDate()-i); const v=dc[dkey(d)]; if(v){ n+=v[0]; c+=v[1]; } } return {n,c,p:n?c/n:null}; }
+function accPanel(){
+  backfillDC();
+  const B=periodBuckets(PRG.per), mx=Math.max(5,...B.map(b=>b.n)), dc=S.dc||{};
+  let an=0,ac=0; for(const k in dc){ an+=dc[k][0]; ac+=dc[k][1]; }
+  const card=(lbl,cur,prev)=>{ const p=cur.p, d=p!=null&&prev.p!=null?Math.round((p-prev.p)*100):null;
+    return `<div class="accc"><span class="muted mini">${lbl}</span><b>${p==null?"—":Math.round(p*100)+"%"}</b><span class="mini">${cur.n?`${cur.c} right · ${cur.n-cur.c} wrong`:"No questions yet"}</span>${d!=null&&d!==0?`<em class="${d>0?"up":"down"}">${d>0?"▲":"▼"} ${Math.abs(d)} pts</em>`:""}</div>`; };
+  return `<section class="panel"><div class="ph"><h3>Right &amp; wrong</h3><div class="seg sm">${[["day","Days"],["week","Weeks"],["month","Months"]].map(([k,l])=>`<button class="${PRG.per===k?"on":""}" onclick="PRG.per='${k}';rProgress()">${l}</button>`).join("")}</div></div>
+    <div class="accgrid">${card("Today",rangeSum(1),rangeSum(1,1))}${card("Last 7 days",rangeSum(7),rangeSum(7,7))}${card("Last 30 days",rangeSum(30),rangeSum(30,30))}${card("All time",{n:an,c:ac,p:an?ac/an:null},{p:null})}</div>
+    <div class="rwchart">${B.map(b=>{ const p=b.n?Math.round(100*b.c/b.n):null; return `<div class="rwc ${b.cur?"cur":""}" title="${b.l}: ${b.c} right, ${b.n-b.c} wrong${p!=null?` (${p}%)`:""}"><span class="pct">${p!=null?p+"%":""}</span><div class="stk" style="height:${Math.round(100*b.n/mx)}%"><i class="w" style="flex:${b.n-b.c}"></i><i class="r" style="flex:${b.c}"></i></div><span class="lb">${b.l}</span></div>`; }).join("")}</div>
+    <div class="hleg muted mini"><i class="lgr"></i> right <i class="lgw"></i> wrong · percent shows your accuracy</div></section>`;
+}
+
 /* =====================================================================
    KEYBOARD + INIT
    ===================================================================== */
@@ -5559,8 +5873,8 @@ document.addEventListener("keydown",e=>{
     else if(DZ.answered && k==="enter"){ e.preventDefault(); dzGo(); }
   } else if(view==="arcade" && G && !G.done && G.g!=="match"){
     const q=G.g==="daily"?G.qs[G.i]:G.q;
-    if(idx>=0 && q && idx<q.c.length){ e.preventDefault(); if(G.g==="blitz") blitzAns(idx); else if(G.g==="surv") survAns(idx); else dailyAns(idx); }
-    else if(k==="enter"){ if(G.g==="surv"&&G.answered&&G.pick!==G.q.a){ e.preventDefault(); survCont(); } else if(G.g==="daily"&&G.answered){ e.preventDefault(); dailyNext(); } }
+    if(idx>=0 && q && idx<q.c.length){ e.preventDefault(); if(G.g==="blitz") blitzAns(idx); else if(G.g==="surv") survAns(idx); else if(G.g==="boss") bossAns(idx); else dailyAns(idx); }
+    else if(k==="enter"){ if(G.g==="surv"&&G.answered&&G.pick!==G.q.a){ e.preventDefault(); survCont(); } else if(G.g==="daily"&&G.answered){ e.preventDefault(); dailyNext(); } else if(G.g==="boss"&&G.answered&&G.hurt){ e.preventDefault(); bossCont(); } }
   } else if(view==="cards" && !FC.edit && FC.mode!=="cards" && ST){
     if(ST.m==="learn"&&ST.q&&!ST.end){ if(!ST.ans&&ST.q.kind==="mc"&&idx>=0&&idx<ST.q.opts.length){ e.preventDefault(); learnAnswer(idx); } else if(ST.ans&&k==="enter"){ e.preventDefault(); learnCont(); } }
     else if(ST.m==="type"&&ST.ans&&k==="enter"){ e.preventDefault(); typeNext(); }
